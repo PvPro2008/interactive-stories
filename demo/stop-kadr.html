@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сыграйте в сцену из «Стоп-кадра» — интерактивное демо</title>
+<meta name="description" content="Миниатюра механики «Интерактивных историй» на сюжете «Стоп-кадр»: массовка на съёмках, падение с лестницы, гнев режиссёра. Три варианта на каждом шагу.">
+<link rel="canonical" href="https://pvpro2008.github.io/interactive-stories/demo/stop-kadr.html">
+</head>
+<body>
+<style>body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#0f1218;color:#e8eaf0;line-height:1.75;max-width:720px;margin:0 auto;padding:30px 20px 60px}h1{font-size:1.5rem;line-height:1.3;color:#fff}p{color:#c6cddd;margin:16px 0}a{color:#9f8fff}.back{font-size:.9rem}#demo{background:#161b26;border:1px solid #262e40;border-radius:12px;padding:20px 22px;margin:14px 0}#demoText{margin:0 0 14px;color:#c6cddd;font-style:italic}.cta{display:inline-block;margin-top:10px;padding:12px 22px;background:#6d5ef5;color:#fff!important;border-radius:10px;text-decoration:none;font-weight:600}</style>
+<p class="back"><a href="../index.html">← На главную</a></p>
+<h1>«Стоп-кадр»: сыграйте сцену</h1>
+<p>Это короткая заранее написанная миниатюра, показывающая механику. В приложении продолжение под каждый ваш выбор пишет нейросеть в реальном времени — и оно не совпадёт ни с чьим другим.</p>
+<div id="demo">
+<p id="demoText"></p>
+<div id="demoOpts"></div>
+</div>
+<script>
+(function(){
+var scenes = {
+  start: {
+    t: 'Павильон съёмочной площадки. Вас — девушку, подрабатывающую в массовке — выстроили в толпе «прохожих» у искусственной лестницы. Режиссёр уже срывался сегодня трижды. «Мотор!» — и толпа медленно движется. Тут ваш каблук намертво застревает между ступенями декорации.',
+    o: [
+      ['Дёрнуть ногу изо всех сил — кадр дороже каблука','pull'],
+      ['Замереть и сыграть, будто так и задумано','freeze'],
+      ['Тихо позвать на помощь парня-реквизитора рядом','help']
+    ]
+  },
+  pull: {
+    t: 'Вы дёргаете — декорация издаёт треск, который слышен даже за павильонным шумом. «СТОП! Что за?!» — крик режиссёра эхом разносится по площадке. Вся массовка замирает. Триста глаз смотрят на вас. Но парень из группы реквизита уже мчится к лестнице — и почему-то успевает первым.',
+    o: [['Продолжить...','meet']]
+  },
+  freeze: {
+    t: 'Вы замираете неподвижно — ваша «героиня» просто остановилась полюбоваться декорациями, почему нет. Камера проезжает мимо. Кадр спасён. «Снято!» — объявляет режиссёр неожиданно довольным тоном. Пока все расходятся, вы всё ещё стоите с застрявшим каблуком — и тут чьясь рука спокойно освобождает вашу ногу.',
+    o: [['Продолжить...','meet']]
+  },
+  help: {
+    t: 'Парень-реквизитор не растерялся: шагнул ближе, как будто вы просто разговариваете, и незаметно освободил каблук одним движением. Кадр доигран до конца. «Спасибо», — шепчете вы. «Ну, я же не мог позволить лестнице съесть лучшую актрису массовки», — усмехается он.',
+    o: [['Продолжить...','meet']]
+  },
+  meet: {
+    t: 'Перерыв. Режиссёр у себя ругается со вторым режиссёром, съёмочная группа расслабилась. Парень из реквизита — его зовут, как выясняется, не так уж важно, важно что он первым заметил вас в этой толпе — протягивает стакан кофе: «За нервы. Тут без этого никак». Вы замечаете, что он смотрит не на сцену — на вас.',
+    o: [
+      ['Спросить, давно ли он работает на площадке','talk'],
+      ['Предложить посмотреть, что он там реквизирует','props'],
+      ['Сказать, что вам пора в массовку — но это было бы неправдой','lie']
+    ]
+  },
+  talk: {
+    t: '«Третий месяц. Думал, кино — это магия. Оказалось — это в основном перетаскивание лестниц». Он кивает на злополучную декорацию. «Хотя сегодня лестница хотя бы кого-то свела знакомиться». Вы оба смеётесь — и в этот момент громкоговоритель объявляет пересъёмку.',
+    o: [['Продолжить...','end']]
+  },
+  props: {
+    t: 'Он показывает вам закулисье: ряды невозможных предметов — газеты пятидесятых годов, чемодан с наклейками несуществующих стран, письмо, которое в кадре «напишет» героиня. «Кино — это мир, который существует, пока его снимают», — говорит он. И вы вдруг понимаете, что смотрите уже не на реквизит.',
+    o: [['Продолжить...','end']]
+  },
+  lie: {
+    t: '«Мне пора в массовку». — «Массовку распустили на час, я сам объявлял», — он улыбается, и врать дальше нет никакого смысла. «Ладно. Мне просто... не пора». — «Вот это первое честное слово за весь день. На этой площадке оно дорогого стоит».',
+    o: [['Продолжить...','end']]
+  },
+  end: {
+    t: 'В приложении «Интерактивные истории» эта сцена продолжится так, как решите вы: нейросеть пишет текст в реальном времени под ваши решения и помнит всё, что произошло. «Стоп-кадр» — одна из 19 историй каталога, и это только начало её первого дня. Начало бесплатно.',
+    o: []
+  }
+};
+var dt = document.getElementById('demoText'), dopt = document.getElementById('demoOpts');
+function go(id){
+  var s = scenes[id];
+  dt.textContent = s.t;
+  dopt.innerHTML = '';
+  s.o.forEach(function(o){
+    var b = document.createElement('button');
+    b.textContent = '▸ ' + o[0];
+    b.style.cssText = 'display:block;margin:8px 0;padding:10px 14px;background:#1f2637;color:#9f8fff;border:1px solid #323c58;border-radius:8px;cursor:pointer;text-align:left;width:100%;font-size:15px';
+    b.onclick = function(){ go(o[1]); };
+    dopt.appendChild(b);
+  });
+  if(!s.o.length){
+    var a = document.createElement('a');
+    a.href = 'https://www.rustore.ru/catalog/app/com.SpeedOfLightGames.AIbook';
+    a.textContent = 'Скачать в RuStore';
+    a.className = 'cta';
+    dopt.appendChild(a);
+    var r = document.createElement('button');
+    r.textContent = '↺ Пройти заново';
+    r.style.cssText = 'display:block;margin:8px 0;padding:10px 14px;background:none;color:#7a8499;border:1px solid #262e40;border-radius:8px;cursor:pointer;width:100%;font-size:14px';
+    r.onclick = function(){ go('start'); };
+    dopt.appendChild(r);
+  }
+}
+go('start');
+})();
+</script>
+<script data-goatcounter="https://inkandchoice.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<p class="back"><a href="../index.html">← На главную</a> · <a href="../blog/night29.html">Статья про «Стоп-кадр»</a></p>
+</body>
+</html>
