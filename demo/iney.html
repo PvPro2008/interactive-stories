@@ -60,7 +60,28 @@ var scenes = {
           o: []
         }
       };
-go('start'); };
+var dt = document.getElementById('demoText'), dopt = document.getElementById('demoOpts');
+function go(id){
+  var s = scenes[id];
+  dt.textContent = s.t;
+  dopt.innerHTML = '';
+  s.o.forEach(function(o){
+    var b = document.createElement('button');
+    b.textContent = '\u25b8 ' + o[0];
+    b.style.cssText = 'display:block;margin:8px 0;padding:10px 14px;background:#1f2637;color:#9f8fff;border:1px solid #323c58;border-radius:8px;cursor:pointer;text-align:left;width:100%;font-size:15px';
+    b.onclick = function(){ go(o[1]); };
+    dopt.appendChild(b);
+  });
+  if(!s.o.length){
+    var a = document.createElement('a');
+    a.href = '/interactive-stories/go.html';
+    a.textContent = '\u0421\u043a\u0430\u0447\u0430\u0442\u044c \u0432 RuStore';
+    a.className = 'cta';
+    dopt.appendChild(a);
+    var r = document.createElement('button');
+    r.textContent = '\u21ba \u041f\u0440\u043e\u0439\u0442\u0438 \u0437\u0430\u043d\u043e\u0432\u043e';
+    r.style.cssText = 'display:block;margin:8px 0;padding:10px 14px;background:none;color:#7a8499;border:1px solid #262e40;border-radius:8px;cursor:pointer;width:100%;font-size:14px';
+    r.onclick = function(){ go('start'); };
     dopt.appendChild(r);
   }
 }
