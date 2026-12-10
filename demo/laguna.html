@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сыграйте в сцену из «Тайны коралловой лагуны» — интерактивный детектив в браузере</title>
+<meta name="description" content="Миниатюра механики «Интерактивных историй» на сюжете «Тайна коралловой лагуны»: исчезнувший турист, следы, которые выходят из воды, и кемпинг, где никто не пересчитывал людей. Три варианта на каждом шагу.">
+<link rel="canonical" href="https://pvpro2008.github.io/interactive-stories/demo/laguna.html">
+</head>
+<body>
+<style>body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#0f1218;color:#e8eaf0;line-height:1.75;max-width:720px;margin:0 auto;padding:30px 20px 60px}h1{font-size:1.5rem;line-height:1.3;color:#fff}p{color:#c6cddd;margin:16px 0}a{color:#9f8fff}.back{font-size:.9rem}#demo{background:#161b26;border:1px solid #262e40;border-radius:12px;padding:20px 22px;margin:14px 0}#demoText{margin:0 0 14px;color:#c6cddd;font-style:italic}.cta{display:inline-block;margin-top:10px;padding:12px 22px;background:#6d5ef5;color:#fff!important;border-radius:10px;text-decoration:none;font-weight:600}</style>
+<p class="back"><a href="../index.html">← На главную</a></p>
+<h1>«Тайна коралловой лагуны»: сыграйте сцену</h1>
+<p>Это короткая заранее написанная миниатюра, показывающая механику. В приложении продолжение под каждый ваш выбор пишет нейросеть в реальном времени — и оно не совпадёт ни с чьим другим.</p>
+<div id="demo">
+<p id="demoText"></p>
+<div id="demoOpts"></div>
+</div>
+<script>
+(function(){
+var scenes = {
+        start: {
+          t: 'Турист по имени Мартин исчез из кемпинга ночью — палатка не разорвана, вещи на месте, телефон заряжается у входа. На песке — его следы. Они идут в лагуну и обрываются у самой воды. Проблема в том, что рядом есть вторые следы. Они ВЫХОДЯТ из воды.',
+          o: [
+            ['Пройти по следам, ведущим из воды','traces'],
+            ['Обыскать палатку Мартина тщательнее','tent'],
+            ['Расспросить соседей по кемпингу','neighbors']
+          ]
+        },
+        traces: {
+          t: 'Следы из воды нечеловечески аккуратные — как будто их ставили тщательно, с паузами. Они ведут за корягу и обрываются у кострища. В золе — недогоревший кусок бумаги. «...не приходить на мысль, что жертва может сама выбирать охотника». Почерк знакомый — вы видели его в регистрационном журнале кемпинга. Это почерк Мартина.',
+          o: [['Продолжить...','end']]
+        },
+        tent: {
+          t: 'В палатке идеальный порядок — подозрительно идеальный. Даже песок на циновке выметен. И только под спальником — блокнот. Последняя запись: «Если меня ищут — не ищите. Если нашли — вы неправильно искали. В лагуне нельзя тонуть. В ней можно только остаться». Почерк уверенный, никакой спешки.',
+          o: [['Продолжить...','end']]
+        },
+        neighbors: {
+          t: 'Семейная пара из соседней палатки переглядывается долго, прежде чем ответить. «Мартин? — наконец говорит женщина. — А откуда вы знаете, что его звали Мартин? Мы спрашивали — он представлялся разными именами. Каждому из нас — разным». Она отводит глаза к лагуне. «И вообще, мы не уверены, что туристов здесь девять. Нас ведь никто не пересчитывал, когда мы приехали».',
+          o: [['Продолжить...','end']]
+        },
+        end: {
+          t: 'В приложении продолжение этой сцены напишет нейросеть — под ваши прошлые решения, и оно не будет ни на чьё другое похоже. «Тайна коралловой лагуны» — одна из 19 историй в каталоге. Начало бесплатно.',
+          o: []
+        }
+      };
+var dt = document.getElementById('demoText'), dopt = document.getElementById('demoOpts');
+function go(id){
+  var s = scenes[id];
+  dt.textContent = s.t;
+  dopt.innerHTML = '';
+  s.o.forEach(function(o){
+    var b = document.createElement('button');
+    b.textContent = '▸ ' + o[0];
+    b.style.cssText = 'display:block;margin:8px 0;padding:10px 14px;background:#1f2637;color:#9f8fff;border:1px solid #323c58;border-radius:8px;cursor:pointer;text-align:left;width:100%;font-size:15px';
+    b.onclick = function(){ go(o[1]); };
+    dopt.appendChild(b);
+  });
+  if(!s.o.length){
+    var a = document.createElement('a');
+    a.href = '/interactive-stories/go.html';
+    a.textContent = 'Скачать в RuStore';
+    a.className = 'cta';
+    dopt.appendChild(a);
+    var r = document.createElement('button');
+    r.textContent = '↺ Пройти заново';
+    r.style.cssText = 'display:block;margin:8px 0;padding:10px 14px;background:none;color:#7a8499;border:1px solid #262e40;border-radius:8px;cursor:pointer;width:100%;font-size:14px';
+    r.onclick = function(){ go('start'); };
+    dopt.appendChild(r);
+  }
+}
+go('start');
+})();
+</script>
+<script data-goatcounter="https://inkandchoice.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<p class="back"><a href="../index.html">← На главную</a> · <a href="../blog/night13.html">Статья про «Хижину»</a></p>
+</body>
+</html>

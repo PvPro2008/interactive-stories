@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сыграйте в сцену из «Беги» — интерактивный хоррор в браузере</title>
+<meta name="description" content="Миниатюра механики «Интерактивных историй» на сюжете «Беги»: мальчишка, который кричит «беги», и улица, которая проголодалась. Три варианта на каждом шагу.">
+<link rel="canonical" href="https://pvpro2008.github.io/interactive-stories/demo/begi.html">
+</head>
+<body>
+<style>body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#0f1218;color:#e8eaf0;line-height:1.75;max-width:720px;margin:0 auto;padding:30px 20px 60px}h1{font-size:1.5rem;line-height:1.3;color:#fff}p{color:#c6cddd;margin:16px 0}a{color:#9f8fff}.back{font-size:.9rem}#demo{background:#161b26;border:1px solid #262e40;border-radius:12px;padding:20px 22px;margin:14px 0}#demoText{margin:0 0 14px;color:#c6cddd;font-style:italic}.cta{display:inline-block;margin-top:10px;padding:12px 22px;background:#6d5ef5;color:#fff!important;border-radius:10px;text-decoration:none;font-weight:600}</style>
+<p class="back"><a href="../index.html">← На главную</a></p>
+<h1>«Беги»: сыграйте сцену</h1>
+<p>Это короткая заранее написанная миниатюра, показывающая механику. В приложении продолжение под каждый ваш выбор пишет нейросеть в реальном времени — и оно не совпадёт ни с чьим другим.</p>
+<div id="demo">
+<p id="demoText"></p>
+<div id="demoOpts"></div>
+</div>
+<script>
+(function(){
+var scenes = {
+        start: {
+          t: '«Беги», — кричит он и хватает вас за рукав. Мальчишка лет десяти, глаза круглые от ужаса. За спиной у него — узкая улица, а в конце её что-то движется в вашу сторону. Медленно, но так, что расстояние почему-то уже сократилось вдвое.',
+          o: [
+            ['Бежать, не разбирая дороги','run'],
+            ['Спросить у мальчишки, что это','ask'],
+            ['Встать между ним и улицей','stand']
+          ]
+        },
+        run: {
+          t: 'Вы бежите, и мальчишка не отстаёт — хотя непонятно, как такие короткие ноги успевают. «Налево!» — кричит он, и вы сворачиваете в арку. Улица за спиной вздымается, как ткань на ветру, и складывается пополам. «Оно не любит поворотов, — задыхаясь, говорит мальчишка. — Оно помнит только прямые линии».',
+          o: [['Продолжить...','end']]
+        },
+        ask: {
+          t: '«Это улица», — отвечает мальчишка, и от этого ответа становится хуже, чем от любого другого. «Она проголодалась. Она раз в год удлиняется, и дома в ней меняются местами. А кто оказывается у неё внутри в этот день...» Он не договаривает. Улица в конце переулка уже вся в движении — окна моргают, как глаза.',
+          o: [['Продолжить...','end']]
+        },
+        stand: {
+          t: 'Вы делаете шаг вперёд, закрывая ребёнка спиной. Мальчишка за вашей спиной произносит тихо: «Спасибо. Тысяча лет никто не вставал». Воздух густеет, вязнет — улица не может пройти сквозь вас, потому что вы не бежите. Она пытается обойти. Стена дома рядом начинает изгибаться.',
+          o: [['Продолжить...','end']]
+        },
+        end: {
+          t: 'В приложении продолжение этой сцены напишет нейросеть — под ваши прошлые решения, и оно не будет ни на чьё другое похоже. «Беги» — одна из 19 историй в каталоге. Начало бесплатно.',
+          o: []
+        }
+      };
+var dt = document.getElementById('demoText'), dopt = document.getElementById('demoOpts');
+function go(id){
+  var s = scenes[id];
+  dt.textContent = s.t;
+  dopt.innerHTML = '';
+  s.o.forEach(function(o){
+    var b = document.createElement('button');
+    b.textContent = '▸ ' + o[0];
+    b.style.cssText = 'display:block;margin:8px 0;padding:10px 14px;background:#1f2637;color:#9f8fff;border:1px solid #323c58;border-radius:8px;cursor:pointer;text-align:left;width:100%;font-size:15px';
+    b.onclick = function(){ go(o[1]); };
+    dopt.appendChild(b);
+  });
+  if(!s.o.length){
+    var a = document.createElement('a');
+    a.href = '/interactive-stories/go.html';
+    a.textContent = 'Скачать в RuStore';
+    a.className = 'cta';
+    dopt.appendChild(a);
+    var r = document.createElement('button');
+    r.textContent = '↺ Пройти заново';
+    r.style.cssText = 'display:block;margin:8px 0;padding:10px 14px;background:none;color:#7a8499;border:1px solid #262e40;border-radius:8px;cursor:pointer;width:100%;font-size:14px';
+    r.onclick = function(){ go('start'); };
+    dopt.appendChild(r);
+  }
+}
+go('start');
+})();
+</script>
+<script data-goatcounter="https://inkandchoice.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<p class="back"><a href="../index.html">← На главную</a> · <a href="../blog/night13.html">Статья про «Хижину»</a></p>
+</body>
+</html>
