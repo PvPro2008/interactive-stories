@@ -93,7 +93,7 @@ function finish(){
   document.getElementById('rdesc').textContent = s[1];
   document.getElementById('demoLink').href = 'https://pvpro2008.github.io/interactive-stories/demo/' + top[0] + '.html';
   var s2 = STORIES[second[0]];
-  document.getElementById('altBlock').innerHTML = 'Запасной вариант — <a href="https://pvpro2008.github.io/interactive-stories/demo/' + second[0] + '.html">«' + s2[0] + '»</a>. Или посмотрите <a href="https://pvpro2008.github.io/interactive-stories/#demo">все 19 демо</a> и выберите сами.';
+  document.getElementById('altBlock').innerHTML = 'Запасной вариант — <a href="https://pvpro2008.github.io/interactive-stories/demo/' + second[0] + '.html">' + (s2[0].match(/^[«"].*[»"]$/) ? s2[0] : '«' + s2[0] + '»') + '</a>. Или посмотрите <a href="https://pvpro2008.github.io/interactive-stories/#demo">все 19 демо</a> и выберите сами.';
   document.getElementById('result').style.display='block';
 }
 </script>
