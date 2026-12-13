@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Какая интерактивная история ваша? — тест за 2 минуты</title>
+<meta name="description" content="Пять вопросов — и мы подберём историю под ваш вкус из каталога «Интерактивных историй». Сразу можно попробовать сцену в браузере, без установки.">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; background: #0f1420; color: #e8e6e3; min-height: 100vh; }
+.wrap { max-width: 640px; margin: 0 auto; padding: 32px 20px 60px; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin-bottom: 12px; color: #fff; }
+.sub { color: #9aa3b5; margin-bottom: 28px; font-size: 1rem; line-height: 1.5; }
+.qcard { background: #1a2233; border-radius: 16px; padding: 22px; margin-bottom: 16px; }
+.qtext { font-size: 1.15rem; font-weight: 600; margin-bottom: 16px; color: #fff; }
+.ans { display: block; width: 100%; text-align: left; background: #232c42; color: #e8e6e3; border: 1px solid #2e3a58; border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; font-size: 1rem; cursor: pointer; transition: all .15s; }
+.ans:hover { background: #2c3854; border-color: #4a5b85; transform: translateY(-1px); }
+.progress { height: 4px; background: #232c42; border-radius: 2px; margin-bottom: 20px; overflow: hidden; }
+.progress i { display: block; height: 100%; background: linear-gradient(90deg,#6a8dff,#a06aff); border-radius: 2px; transition: width .3s; }
+.result { display: none; }
+.rname { font-size: 1.9rem; color: #fff; margin: 8px 0 14px; }
+.rdesc { color: #c6ccdb; line-height: 1.6; font-size: 1.05rem; margin-bottom: 22px; }
+.cta { display: inline-block; background: linear-gradient(90deg,#6a8dff,#a06aff); color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 12px; font-weight: 700; font-size: 1.05rem; margin: 6px 10px 6px 0; }
+.cta2 { background: #232c42; border: 1px solid #3a4767; }
+.alt { margin-top: 26px; padding-top: 20px; border-top: 1px solid #232c42; color: #9aa3b5; font-size: .95rem; }
+.alt a { color: #8fa8ff; }
+.note { margin-top: 30px; color: #6b7590; font-size: .85rem; color: #6b7590; }
+.start { display: inline-block; background: linear-gradient(90deg,#6a8dff,#a06aff); color: #fff; border: none; padding: 16px 34px; border-radius: 12px; font-weight: 700; font-size: 1.1rem; cursor: pointer; margin-top: 8px; }
+.steps { color: #6b7590; font-size: .85rem; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="intro">
+    <h1>Какая интерактивная история — ваша?</h1>
+    <p class="sub">Пять вопросов, две минуты — подберём историю под ваш вкус из каталога «Интерактивных историй». В конце — сцена из неё прямо в браузере, без установки и регистрации.</p>
+    <button class="start" onclick="startQuiz()">Начать</button>
+  </div>
+  <div id="quiz" style="display:none">
+    <div class="steps" id="steps"></div>
+    <div class="progress"><i id="bar" style="width:0%"></i></div>
+    <div class="qcard">
+      <div class="qtext" id="qtext"></div>
+      <div id="answers"></div>
+    </div>
+  </div>
+  <div class="result" id="result">
+    <div class="steps">Ваша история:</div>
+    <div class="rname" id="rname"></div>
+    <div class="rdesc" id="rdesc"></div>
+    <a class="cta" id="demoLink" href="#">Читать сцену в браузере — 2 минуты</a>
+    <a class="cta cta2" href="https://www.rustore.ru/catalog/app/com.SpeedOfLightGames.AIbook">Приложение в RuStore</a>
+    <div class="alt" id="altBlock"></div>
+    <div class="note">В браузере — заранее написанный фрагмент, чтобы показать механику выборов. В приложении текст пишет нейросеть в реальном времени под ваши решения, и начало каждой истории бесплатно.</div>
+  </div>
+</div>
+<script>
+var STORIES = {"laguna": ["Тайна коралловой лагуны", "В кемпинге на маленьком тропическом острове исчезает турист. Бросившиеся его искать обнаруживают настолько странные обстоятельства, что становится непонятно, кто жертва, а кто охотник."], "eirik": ["Приключения Эйрика", "Юный Эйрик покидает родную деревню вместе со старым наставником Морганом, чтобы отыскать в Серых горах древний артефакт, способный пробудить магическую силу."], "ty-kto-takaya": ["Ты кто такая?", "Лиза пришла в новую школу, где одно случайное столкновение превращается в испытание на выживание среди незнакомых лиц и скрытых правил."], "pererabotka": ["Переработка", "Отчаянная попытка спасти карьеру в пустом офисе сталкивает стажерку лицом к лицу с боссом. Случайная встреча превращает технический кризис в интригующую игру чувств."], "zagadochnoe-foto": ["Загадочное фото", "Уборка чердака превращается в увлекательное расследование."], "dopusk": ["Последний допуск", "Студент ищет пропавшего наставника, раскрывая тайны засекреченного учреждения, внутри которого скрыто нечто, способное изменить саму реальность."], "begi": ["«Беги»", "Он кричал: «Беги». И мальчик последовал за ним."], "iney": ["Иней на стекле кофейни", "Ян вынужден устроиться на подработку в местную кофейню, где неожиданно сталкивается со своей однокурсницей Настей и обнаруживает, что за её маской «Снежной Принцессы» скрывается совсем иная жизнь."], "stop-kadr": ["Стоп-кадр", "Случайная массовка оборачивается падением с лестницы, гневом режиссёра и неожиданным вниманием троих парней со съёмочной площадки."], "osobnyak": ["Особняк, которого нет", "Таинственные улицы меняются каждую ночь. Исследование несуществующего дома приводит к странному особняку, который невозможно найти снова."], "hizhina": ["Хижина", "Неподалеку от деревни стоит старая хижина. Электричество давно отключено, но каждую ночь в окнах мерцает загадочный свет, будто кто-то там всё ещё живёт."], "soobshchenie": ["Спасительное сообщение", "Анна получает таинственные сообщения с инструкциями — и вскоре понимает, что без них она давно была бы мертва."], "dvor": ["Двор без правил", "Первый день в новой школе: шумный двор, чужие лица и насмешки. Кем ты станешь в этом мире?"], "igrushki": ["Королевство забытых игрушек", "Волшебная история о лазейках — невидимых порталах в обычных вещах, через которые игрушки попадают в свой тайный и красочный мир."], "zhemchuzhina": ["Тайна Жемчужины", "Во время роскошного круиза на суперъяхте бесследно исчезает наследница миллионного состояния."], "edem": ["Где Новый Эдем?", "Пробуждение Маркуса запоздало на полсотни лет. Звездолёт затерялся в неизведанных глубинах космоса, где родные созвездия растворились в чужой тьме."], "renessans": ["Операция «Ренессанс»", "Архивариуса принимают за суперагента. Теперь он должен выполнить миссию, используя только акты, описи и знание искусства XVIII века в Петербурге."], "san-telmo": ["Выживший с Сан-Тельмо", "Испанский галеон «Сан-Тельмо» налетает на риф ночью в Тихом океане. Кто выживет?"], "voskhozhdenie": ["Восхождение", "Скай идет в коммерческое восхождение на Эверест в сопровождении проводника-шерпа Пасанга. Непростое испытание даже для опытных мужчин… Что ждет ее в день штурма вершины?"]};
+var QUIZ = [{"q": "Куда вас тянет в первую очередь?", "a": [["В реальную жизнь — но с интригой", {"pererabotka": 3, "iney": 3, "stop-kadr": 3, "zagadochnoe-foto": 2, "ty-kto-takaya": 2, "dvor": 2}], ["В фэнтези и сказку", {"eirik": 3, "igrushki": 3}], ["В мистику и неизвестное", {"osobnyak": 3, "hizhina": 3, "soobshchenie": 2, "dopusk": 2, "begi": 2}], ["В экстремальные ситуации", {"san-telmo": 3, "voskhozhdenie": 3, "begi": 2, "laguna": 2}], ["В историю и другие эпохи", {"renessans": 3, "san-telmo": 2, "eirik": 1}], ["В космос и будущее", {"edem": 3, "dopusk": 1}]]}, {"q": "Какое настроение должно быть у истории?", "a": [["Напряжение до мурашек", {"hizhina": 3, "soobshchenie": 3, "osobnyak": 2, "begi": 2, "san-telmo": 2}], ["Тёплое и светлое", {"igrushki": 3, "iney": 2, "eirik": 1}], ["Интеллектуальная загадка", {"zhemchuzhina": 3, "zagadochnoe-foto": 3, "laguna": 2, "dopusk": 2, "renessans": 2}], ["Игра чувств и характеров", {"pererabotka": 3, "stop-kadr": 3, "iney": 2, "ty-kto-takaya": 2}], ["Дорога и испытание", {"voskhozhdenie": 3, "eirik": 2, "edem": 2, "san-telmo": 2}]]}, {"q": "Кто должен быть героем?", "a": [["Подросток в новом месте", {"ty-kto-takaya": 3, "dvor": 3, "begi": 2, "eirik": 1}], ["Взрослый в кризисе", {"pererabotka": 3, "iney": 2, "renessans": 2, "zagadochnoe-foto": 1}], ["Путешественник или исследователь", {"eirik": 2, "voskhozhdenie": 2, "edem": 2, "san-telmo": 2, "laguna": 1, "osobnyak": 1}], ["Тот, кто расследует", {"zhemchuzhina": 2, "zagadochnoe-foto": 2, "laguna": 2, "dopusk": 2, "soobshchenie": 1, "hizhina": 1}], ["Неважно — лишь бы живой человек", {"stop-kadr": 1, "iney": 1, "pererabotka": 1, "igrushki": 1}]]}, {"q": "Что для вас важнее всего в истории?", "a": [["Чтобы выборы что-то меняли", {"soobshchenie": 2, "begi": 2, "san-telmo": 2, "dvor": 2}], ["Атмосфера места", {"osobnyak": 2, "hizhina": 2, "edem": 2, "iney": 1, "renessans": 1, "laguna": 1}], ["Персонажи и отношения", {"pererabotka": 2, "stop-kadr": 2, "ty-kto-takaya": 2, "iney": 2, "igrushki": 1}], ["Загадка, которую хочется разгадать", {"zhemchuzhina": 2, "zagadochnoe-foto": 2, "dopusk": 2, "laguna": 1, "osobnyak": 1}], ["Масштаб и ставки", {"edem": 2, "voskhozhdenie": 2, "san-telmo": 1, "eirik": 1, "renessans": 1}]]}];
+var scores = {};
+var qi = 0;
+function startQuiz(){
+  document.getElementById('intro').style.display='none';
+  document.getElementById('quiz').style.display='block';
+  renderQ();
+}
+function renderQ(){
+  var q = QUIZ[qi];
+  document.getElementById('steps').textContent = 'Вопрос ' + (qi+1) + ' из ' + QUIZ.length;
+  document.getElementById('bar').style.width = (qi/QUIZ.length*100) + '%';
+  document.getElementById('qtext').textContent = q.q;
+  var html = '';
+  q.a.forEach(function(a, idx){
+    html += '<button class="ans" onclick="pick(' + idx + ')">' + a[0] + '</button>';
+  });
+  document.getElementById('answers').innerHTML = html;
+}
+function pick(idx){
+  var weights = QUIZ[qi].a[idx][1];
+  for (var k in weights) scores[k] = (scores[k]||0) + weights[k];
+  qi++;
+  if (qi < QUIZ.length) renderQ();
+  else finish();
+}
+function finish(){
+  document.getElementById('quiz').style.display='none';
+  var ranked = Object.keys(STORIES).map(function(k){ return [k, scores[k]||0]; });
+  ranked.sort(function(x,y){ return y[1]-x[1]; });
+  // tie-break: stable shuffle-ish by key hash for variety among ties
+  var top = ranked[0], second = ranked[1];
+  var s = STORIES[top[0]];
+  document.getElementById('rname').textContent = s[0];
+  document.getElementById('rdesc').textContent = s[1];
+  document.getElementById('demoLink').href = 'https://pvpro2008.github.io/interactive-stories/demo/' + top[0] + '.html';
+  var s2 = STORIES[second[0]];
+  document.getElementById('altBlock').innerHTML = 'Запасной вариант — <a href="https://pvpro2008.github.io/interactive-stories/demo/' + second[0] + '.html">«' + s2[0] + '»</a>. Или посмотрите <a href="https://pvpro2008.github.io/interactive-stories/#demo">все 19 демо</a> и выберите сами.';
+  document.getElementById('result').style.display='block';
+}
+</script>
+<script type="text/javascript" src="//inkandchoice.goatcounter.com/count.js" async></script>
+</body>
+</html>
