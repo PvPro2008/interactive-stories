@@ -50,6 +50,7 @@ h1 { font-size: 1.7rem; line-height: 1.25; margin-bottom: 12px; color: #fff; }
     <div class="rdesc" id="rdesc"></div>
     <a class="cta" id="demoLink" href="#">Читать сцену в браузере — 2 минуты</a>
     <a class="cta cta2" href="https://www.rustore.ru/catalog/app/com.SpeedOfLightGames.AIbook">Приложение в RuStore</a>
+    <button class="cta cta2" style="cursor:pointer;border:none" onclick="shareResult()" id="shareBtn">📤 Поделиться результатом</button>
     <div class="alt" id="altBlock"></div>
     <div class="note">В браузере — заранее написанный фрагмент, чтобы показать механику выборов. В приложении текст пишет нейросеть в реальном времени под ваши решения, и начало каждой истории бесплатно.</div>
   </div>
@@ -95,6 +96,16 @@ function finish(){
   var s2 = STORIES[second[0]];
   document.getElementById('altBlock').innerHTML = 'Запасной вариант — <a href="https://pvpro2008.github.io/interactive-stories/demo/' + second[0] + '.html">' + (s2[0].match(/^[«"].*[»"]$/) ? s2[0] : '«' + s2[0] + '»') + '</a>. Или посмотрите <a href="https://pvpro2008.github.io/interactive-stories/#demo">все 19 демо</a> и выберите сами.';
   document.getElementById('result').style.display='block';
+  window._quizResult = s[0];
+}
+function shareResult(){
+  var text = 'Мне в тесте выпала история «' + (window._quizResult||'?') + '» — какая интерактивная история ваша? 2 минуты: https://pvpro2008.github.io/interactive-stories/quiz.html';
+  if (navigator.share) {
+    navigator.share({text: text}).catch(function(){});
+  } else if (navigator.clipboard) {
+    navigator.clipboard.writeText(text);
+    document.getElementById('shareBtn').textContent = '✓ Скопировано — вставьте куда угодно';
+  }
 }
 </script>
 <script type="text/javascript" src="//inkandchoice.goatcounter.com/count.js" async></script>
