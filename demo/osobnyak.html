@@ -79,6 +79,14 @@ function go(id){
   var s = scenes[id];
   dt.textContent = s.t;
   dopt.innerHTML = '';
+  if (!s.o.length){
+    var a = document.createElement('a');
+    a.href = 'https://www.rustore.ru/catalog/app/com.SpeedOfLightGames.AIbook';
+    a.textContent = 'Читать продолжение в приложении — бесплатно (RuStore)';
+    a.style.cssText = 'display:block;margin:14px 0;padding:12px 16px;background:#3d5a99;color:#fff;border-radius:8px;text-decoration:none;text-align:center;font-weight:bold';
+    a.target = '_blank';
+    dopt.appendChild(a);
+  }
   s.o.forEach(function(o){
     var b = document.createElement('button');
     b.textContent = '▸ ' + o[0];
