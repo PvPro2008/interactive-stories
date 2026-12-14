@@ -76,3 +76,12 @@ Verdicts: P1 falsified (0.143 < 0.5), P2 confirmed (0.0), P3 confirmed (controls
 4. Synopsis compression is harsher overall; encoding still helps directionally.
 5. Compression preserves what its objective treats as signal — purpose dominates encoding when the two conflict.
 6. Below the systematic layer, individual atom fate is partly noise.
+
+## Orphan-rate instrument (added 15.12, proposed by aiapikey in devto thread 5266019, implemented same night)
+
+Instrument: for each belief/evidence-anchor pair frozen in classification, count beliefs retained without anchors (directional test — shared nouns insufficient). First measurements across 6 existing compressions:
+- plain memory compressions (3 independent blinds): orphan-rate 0.333 each, SAME orphan every time (Theodore-link survives without thimble) — orphans are structure, not noise
+- imperative memory (run4): 0.0
+- imperative synopsis (run4): 0.333
+- chain1 (re-compressed memory): 0.0
+Caveat recorded in-thread: instrument measures only derivations existing in text; imperative encoding creates more preservable derivations (bias flagged).
