@@ -85,3 +85,9 @@ Instrument: for each belief/evidence-anchor pair frozen in classification, count
 - imperative synopsis (run4): 0.333
 - chain1 (re-compressed memory): 0.0
 Caveat recorded in-thread: instrument measures only derivations existing in text; imperative encoding creates more preservable derivations (bias flagged).
+
+## Update 15.12 — run6 (chain compression) and run7 (surface markers) complete
+
+**Run6, chain depth 3:** journal imperatives survived 12/12 measurements across three chained compressions; chain2 was a verbatim fixed point of chain1; chain3 tightened prose further but transmitted memory-lines unchanged. Compression casualties are a FRONT-LOADED event at the first compression, not an accumulating leak — memory-format content is approximately idempotent under recompression. P3 (accumulating decay) falsified at depth 3. Design gap acknowledged: no plain-arm chain, so chain-stability of encoding vs format is not yet separated.
+
+**Run7, single-occurrence atoms with/without surface markers:** P1 falsified-with-confound (unmarked singles died at only 20%, but compression pressure was mild — 32% budget use); P2-null not rejected, point estimate backwards (marked-disposables died MORE than unmarked: 0.375 vs 0.20); robust positive finding: every load-bearing atom survived every blind regardless of marking. New controlled variable identified: compression PRESSURE — severe compression (run5) inverts, mild compression (run7) flattens. Run8 design in public discussion: complete the declarative × purpose 2x2 at forced severe compression, with purpose-as-field flip test.
