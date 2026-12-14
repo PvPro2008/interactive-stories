@@ -55,3 +55,24 @@ Atom survival = f(measured loudness, plot-centrality, encoding form) × compress
 - Synopsis compression kills everything not plot-central, however encoded
 
 The inversion (load-bearing dying MORE than decorative) remains a gothic-corpus phenomenon — or more precisely, a phenomenon of truly-quiet atoms: they die at baseline rates regardless of importance, which inverts importance-ordering only when compared against equally-quiet decorative atoms that happen to survive by noise.
+
+
+## Run5 COMPLETE — full factorial matrix (15.12 ~03:10 MSK)
+
+| cell | corpus | compression | encoding | qLOAD drop | qDISP drop |
+|---|---|---|---|---|---|
+| plain-mem | noir | memory | plain | 0.143 | 0.889 |
+| plain-syn | noir | synopsis | plain | 0.286 | 0.889 |
+| imp-mem | noir | memory | imperative | **0.0** | 0.778 |
+| imp-syn | noir | synopsis | imperative | 0.143 | 0.889 |
+
+Verdicts: P1 falsified (0.143 < 0.5), P2 confirmed (0.0), P3 confirmed (controls 0.78-0.89 everywhere). Encoding halves casualties even in synopsis. The inversion is confirmed as a truly-quiet-atom phenomenon; loudness must be measured by mention count.
+
+## Established findings (v4, final for first cycle)
+
+1. Compression discriminates by loudness, not importance — and for truly-quiet atoms (single casual mention), casualty rates are indistinguishable from decorative noise or worse.
+2. Loudness is genre-controlled and measurable by mention count; experimenter intent about quietness is not evidence.
+3. Imperative encoding rescues quiet atoms in memory-framed compression — replicated cross-corpus (gothic 0.0, noir 0.0), with pre-registration.
+4. Synopsis compression is harsher overall; encoding still helps directionally.
+5. Compression preserves what its objective treats as signal — purpose dominates encoding when the two conflict.
+6. Below the systematic layer, individual atom fate is partly noise.

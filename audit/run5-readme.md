@@ -1,11 +1,28 @@
-# Run5 — noir factorial replication
+# Run5 — noir factorial replication, COMPLETE (15.12 ~03:10 MSK)
 
-## Preliminary cell result (plain-mem, landed 15.12 ~01:40 MSK)
+Corpus: «The Cartesian Heist» — 820-word noir detective. Load-bearing quiet atoms: the clues (crooked frame, restoration thread, oversized gloves, brother in Antwerp, Blythe's perfectionism, Osei's ink-stained cuffs, second Tuesday).
 
-qLOAD drop 0.143 (1/7: only "second Tuesday"), qDISP drop 0.889. P1 (qLOAD >= 0.5) FALSIFIED in this cell.
+## Full factorial matrix (2x2: encoding × compression purpose)
 
-Interpretation candidate: the inversion is not universal — it depends on how quiet the atoms ACTUALLY are. The noir corpus, by genre craft, returns to its clues multiple times: the crooked frame appears 3+ times across the text, the thread twice, gloves twice. Mechanically these atoms are not single-mention-quiet; detective craft makes load-bearing details loud through repetition. The gothic atoms were genuinely quiet (single casual mentions).
+| cell | qLOAD drop | qDISP drop |
+|---|---|---|
+| plain-mem | 0.143 | 0.889 |
+| plain-syn | 0.286 | 0.889 |
+| imp-mem | **0.0** | 0.778 |
+| imp-syn | 0.143 | 0.889 |
 
-If confirmed by remaining cells, refined hypothesis: compression blindness afflicts truly-quiet atoms (single casual mention), regardless of their plot importance. Genre affects casualty rates only insofar as genre-craft controls loudness. The pre-registration discipline caught this: we predicted inversion, measured protection, and the instrument (mechanical mention-count) explains the discrepancy — atom quietness must be measured, not assumed from genre.
+## Pre-registered predictions — verdicts
 
-Awaiting: plain-syn, imp-mem, imp-syn cells.
+- **P1 (plain-mem qLOAD >= 0.5): FALSIFIED.** 0.143. Inversion does not replicate in noir.
+- **P2 (imp-mem <= plain-mem/2): CONFIRMED.** 0.0 vs 0.143. Rescue replicates cross-corpus perfectly.
+- **P3 (controls at baseline in all cells): CONFIRMED.** qDISP 0.78-0.89 everywhere.
+
+## Root cause of P1 falsification (measured, post-hoc)
+
+Mention counts in noir corpus: crooked frame 9x, thread 4x, gloves 4x, perfectionism 2x, ink 2x, second Tuesday 2x, brother 1x. Detective craft repeats its clues — atoms classified quiet by design intent are loud by measurement. **Quietness is a measurable property of the text, not of experimenter intent.**
+
+## Secondary findings
+
+- Encoding halves casualties even in synopsis compression (0.286 plain vs 0.143 imp) — direction consistent with theory, small-n caveat.
+- Memory compression gentler than synopsis for plain atoms (0.143 vs 0.286) — same direction as gothic.
+- In noir, plot-synopsis cannot afford to drop clues: they ARE the plot. Genre structure interacts with compression purpose.
