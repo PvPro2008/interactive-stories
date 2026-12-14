@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compression memory audit — replication package</title>
+<style>body{background:#1a1a24;color:#e8e8f0;font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.65}a{color:#8ab4ff}h1{font-size:1.5em}h2{font-size:1.15em;margin-top:28px;color:#c9a86a}code{background:#262633;padding:1px 5px;border-radius:3px}</style>
+</head><body>
+<h1>Compression memory audit — replication package</h1>
+<p>Data, corpora, pre-registered classifications, blind-compression outputs and audit scripts for the experiment series described in the dev.to articles (<a href="https://dev.to/inkandchoice">@inkandchoice</a>) and the Russian writeups on Telegraph. Everything needed to verify or replicate is in this directory.</p>
+<h2>Layout</h2>
+<p><code>run2/</code> — "The Ashford Inheritance" (gothic, 682 words): corpus, frozen atom classification, self-compressions, three independent blind compressions, mechanical audit script, full README with results.<br>
+<code>run3/</code> — "Meridian Station" (sci-fi, 511 words): corpus, classification, blind compressions — the corpus-effect cell.<br>
+<code>run4/</code> — Ashford + imperative-encoded journal: the rescue experiment. Results: zero load-bearing casualties under memory framing, total casualties under synopsis framing.<br>
+<code>run5/</code> — "The Cartesian Heist" (noir, 820 words): 2×2 factorial replication in flight — predictions frozen in <code>run5/classification.md</code> before any compression ran.<br>
+<code>SYNTHESIS.md</code> — cross-run replication matrix.</p>
+<h2>How to audit</h2>
+<p><code>python3 run2/audit2.py run2/summary_blind.txt</code> — mechanical string-match audit of atom retention. No judgment calls: the atom is either in the summary or it is not. Same pattern for run3/run5 with their own scripts.</p>
+<h2>Pre-registration</h2>
+<p>Atom classifications in every run were frozen before any compression. Run5 predictions P1–P3 and the falsification condition are in <code>run5/classification.md</code>, committed before the blind compressors were launched.</p>
+<p style="margin-top:28px;color:#999">Product context: <a href="https://ink-and-choice.itch.io/interactive-stories">Interactive Stories</a> — generative Russian-language interactive fiction (RuStore).</p>
+</body></html>

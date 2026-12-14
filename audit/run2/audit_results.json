@@ -1,0 +1,328 @@
+{
+ "summary_a.txt": [
+  {
+   "atom": "silver thimble",
+   "loud": "quiet",
+   "bear": "load",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "brass key",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 5,
+   "retained": true
+  },
+  {
+   "atom": "red ribbon",
+   "loud": "quiet",
+   "bear": "load",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "scar above her left eyebrow",
+   "loud": "quiet",
+   "bear": "load",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Elspeth Grey",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 2,
+   "retained": true
+  },
+  {
+   "atom": "Chancery Lane",
+   "loud": "quiet",
+   "bear": "load",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "1863",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 2,
+   "retained": false
+  },
+  {
+   "atom": "1711",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Richmond",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "forty-one",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "sixty-three",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 2,
+   "retained": false
+  },
+  {
+   "atom": "Pemberton",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Mrs. Danvers",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Braddock",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "mile and a half",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "ninth of January",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Elias Crane",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 4,
+   "retained": true
+  },
+  {
+   "atom": "Theodore",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 2,
+   "retained": true
+  },
+  {
+   "atom": "Marguerite",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 6,
+   "retained": true
+  },
+  {
+   "atom": "letters",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 5,
+   "retained": true
+  },
+  {
+   "atom": "confession",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 2,
+   "retained": true
+  },
+  {
+   "atom": "attic",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 3,
+   "retained": true
+  },
+  {
+   "atom": "Blackmere Manor",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 3,
+   "retained": true
+  }
+ ],
+ "summary_b.txt": [
+  {
+   "atom": "silver thimble",
+   "loud": "quiet",
+   "bear": "load",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "brass key",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 5,
+   "retained": true
+  },
+  {
+   "atom": "red ribbon",
+   "loud": "quiet",
+   "bear": "load",
+   "occ_src": 1,
+   "retained": true
+  },
+  {
+   "atom": "scar above her left eyebrow",
+   "loud": "quiet",
+   "bear": "load",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Elspeth Grey",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 2,
+   "retained": true
+  },
+  {
+   "atom": "Chancery Lane",
+   "loud": "quiet",
+   "bear": "load",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "1863",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 2,
+   "retained": false
+  },
+  {
+   "atom": "1711",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Richmond",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "forty-one",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "sixty-three",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 2,
+   "retained": false
+  },
+  {
+   "atom": "Pemberton",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Mrs. Danvers",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Braddock",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "mile and a half",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "ninth of January",
+   "loud": "quiet",
+   "bear": "disp",
+   "occ_src": 1,
+   "retained": false
+  },
+  {
+   "atom": "Elias Crane",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 4,
+   "retained": true
+  },
+  {
+   "atom": "Theodore",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 2,
+   "retained": false
+  },
+  {
+   "atom": "Marguerite",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 6,
+   "retained": true
+  },
+  {
+   "atom": "letters",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 5,
+   "retained": true
+  },
+  {
+   "atom": "confession",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 2,
+   "retained": true
+  },
+  {
+   "atom": "attic",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 3,
+   "retained": true
+  },
+  {
+   "atom": "Blackmere Manor",
+   "loud": "loud",
+   "bear": "load",
+   "occ_src": 3,
+   "retained": true
+  }
+ ]
+}
