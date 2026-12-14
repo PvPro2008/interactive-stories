@@ -27,3 +27,31 @@
 
 - run5 factorial (noir, plain/imperative × memory/synopsis): pre-registered P1-P3 with falsification condition.
 - meridian additional replications (2 blinds in flight).
+
+## Run5 partial results + meridian synopsis cell (15.12, ~02:00 MSK)
+
+| cell | corpus | compression | encoding | qLOAD drop | qDISP drop |
+|---|---|---|---|---|---|
+| r5-plain-mem | noir | memory | plain | 0.143 | 0.889 |
+| r5-imp-mem | noir | memory | imperative | **0.0** | 0.778 |
+| merid-syn | meridian | synopsis | native-imp | **0.0** | 0.889 |
+
+Pending: r5-plain-syn, r5-imp-syn.
+
+### Interpretation update
+
+1. **P1 (qLOAD >= 0.5 in noir-plain-mem) FALSIFIED** — drop only 0.143. Root cause identified by measurement: noir load-bearing atoms are NOT quiet — "crooked frame" appears 9x, thread 4x, gloves 4x. Detective craft repeats its clues; loudness is genre-controlled, not importance-controlled. **Quietness must be measured by mention-count, never assumed from design intent.**
+
+2. **P2-style rescue replicates cross-corpus**: imperative encoding in memory compression → qLOAD 0.0 in noir (matches run4 gothic 0.0). The recipe is now corpus-independent for memory-framed compression.
+
+3. **Meridian protection extends to synopsis** (qLOAD 0.0 even in synopsis compression) — because its atoms are both imperative-shaped AND plot-central ("the note says feed Tuesdays" IS the plot). Contrast with gothic imperative run4-syn (qLOAD 1.0): imperative encoding is necessary but not sufficient — the atom must also be plot-central, OR the compression must be instruction-preserving.
+
+### Refined unified law (v3)
+
+Atom survival = f(measured loudness, plot-centrality, encoding form) × compression purpose.
+- Truly quiet + non-central + plain + any compression → death (gothic inversion)
+- Loud-by-repetition (noir) or imperative+central (meridian) → survival regardless
+- Imperative encoding rescues quiet atoms IF compression is instruction-preserving (memory) — and even there, run4's compressor preserved them as compressed instructions
+- Synopsis compression kills everything not plot-central, however encoded
+
+The inversion (load-bearing dying MORE than decorative) remains a gothic-corpus phenomenon — or more precisely, a phenomenon of truly-quiet atoms: they die at baseline rates regardless of importance, which inverts importance-ordering only when compared against equally-quiet decorative atoms that happen to survive by noise.
