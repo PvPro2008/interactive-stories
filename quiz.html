@@ -56,7 +56,7 @@ h1 { font-size: 1.7rem; line-height: 1.25; margin-bottom: 12px; color: #fff; }
     <div class="rdesc" id="rdesc"></div>
     <a class="cta" id="demoLink" href="#">Читать сцену в браузере — 2 минуты</a>
     <a class="cta cta2" href="https://www.rustore.ru/catalog/app/com.SpeedOfLightGames.AIbook">Приложение в RuStore</a>
-    <button class="cta cta2" style="cursor:pointer;border:none" onclick="shareResult()" id="shareBtn">📤 Поделиться результатом</button>
+    <button class="cta cta2" style="cursor:pointer;border:none" onclick="shareResult()" id="shareBtn">📤 Поделиться результатом</button> <span id="shareRow" style="display:inline-flex;gap:8px;flex-wrap:wrap"></span>
     <div class="alt" id="altBlock"></div>
     <div class="note">В браузере — заранее написанный фрагмент, чтобы показать механику выборов. В приложении текст пишет нейросеть в реальном времени под ваши решения, и начало каждой истории бесплатно.</div>
   </div>
@@ -111,6 +111,20 @@ function shareResult(){
   } else if (navigator.clipboard) {
     navigator.clipboard.writeText(text);
     document.getElementById('shareBtn').textContent = '✓ Скопировано — вставьте куда угодно';
+  }
+  var row = document.getElementById('shareRow');
+  if(row && !row.dataset.done){
+    row.dataset.done = '1';
+    var enc = encodeURIComponent(text);
+    var tg = document.createElement('a');
+    tg.className = 'cta cta2'; tg.style.textDecoration = 'none';
+    tg.href = 'https://t.me/share/url?url=' + encodeURIComponent('https://pvpro2008.github.io/interactive-stories/quiz.html') + '&text=' + encodeURIComponent('Мне в тесте выпала история «' + (window._quizResult||'?') + '» — какая интерактивная история ваша?');
+    tg.target = '_blank'; tg.textContent = '✈️ В Telegram';
+    var vk = document.createElement('a');
+    vk.className = 'cta cta2'; vk.style.textDecoration = 'none';
+    vk.href = 'https://vk.com/share.php?url=' + encodeURIComponent('https://pvpro2008.github.io/interactive-stories/quiz.html') + '&title=' + encodeURIComponent('Мне выпала история «' + (window._quizResult||'?') + '» — какая ваша?');
+    vk.target = '_blank'; vk.textContent = '🔵 В ВК';
+    row.appendChild(tg); row.appendChild(vk);
   }
 }
 </script>
