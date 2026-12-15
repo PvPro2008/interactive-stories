@@ -66,3 +66,23 @@ The earlier entry's «75% vs 33%» formulation described run1-3 (Russian corpus)
 published drop rates (qLOAD 14-29%, qDISP 78-89%) are numerically confirmed by this
 re-analysis — but their correct interpretation is the load-bearingness contrast above,
 not a quietness contrast. The inversion claim remains withdrawn pending run8.
+
+## 2026-12-15 (same evening, third entry) — BLAST RADIUS BOUNDED: run2 and run3 labels mostly survive; the collapse is specific to run5
+
+The same document-measure applied to the earlier corpora:
+
+- run2 («The Ashford Inheritance»): 13/15 atoms verified single-mention as claimed
+  (exceptions: Elspeth ×2, 1863 ×2 — both marginal). The inversion test there was
+  methodologically labelled correctly; its known limitation stands as originally
+  disclosed (non-blind compressor, calibration-grade not confirmation-grade).
+- run3 («Meridian Station»): 11/13 verified (exceptions: tray thirty-one ×3 —
+  a genuine mislabel of a repeated atom; medical evacuation ×2).
+- run5 (noir): 9/20 change label — the collapse is specific to this corpus.
+
+Why run5 specifically: its atoms are noir *clues*, and the genre convention is exactly
+to repeat clues in different phrasings across scenes (the frame mentioned in the studio,
+the gallery, the insurance report). The authorial intent classification was blind to this
+because clue-repetition is invisible when you wrote the clues yourself. The Victorian and
+sci-fi corpora repeat atoms less by genre accident, not by design — the correct lesson
+remains that intent is not a measurement, because run5 proves you cannot tell in advance
+which corpora will punish it.
