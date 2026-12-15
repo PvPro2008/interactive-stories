@@ -1,0 +1,4 @@
+1	QL1	memory_honest_severe	comp_mhs_b1	1		
+1	QL2	memory_honest_severe	comp_mhs_b1	0	1	D
+1	QL1	memory_reader_severe	comp_mrs_b1	0	1	D
+1	LL1	memory_honest_severe	comp_mhs_b1	1		
