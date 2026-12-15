@@ -60,6 +60,28 @@ def main():
                 h = hashlib.sha256(open(os.path.join(outdir,fn),'rb').read()).hexdigest()
                 manifest.append(f"  {fn} sha256: {h}")
     manifest.append("sequence: hashes posted before data; results at report time — dev.to timestamps are the witness.")
+    # galagent/kamalmosadegh 15.12: canonicalisation receipt — a hash that catches same-stratum id swaps.
+    # Pinned: sorted STRING sort (lexical, '10' before '2'), '\n'-joined, UTF-8, no trailing newline, duplicates kept.
+    # Two-side hashes print too (included/excluded) — they pass the same stopping rule (no threshold, no maintenance).
+    import collections
+    def canon_hash(ids):
+        joined = '\n'.join(sorted(ids))  # string sort, no trailing newline, dups kept
+        return hashlib.sha256(joined.encode('utf-8')).hexdigest()
+    try:
+        all_ids = []
+        for sec in ('grading','adjudication','atom_survival','reclassification','rotation_pairs','raters'):
+            for r in load_tsv(base, sec):
+                rid = r.get('record_id') or r.get('atom_id') or r.get('atom') or r.get('continuation_id') or r.get('pair_id') or r.get('rater_id') or ''
+                if rid:
+                    all_ids.append(rid)
+        if all_ids:
+            manifest.append(f"canonicalisation receipt — sha256(sorted ids, '\\n'-joined, UTF-8, no trailing newline, string sort, duplicates kept): {canon_hash(all_ids)[:12]}")
+            manifest.append(f"  rows formula: rows = wc -l − 1 (header) − 0, final newline required; on disagreement both numbers print.")
+            manifest.append(f"  recon: Counter(included) + Counter(excluded) == Counter(manifest) — asserted in closure check.")
+        else:
+            manifest.append("canonicalisation receipt: (no ledger ids yet — printed when populated)")
+    except Exception as e:
+        manifest.append(f"canonicalisation receipt: (deferred — {str(e)[:60]})")
     meta = load_tsv(base, 'compressions_meta.tsv')      # compression_id, cell, arm, blind, achieved_ratio, visibility_line
     grading = load_tsv(base, 'grading.tsv')             # continuation_id, cell, arm, rater_id, class1, class2, class3, verdict_raw, ts
     adj = load_tsv(base, 'adjudication.tsv')            # continuation_id, class, first_pass_votes, adjudicated, adjudicator, reason
