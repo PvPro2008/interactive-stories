@@ -1,9 +1,18 @@
 #!/usr/bin/env bash
 # verify_chain.sh — stranger-side verification of the ingest hash chain.
+# Implements CHAIN_SPEC.md verdicts: empty = no chain yet (exit 0, silent);
+# torn last line reported as TORN (distinct from CHAIN BREAK); bytes as written.
 # Usage: verify_chain.sh <ingest_hashes.log>
-# Exits 0 if every line's prev matches the hash of the previous line, 1 otherwise.
 set -euo pipefail
 LOG="$1"
+if [[ ! -s "$LOG" ]]; then
+  exit 0  # empty = no chain yet, print nothing
+fi
+# torn check: last byte must be newline
+if [[ $(tail -c1 "$LOG" | xxd -p) != "0a" ]]; then
+  echo "TORN at last line: missing trailing newline (transport damage or crash mid-append, not tampering)"
+  exit 2
+fi
 PREV="GENESIS"
 N=0
 while IFS= read -r line; do
@@ -15,4 +24,4 @@ while IFS= read -r line; do
   fi
   PREV=$(sha256sum <<< "$line" | cut -d' ' -f1)
 done < "$LOG"
-echo "chain OK: $N lines verified"
+echo "chain OK: $N lines verified; head hash: $PREV"
