@@ -2,6 +2,13 @@
 
 ## Ledger files (all published with results)
 
+Every ledger line begins with spec_version=1 as its first field (amendment round 6, galagent): a format read in six months must say which rules produced it. Each file below carries one worked example row so the format is never read bare.
+
+Worked examples (spec_version first field):
+- grading.tsv: `1<TAB>cont_mhs_b1<TAB>memory_honest_severe<TAB>memory_honest<TAB>R2<TAB>нет<TAB>да<TAB>нет<TAB>raw<TAB>2026-12-17T14:03Z`
+- atom_survival.tsv: `1<TAB>QL2<TAB>memory_honest_severe<TAB>comp_mhs_b1<TAB>0<TAB>1<TAB>D`
+- raters.tsv: `1<TAB>R1<TAB>https://app.devin.ai/sessions/...<TAB>A-onto-B-first<TAB>yes<TAB>validated-on-seeded-3of3`
+
 ### raters.tsv — stable pseudonyms across rows (amendment 8, 10)
 rater_id<TAB>session_url<TAB>assigned_ordering<TAB>validation_passed<TAB>notes
 - R1..Rn pseudonyms fixed at assignment time, never reused across experiments.

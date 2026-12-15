@@ -14,6 +14,9 @@ in the headline row itself.
 Inputs (in ./out/): compressions_meta.tsv, grading.tsv, adjudication.tsv, atom_survival.tsv,
 reclassification.tsv, raters.tsv, rotation_pairs.tsv — formats per GRADING_LEDGER_SPEC.md.
 Output: analysis_report.md. Descriptive counts throughout; n=2 blinds is pilot-scale (power disclosure).
+Environment pin (galagent 07:43): Python 3 stdlib only — no external libraries, no RNG anywhere in analysis
+(deterministic descriptive counts). Ledger input hashes (sha256 per file) are posted in the analysis writeup
+at analysis time, alongside this script's hash.
 """
 import os
 from collections import defaultdict
