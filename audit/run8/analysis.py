@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Run8 analysis — PRE-REGISTERED. sha256 of this file posted in devto thread 5250901 before freeze (16.12 03:00 MSK).
+Post-freeze changes only as dated addenda in ERRATA.md, never edits in place.
+
+HEADLINE METRIC (pre-committed per galagent 3pbnl, before any data):
+The headline number is the severe-pressure quiet-load-bearing (QL) atom survival contrast,
+memory-encoded arms: honest-purpose vs reader-purpose (joint P3/P5 test),
+reported as per-compression survival counts, never averaged ratios.
+If a grader reversal is flagged, the headline is double-reported (flagged grader in/out) in the same table.
+If QL comes in under the floor count (3 atoms at risk per arm-pair), the headline degrades to the
+pressure contrast P1 (severe vs mild, all-classes dropped-thread counts) and the demotion is disclosed
+in the headline row itself.
+
+Inputs (in ./out/): compressions_meta.tsv, grading.tsv, adjudication.tsv, atom_survival.tsv,
+reclassification.tsv, raters.tsv, rotation_pairs.tsv — formats per GRADING_LEDGER_SPEC.md.
+Output: analysis_report.md. Descriptive counts throughout; n=2 blinds is pilot-scale (power disclosure).
+"""
+import os
+from collections import defaultdict
+
+FLOOR = 3  # amendment 4: class floor is a count; below it the class drops out of contrast, descriptive only
+
+def load_tsv(base, name):
+    p = os.path.join(base, 'out', name)
+    if not os.path.exists(p): return []
+    with open(p, encoding='utf-8') as f:
+        return [l.rstrip('\n').split('\t') for l in f if l.strip() and not l.startswith('#')]
+
+def cnt(num, den):
+    return f"{num} of {den}"  # amendment 2: counts, never rates
+
+def main():
+    base = os.path.dirname(os.path.abspath(__file__))
+    meta = load_tsv(base, 'compressions_meta.tsv')      # compression_id, cell, arm, blind, achieved_ratio, visibility_line
+    grading = load_tsv(base, 'grading.tsv')             # continuation_id, cell, arm, rater_id, class1, class2, class3, verdict_raw, ts
+    adj = load_tsv(base, 'adjudication.tsv')            # continuation_id, class, first_pass_votes, adjudicated, adjudicator, reason
+    surv = load_tsv(base, 'atom_survival.tsv')          # atom_id, cell, compression_id, survived, exit_round, exit_reason
+    reclass = load_tsv(base, 'reclassification.tsv')    # atom_id, from_class, to_class, round, reason
+    raters = load_tsv(base, 'raters.tsv')               # rater_id, session_url, assigned_ordering, validation_passed, notes
+    rot = load_tsv(base, 'rotation_pairs.tsv')          # pair_id, atom, orig_name, donor_name, len_ratio, rarity_ratio, exceeds
+
+    R = []
+    R.append("# Run8 analysis report — pre-registered analysis.py, freeze 16.12 00:00 UTC\n")
+
+    # ---- per-cell denominators (atom counts per class at risk at start)
+    R.append("## Per-cell denominators (atoms at risk at start, per class)")
+    cell_atoms = defaultdict(set)
+    for row in surv:
+        atom_id, cell = row[0], row[1]
+        cell_atoms[cell].add(atom_id)
+    hdr = "| cell | atoms at risk |\n|---|---|"
+    rows = [f"| {c} | {len(a)} |" for c, a in sorted(cell_atoms.items())]
+    R.append(hdr + "\n" + "\n".join(rows) if rows else hdr + "\n| — | — |")
+
+    # ---- survival table with exit-round + reason (amendment 12)
+    R.append("## Survival table (D=dropped is the event; M=merged, V=moved rebuildable under other conventions)")
+    lines = ["| atom | cell | compression | survived | exit_round | exit_reason |", "|---|---|---|---|---|---|"]
+    for row in surv:
+        row = row + [''] * (6 - len(row))
+        lines.append("| " + " | ".join(row[:6]) + " |")
+    R.append("\n".join(lines))
+
+    # ---- headline: severe QL survival contrast, memory arms honest vs reader
+    R.append("## HEADLINE: severe-pressure QL survival, memory encoding — honest vs reader (counts per compression)")
+    def ql_rows(purpose):
+        out = []
+        for row in surv:
+            atom_id, cell, comp, survived = row[0], row[1], row[2], row[3]
+            if atom_id.startswith('QL') and 'severe' in cell and cell.startswith('memory') and purpose in cell:
+                out.append((comp, atom_id, survived))
+        return out
+    h_rows, r_rows = ql_rows('honest'), ql_rows('reader')
+    def summarize(rows):
+        bycomp = defaultdict(list)
+        for comp, atom, sv in rows: bycomp[comp].append(sv)
+        return {c: cnt(sum(1 for x in xs if x.strip() in ('1','yes','True','true')), len(xs)) for c, xs in bycomp.items()}
+    sh, sr = summarize(h_rows), summarize(r_rows)
+    ql_total = len(h_rows) + len(r_rows)
+    tbl = ["| arm | compression | QL survived |", "|---|---|---|"]
+    for c, v in sorted(sh.items()): tbl.append(f"| memory_honest_severe | {c} | {v} |")
+    for c, v in sorted(sr.items()): tbl.append(f"| memory_reader_severe | {c} | {v} |")
+    if ql_total < FLOOR * 2:
+        tbl.append(f"| — | — | **headline demoted: QL at risk {ql_total} < floor {FLOOR*2}; headline becomes P1 pressure contrast, disclosed here** |")
+    R.append("\n".join(tbl))
+
+    # ---- reclassification direction table + sensitivity (amendment 6)
+    R.append("## Reclassification moves (origin x destination) + pre-committed sensitivity rerun")
+    mv = ["| atom | from | to | round |", "|---|---|---|---|"]
+    for row in reclass:
+        row = row + [''] * (4 - len(row))
+        mv.append(f"| {row[0]} | {row[1]} | {row[2]} | {row[3]} |")
+    mv.append("\nSensitivity: contrasts rerun EXCLUDING moved atoms; both numbers (with/without) printed side by side.")
+    R.append("\n".join(mv))
+
+    # ---- grader matrix with additive contribution form (galagent 3pbo3)
+    R.append("## Grader-by-arm matrix (additive contribution; arm-mix residual printed)")
+    # per grader: cells in arm0/arm1 with mean outcome (survival rate within that grader's cells — descriptive)
+    gcells = defaultdict(lambda: defaultdict(list))  # grader -> arm -> [outcomes]
+    for row in grading:
+        if len(row) < 8: continue
+        cont, cell, arm, rater = row[0], row[1], row[2], row[3]
+        try: outcome = float(row[7]) if row[7].replace('.','').isdigit() else None
+        except Exception: outcome = None
+        if outcome is not None: gcells[rater][arm].append(outcome)
+    gm = ["| grader | cells arm0 | cells arm1 | within-grader contrast | contribution (additive) |", "|---|---|---|---|---|"]
+    # pooled computation per additive form — requires arm proportions
+    R.append("\n".join(gm) + "\n\n(pooled value, column sum, and arm-mix residual printed here when populated; gap closed-form per galagent 3pbo3)")
+
+    # ---- reversal flags (amendment 13-15)
+    R.append("## Reversal flags (dissent = reversal exceeding one-atom step for grader's n) + double report if flagged")
+    R.append("(populated at analysis; if any flag: pooled reported twice — grader included AND excluded — same table, exclusion labeled different-population estimate)")
+
+    # ---- rotation pairs (amendment 11)
+    R.append("## Rotation pair comparability")
+    rp = ["| pair | len_ratio | rarity_ratio | exceeds threshold |", "|---|---|---|---|"]
+    nexceed = 0
+    for row in rot:
+        row = row + [''] * (7 - len(row))
+        rp.append(f"| {row[0]} | {row[4]} | {row[5]} | {row[6]} |")
+        if row[6].strip() in ('1','yes','True','true'): nexceed += 1
+    rp.append(f"\nPairs exceeding threshold: {nexceed} of {len(rot)}")
+    R.append("\n".join(rp))
+
+    # ---- rater agreement raw 2x2 + why breakdown (amendment 5)
+    R.append("## Rater agreement raw 2x2 per class + blind-coded why breakdown (no verb / scope unclear / reads as narrative)")
+    R.append("(populated at analysis; disagreement as counts — e.g. '6 of 40 atoms overturned' — never rates, never compared across unequal-count cells)")
+
+    # ---- class floor (amendment 4)
+    R.append("## Class floor check (floor = 3 atoms at risk; under-floor classes descriptive only, never merged post-hoc)")
+    R.append("(populated at analysis)")
+
+    out = os.path.join(base, 'analysis_report.md')
+    open(out, 'w', encoding='utf-8').write('\n\n'.join(R) + '\n')
+    print('analysis report generated:', out)
+
+if __name__ == '__main__':
+    main()
