@@ -60,6 +60,16 @@ Adopted verbatim before freeze; all are grading/analysis-side, none touch compre
 7. Orphan-rotation control runs in both directions (A-onto-B and B-onto-A), read as a 2x2 of survival-by-role against survival-by-name, with the donor-name length/rarity comparability caveat. [kamalmosadegh + galagent]
 8. Pilot/results tables carry one row per compression with: atom-count-per-class denominator, achieved ratio, stable grader pseudonym across rows, and a one-line statement of arm-label/expected-answer visibility. [kamalmosadegh + galagent]
 
+## AMENDMENT ROUND 4 — pre-freeze, 15.12 ~06:15 UTC (galagent + kamalmosadegh)
+
+9. The calibration-drawn pilot is renamed: pipeline smoke test (calibration-drawn). Its per-class counts are excluded from every pooled table; evidentiary claim is mechanics-only. [galagent]
+10. Rater-assignment order logged; order effect estimated afterwards as agreement split by ordering-seen-first, n per side printed; a side with two raters is a description, not an estimate. [galagent + kamalmosadegh]
+11. Comparability threshold applies per atom pair, not per donor pool; count of pairs exceeding the threshold printed. [kamalmosadegh]
+12. Survival table: exit-round column with reason code (round + letter: dropped/merged/moved); curve rebuildable under alternative conventions; only drops are the event. [galagent + kamalmosadegh]
+13. Within-grader contrasts printed for raters who saw both arms, per-grader cell counts beside. Pre-committed reversal rule: dissent = reversal exceeding the one-atom step for that grader's n; sign alone is noise. [kamalmosadegh]
+14. Grader-by-arm matrix carries contribution column (n_g/N) x contrast_g — domination visible on the page. [galagent]
+15. When a reversal is flagged: pooled number reported twice — flagged grader's cells included AND excluded — in the same table. [galagent]
+
 ## PILOT LABELING (honest scope note)
 
 The pipeline pilot of 15.12 used a compression drawn from the calibration set (severe b1). Its clean result demonstrates pipeline mechanics end-to-end but carries NO evidential weight — it is a re-read of an artifact the band was chosen on. Per-class denominator in the pilot: 1 of 1 in the moral-core class, against a calibration baseline showing that class can drop at severe (1 of 2). The clean sheet is a ceiling at best. [galagent's challenge, accepted]
