@@ -20,6 +20,14 @@ wearing inference's clothes. The analysis is descriptive by design; effect sizes
 If permutation nulls are ever added: pooled and residual draws from the same shuffles are correlated by
 construction — the two p-values are not independent evidence and must be reported as a joint check, not two
 findings (kamalmosadegh 08:27). Deterministic seed mandatory, no-RNG commitment would be voided and reposted.
+Unfreeze condition (galagent 15.12, adopted): the design reopens only if a failure turns up that is
+silent, plausible, has no maintenance path of its own, AND this receipt lets through. 'We stopped'
+is a decision with an overturn condition, not taste. Rejection examples for future check proposals:
+anything needing a threshold, an allowlist, or a definition someone must update is a check someone
+will eventually 'fix' by editing it — fails leg three.
+Manifest-file provenance invariant (kamalmosadegh): ledger/manifest files are written ONCE at ingest;
+analysis.py opens them read-only. Any step that regenerates a manifest from a split voids the
+independence of the rows= line — it becomes a fourth view of the same derivation.
 Environment pin (galagent 07:43): Python 3 stdlib only — no external libraries, no RNG anywhere in analysis
 (deterministic descriptive counts). Ledger input hashes (sha256 per file) are posted in the analysis writeup
 at analysis time, alongside this script's hash.
@@ -65,7 +73,8 @@ def main():
     # Two-side hashes print too (included/excluded) — they pass the same stopping rule (no threshold, no maintenance).
     import collections
     def canon_hash(ids):
-        joined = '\n'.join(sorted(ids))  # string sort, no trailing newline, dups kept
+        # byte-wise sort of UTF-8 bytes (== code-point order for UTF-8); NL-join injective for int ids
+        joined = '\n'.join(sorted(ids, key=lambda x: x.encode('utf-8')))
         return hashlib.sha256(joined.encode('utf-8')).hexdigest()
     try:
         all_ids = []
@@ -75,8 +84,11 @@ def main():
                 if rid:
                     all_ids.append(rid)
         if all_ids:
-            manifest.append(f"canonicalisation receipt — sha256(sorted ids, '\\n'-joined, UTF-8, no trailing newline, string sort, duplicates kept): {canon_hash(all_ids)[:12]}")
-            manifest.append(f"  rows formula: rows = wc -l − 1 (header) − 0, final newline required; on disagreement both numbers print.")
+            manifest.append(f"canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\\n'-joined, no trailing newline, duplicates kept): {canon_hash(all_ids)[:12]}")
+            manifest.append("  join is injective because ids are ints: no item can contain the separator.")
+            manifest.append("  side-hashes are LOCATORS not checks: manifest/included/excluded are three views of one derivation.")
+            manifest.append("  rows = wc -l − 1 (header) reads the FILE, independent of the partition — the one line that can disagree for a reason nobody in the analysis wrote.")
+            manifest.append("  provenance: manifest written once at ingest; analysis opens it read-only — a rewritten manifest makes every line a view of the same derivation.")
             manifest.append(f"  recon: Counter(included) + Counter(excluded) == Counter(manifest) — asserted in closure check.")
         else:
             manifest.append("canonicalisation receipt: (no ledger ids yet — printed when populated)")
