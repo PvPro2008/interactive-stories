@@ -172,23 +172,55 @@ def main():
 
     # ---- grader matrix with additive contribution form (galagent 3pbo3)
     R.append("## Grader-by-arm matrix (additive contribution; arm-mix residual printed)")
-    # per grader: cells in arm0/arm1 with mean outcome (survival rate within that grader's cells — descriptive)
+    # outcome measure (pre-committed, defined at freeze): a grading row is a binary failure flag —
+    # 1 if ANY of class1/class2/class3 is affirmative ('да'/'yes'/'1'/'true'), else 0.
+    # Rows are grouped per rater per arm; arms are the two purpose arms of the design.
+    def yn(x):
+        return x.strip().lower() in ('да','yes','1','true')
     gcells = defaultdict(lambda: defaultdict(list))  # grader -> arm -> [outcomes]
+    all_rows = []
+    malformed = 0
     for row in grading:
-        if len(row) < 8: continue
+        if len(row) < 7:
+            malformed += 1
+            continue
         cont, cell, arm, rater = row[0], row[1], row[2], row[3]
-        try: outcome = float(row[7]) if row[7].replace('.','').isdigit() else None
-        except Exception: outcome = None
-        if outcome is not None: gcells[rater][arm].append(outcome)
-    gm = ["| grader | cells arm0 | cells arm1 | within-grader contrast | contribution (additive) |", "|---|---|---|---|---|"]
-    # pooled computation per additive form — requires arm proportions
+        outcome = 1 if any(yn(x) for x in row[4:7]) else 0
+        gcells[rater][arm].append(outcome)
+        all_rows.append((rater, arm, outcome))
+    N = len(all_rows)
+    gm = ["| grader | n | arm means | within-grader contrast | contribution (n/N)xcontrast |", "|---|---|---|---|---|"]
+    total_contrib = 0.0
+    if N:
+        arms_present = sorted({a for _, a, _ in all_rows})
+        pooled = 0.0
+        if len(arms_present) == 2:
+            m = {a: [o for _, aa, o in all_rows if aa == a] for a in arms_present}
+            if all(m[a] for a in arms_present):
+                pooled = sum(m[arms_present[1]])/len(m[arms_present[1]]) - sum(m[arms_present[0]])/len(m[arms_present[0]])
+        for rater in sorted(gcells):
+            arms = gcells[rater]
+            n_g = sum(len(v) for v in arms.values())
+            means = {a: (sum(v)/len(v) if v else None) for a, v in arms.items()}
+            avail = [a for a in arms_present if means.get(a) is not None]
+            if len(avail) == 2:
+                contrast = means[avail[1]] - means[avail[0]]
+                contrib = (n_g / N) * contrast
+                total_contrib += contrib
+                gm.append(f"| {rater} | {n_g} | " +
+                          " / ".join(f"{a}: {means[a]:.3f}" for a in avail) +
+                          f" | {contrast:+.3f} | {contrib:+.4f} |")
+            else:
+                gm.append(f"| {rater} | {n_g} | single-arm only — not estimable | — | — |")
+        residual = pooled - total_contrib
+        gm.append(f"| **pooled** | {N} | — | **{pooled:+.3f}** | Σcontrib {total_contrib:+.4f} |")
+        gm.append(f"\nArm-mix residual (pooled − Σcontributions): {residual:+.4f} — printed, never hidden; nonzero means graders saw different arm mixes.")
+        # closure is an assertion, not a claim: contributions + residual must reproduce pooled exactly
+        assert abs(total_contrib + residual - pooled) < 1e-9, "grader-matrix closure failed"
+        gm.append("CLOSURE ASSERTION executed: Σcontributions + residual == pooled (identity holds by construction; assertion guards against NaN/implementation error). Malformed rows excluded from arithmetic: " + str(malformed))
+    else:
+        gm.append("| — | — | no grading rows yet | — | — |")
     R.append("\n".join(gm))
-    # kamalmosadegh 08:27 + galagent 08:40: remainder line — excluded rows NEVER excluded from arithmetic.
-    # closure is an assertion, not a claim: run fails if column + remainder != pooled.
-    R.append("""Remainder line: excluded rows (below floor) — same additive formula evaluated on excluded rows,
-flagged 'not estimable' as the noisiest number in the table; excluded share (cells and % of N) printed beside.
-CLOSURE ASSERTION: assert abs(column_sum + remainder - pooled) < 1e-9 — the run aborts if the accounting does not close.""")
-    # correlated-nulls footnote (kamalmosadegh 08:27) — recorded even though no permutation test runs at pilot n
 
     # ---- reversal flags (amendment 13-15)
     R.append("## Reversal flags (dissent = reversal exceeding one-atom step for grader's n) + double report if flagged")

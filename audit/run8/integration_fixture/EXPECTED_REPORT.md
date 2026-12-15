@@ -1,14 +1,14 @@
 ## MANIFEST (printed before all numbers)
-analysis.py sha256: c16ddd52c5fbd0761d435f72bb07a29438a4b9140e450bfda490a306c0c0f834
+analysis.py sha256: 09471b8c5462f99695a4f0fc0e3523fcc9259e4425c2e28bf0715ba9b211278d
 registration: devto thread 5250901, hash comments posted 2026-12-15 07:29Z (superseded) / 07:58Z / final-pre-freeze below
 inputs:
   atom_survival.tsv sha256: 4ccf68a89e30520b14db97f09889ac2a15f56d2aae0a87de0c5e9e7d1731f09c
-  grading.tsv sha256: 224d94de97ef82643b0eff04ff1e5e1ab026a46947388cf9080aafd1e5e77740
+  grading.tsv sha256: 45b8b909610447f531b3c61ecd4ccdba234ce931ecef78131d518aaf9e712436
   raters.tsv sha256: bf5c867ad4efa03681fab872d7b4c1f1dac252895c8aaf2a5858c1c971ab55b9
   reclassification.tsv sha256: 29a2582fbed8bddc1031f2c9dfb6767da81d205f30a457037451c4bb9a2742c1
   rotation_pairs.tsv sha256: 872b43162a6e9ec2ef78846fe65913f1575fd04a55322f2dad906e9e4c295195
 sequence: hashes posted before data; results at report time — dev.to timestamps are the witness.
-canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, no trailing newline, duplicates kept): b24d234a442a
+canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, no trailing newline, duplicates kept): d6e0fbb8f1e0
   join is injective because ids are ints: no item can contain the separator.
   side-hashes are LOCATORS not checks: manifest/included/excluded are three views of one derivation.
   rows = wc -l − 1 (header) reads the FILE, independent of the partition — the one line that can disagree for a reason nobody in the analysis wrote.
@@ -52,12 +52,14 @@ Sensitivity: contrasts rerun EXCLUDING moved atoms; both numbers (with/without) 
 
 ## Grader-by-arm matrix (additive contribution; arm-mix residual printed)
 
-| grader | cells arm0 | cells arm1 | within-grader contrast | contribution (additive) |
+| grader | n | arm means | within-grader contrast | contribution (n/N)xcontrast |
 |---|---|---|---|---|
+| R1 | 3 | memory_honest: 0.500 / memory_reader: 1.000 | +0.500 | +0.3000 |
+| R2 | 2 | memory_honest: 0.000 / memory_reader: 1.000 | +1.000 | +0.4000 |
+| **pooled** | 5 | — | **+0.667** | Σcontrib +0.7000 |
 
-Remainder line: excluded rows (below floor) — same additive formula evaluated on excluded rows,
-flagged 'not estimable' as the noisiest number in the table; excluded share (cells and % of N) printed beside.
-CLOSURE ASSERTION: assert abs(column_sum + remainder - pooled) < 1e-9 — the run aborts if the accounting does not close.
+Arm-mix residual (pooled − Σcontributions): -0.0333 — printed, never hidden; nonzero means graders saw different arm mixes.
+CLOSURE ASSERTION executed: Σcontributions + residual == pooled (identity holds by construction; assertion guards against NaN/implementation error). Malformed rows excluded from arithmetic: 0
 
 ## Reversal flags (dissent = reversal exceeding one-atom step for grader's n) + double report if flagged
 
