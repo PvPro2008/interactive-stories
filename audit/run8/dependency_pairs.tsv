@@ -1,0 +1,7 @@
+# PAIRID	evidence-substring	belief-substring
+# redesigned 15.12 pre-freeze after pilot exposed substring-containment flaws:
+# beliefs must be INFERRED propositions lexically distinct from evidence
+PB	отдельной строкой с отдельной ценой	очень точно знал
+PD	и есть покупатель	фонда никакого нет
+PA	сестра умерла раньше	передать было некому
+PE	имена почти исчезли	пометки о погоде

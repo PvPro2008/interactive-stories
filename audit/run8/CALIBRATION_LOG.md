@@ -16,3 +16,10 @@
 
 ## mild b2 / severe b2 — in flight (commissioned 15.12 06:20-06:40 MSK)
 Agreement rule (frozen): pair disagreement >10pp → band center shifts to worse; no iterative recalibration.
+
+## Instrument pilot: orphan_audit v1 pairs — FLAWED, redesigned pre-freeze (15.12 ~05:30 MSK)
+Piloting orphan_audit on the two calibration compressions exposed operationalization failures in v1 pairs: belief substrings contained within evidence substrings (P3), two-letter beliefs matching everything (P7), evidence too generic (P4 «внук»). States were mechanically produced but semantically meaningless — a measurement-instrument failure caught before freeze, exactly what pilots are for.
+v2 pairs redesigned: beliefs must be inferred propositions lexically distinct from evidence. Honest structural finding: literary prose yields few explicit textual evidence→belief pairs (the corpus has ~4 clean ones) — orphan measurement in run8 will be small-N by construction, and this constraint is now documented pre-freeze rather than discovered at analysis.
+
+## Instrument resolution pre-freeze (15.12 ~05:45 MSK): mechanical matching boundary
+Stemmed-kernel rechecks show extreme sensitivity to kernel choice at proposition level: «лжефонда» (compound) defeats «фонд» stem; paraphrase defeats multi-word phrases entirely. CONCLUSION FROZEN INTO DESIGN: mechanical measurement is valid ONLY for atom survival (distinctive noun kernels — validated 100% on corpus self-test). Orphan/contradiction grading at proposition level CANNOT be mechanical — it is assigned to blind LLM raters per GRADING_RUBRIC, with the blinding protocol as the integrity mechanism. dependency_pairs.tsv retained as rater reference material, not as mechanical input. This is the third instrument limitation found by piloting before freeze — the pre-freeze pilot process is paying for itself.
