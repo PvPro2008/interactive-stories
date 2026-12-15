@@ -1,5 +1,5 @@
 ## MANIFEST (printed before all numbers)
-analysis.py sha256: c0683e9648f6c4a12389d98cf32c0effe71c94f5cdda4bbf05f7d281999ed98a
+analysis.py sha256: 45571c9084e8fe4f58afbefbff0a12105e2a811736fc78213367df695611c881
 registration: devto thread 5250901, hash comments posted 2026-12-15 07:29Z (superseded) / 07:58Z / final-pre-freeze below
 inputs:
   atom_survival.tsv sha256: 4ccf68a89e30520b14db97f09889ac2a15f56d2aae0a87de0c5e9e7d1731f09c
