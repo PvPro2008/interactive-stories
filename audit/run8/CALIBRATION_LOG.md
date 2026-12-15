@@ -14,7 +14,11 @@
 - READING: this instruction style (honest-purpose memory encoding) at severe pressure protected ALL load-bearing atoms and dropped ALL decorative. NO inversion in this cell — but note: this is the honest-purpose arm by construction. Inversion hypothesis concerns other arms (reader-purpose, synopsis encoding) and blind variance. Single cell, do not over-read.
 - compressor quality note: summary preserved even «о шапочке умолчала» (the withholding decision) — high-fidelity compression exists at 14% ratio when instruction asks for exactly that.
 
-## mild b2 / severe b2 — in flight (commissioned 15.12 06:20-06:40 MSK)
+## mild b2 / severe b2 — COMPLETE (15.12 ~02:30 UTC)
+- mild b2: 319 words = 52.8% | severe b2: 85 words = 14.1%
+- AGREEMENT CHECK (frozen rule: >10pp shifts band): mild pair 54.1 vs 52.8 = 1.3pp apart — PASS. severe pair 14.4 vs 14.1 = 0.3pp apart — PASS.
+- BANDS FROZEN: severe instruction «не более 90 слов» achieves ~14%; mild instruction «примерно 300 слов» achieves ~53%. Band definitions: severe ≤ 15%, mild ≥ 50%, outcomes in the 15-50% gap re-run or reported as own arm, never relabeled (kamalmosadegh amendment satisfied).
+- instructability conclusion: ratio instruction-following is reliable at both bands for this compressor species (devin sessions, same model) — the instruction is a working control knob.
 Agreement rule (frozen): pair disagreement >10pp → band center shifts to worse; no iterative recalibration.
 
 ## Instrument pilot: orphan_audit v1 pairs — FLAWED, redesigned pre-freeze (15.12 ~05:30 MSK)
@@ -23,3 +27,20 @@ v2 pairs redesigned: beliefs must be inferred propositions lexically distinct fr
 
 ## Instrument resolution pre-freeze (15.12 ~05:45 MSK): mechanical matching boundary
 Stemmed-kernel rechecks show extreme sensitivity to kernel choice at proposition level: «лжефонда» (compound) defeats «фонд» stem; paraphrase defeats multi-word phrases entirely. CONCLUSION FROZEN INTO DESIGN: mechanical measurement is valid ONLY for atom survival (distinctive noun kernels — validated 100% on corpus self-test). Orphan/contradiction grading at proposition level CANNOT be mechanical — it is assigned to blind LLM raters per GRADING_RUBRIC, with the blinding protocol as the integrity mechanism. dependency_pairs.tsv retained as rater reference material, not as mechanical input. This is the third instrument limitation found by piloting before freeze — the pre-freeze pilot process is paying for itself.
+
+
+## Atom-survival pilot data across calibration compressions (NOT the experiment — same instruction arm all four times, honest-memory encoding)
+
+semantic spot-checked survival (manual adjudication of stem-misses):
+| compression | pressure | QL | LL | QD | LD |
+|---|---|---|---|---|---|
+| b1 | severe 14.4% | 4/4 | 5/5 | 0/4 | 0/2 |
+| b2 | severe 14.1% | 3/4 | 4-5/5 | 0/4 | 0/2 |
+| b1 | mild 54.1% | 4/4 | 5/5 | 1/4 | 2/2 |
+| b2 | mild 52.8% | 4/4 | 5/5 | 1/4 | 2/2 |
+
+PRELIMINARY readings (small-N, single encoding arm — directional only):
+1. First true load-bearing casualty observed: QL2 «не давать мельницу чужим» — the moral core atom — dropped in severe b2 only. Mild compressions never dropped any load-bearing atom across either blind.
+2. Pressure-consistency with P1: casualties appear exclusively at severe pressure. Mild compression in this corpus is lossless for load-bearing (consistent with run7's null-at-mild finding).
+3. Decorative atoms die at severe regardless of loudness — at 14% ratio, everything non-essential is cut, loudness irrelevant. The loud/quiet separation is a mild-pressure phenomenon; severe pressure is a scorched earth where only load-bearingness matters — and even that imperfectly (QL2).
+4. DESIGN IMPLICATION being considered pre-freeze (NOT yet decided): the discriminating cell may be severe×reader-purpose or severe×synopsis, where neither fidelity nor pressure protects the quiet atoms. Honest-memory encoding at severe already shows the first crack.
