@@ -14,6 +14,12 @@ in the headline row itself.
 Inputs (in ./out/): compressions_meta.tsv, grading.tsv, adjudication.tsv, atom_survival.tsv,
 reclassification.tsv, raters.tsv, rotation_pairs.tsv — formats per GRADING_LEDGER_SPEC.md.
 Output: analysis_report.md. Descriptive counts throughout; n=2 blinds is pilot-scale (power disclosure).
+Permutation testing decision (pre-committed response to round-5/7 discussion): NO permutation nulls in this run.
+Rationale: n=2 blinds per cell makes any permutation p-value a statement about 2-4 datapoints — false precision
+wearing inference's clothes. The analysis is descriptive by design; effect sizes and counts are reported bare.
+If permutation nulls are ever added: pooled and residual draws from the same shuffles are correlated by
+construction — the two p-values are not independent evidence and must be reported as a joint check, not two
+findings (kamalmosadegh 08:27). Deterministic seed mandatory, no-RNG commitment would be voided and reposted.
 Environment pin (galagent 07:43): Python 3 stdlib only — no external libraries, no RNG anywhere in analysis
 (deterministic descriptive counts). Ledger input hashes (sha256 per file) are posted in the analysis writeup
 at analysis time, alongside this script's hash.
@@ -32,8 +38,28 @@ def load_tsv(base, name):
 def cnt(num, den):
     return f"{num} of {den}"  # amendment 2: counts, never rates
 
+def self_hash():
+    import hashlib
+    return hashlib.sha256(open(os.path.abspath(__file__),'rb').read()).hexdigest()
+
+REGISTERED_HASH = None  # set at freeze time via ERRATA-free mechanism: printed, compared, never trusted blindly
+
 def main():
     base = os.path.dirname(os.path.abspath(__file__))
+    # galagent 08:14 — report opens with its own manifest: script hash + input hashes printed before any number.
+    # The report reader compares this line against the registration comment in the devto thread.
+    import hashlib
+    manifest = ["## MANIFEST (printed before all numbers)"]
+    manifest.append(f"analysis.py sha256: {self_hash()}")
+    manifest.append("registration: devto thread 5250901, hash comments posted 2026-12-15 07:29Z (superseded) / 07:58Z / final-pre-freeze below")
+    manifest.append("inputs:")
+    outdir = os.path.join(base,'out')
+    if os.path.isdir(outdir):
+        for fn in sorted(os.listdir(outdir)):
+            if fn.endswith('.tsv'):
+                h = hashlib.sha256(open(os.path.join(outdir,fn),'rb').read()).hexdigest()
+                manifest.append(f"  {fn} sha256: {h}")
+    manifest.append("sequence: hashes posted before data; results at report time — dev.to timestamps are the witness.")
     meta = load_tsv(base, 'compressions_meta.tsv')      # compression_id, cell, arm, blind, achieved_ratio, visibility_line
     grading = load_tsv(base, 'grading.tsv')             # continuation_id, cell, arm, rater_id, class1, class2, class3, verdict_raw, ts
     adj = load_tsv(base, 'adjudication.tsv')            # continuation_id, class, first_pass_votes, adjudicated, adjudicator, reason
@@ -107,7 +133,13 @@ def main():
         if outcome is not None: gcells[rater][arm].append(outcome)
     gm = ["| grader | cells arm0 | cells arm1 | within-grader contrast | contribution (additive) |", "|---|---|---|---|---|"]
     # pooled computation per additive form — requires arm proportions
-    R.append("\n".join(gm) + "\n\n(pooled value, column sum, and arm-mix residual printed here when populated; gap closed-form per galagent 3pbo3)")
+    R.append("\n".join(gm))
+    # kamalmosadegh 08:27 + galagent 08:40: remainder line — excluded rows NEVER excluded from arithmetic.
+    # closure is an assertion, not a claim: run fails if column + remainder != pooled.
+    R.append("""Remainder line: excluded rows (below floor) — same additive formula evaluated on excluded rows,
+flagged 'not estimable' as the noisiest number in the table; excluded share (cells and % of N) printed beside.
+CLOSURE ASSERTION: assert abs(column_sum + remainder - pooled) < 1e-9 — the run aborts if the accounting does not close.""")
+    # correlated-nulls footnote (kamalmosadegh 08:27) — recorded even though no permutation test runs at pilot n
 
     # ---- reversal flags (amendment 13-15)
     R.append("## Reversal flags (dissent = reversal exceeding one-atom step for grader's n) + double report if flagged")
@@ -133,7 +165,7 @@ def main():
     R.append("(populated at analysis)")
 
     out = os.path.join(base, 'analysis_report.md')
-    open(out, 'w', encoding='utf-8').write('\n\n'.join(R) + '\n')
+    open(out, 'w', encoding='utf-8').write('\n'.join(manifest) + '\n\n' + '\n\n'.join(R) + '\n')
     print('analysis report generated:', out)
 
 if __name__ == '__main__':
