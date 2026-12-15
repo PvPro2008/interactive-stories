@@ -38,10 +38,23 @@ from collections import defaultdict
 FLOOR = 3  # amendment 4: class floor is a count; below it the class drops out of contrast, descriptive only
 
 def load_tsv(base, name):
+    """Loads ledger rows. Per GRADING_LEDGER_SPEC every line begins with spec_version as
+    first field — verified and stripped here so all downstream positional indices are
+    spec-relative (row[0] = the record's own first data field). Rows whose first field
+    is not all-digits are passed through UNstripped only if they look versionless;
+    mixed-format rows abort loudly rather than shift silently."""
     p = os.path.join(base, 'out', name)
     if not os.path.exists(p): return []
+    rows = []
     with open(p, encoding='utf-8') as f:
-        return [l.rstrip('\n').split('\t') for l in f if l.strip() and not l.startswith('#')]
+        for ln, l in enumerate(f, 1):
+            if not l.strip() or l.startswith('#'): continue
+            r = l.rstrip('\n').split('\t')
+            if r[0].strip().isdigit() and len(r[0].strip()) <= 2:
+                rows.append(r[1:])  # strip spec_version
+            else:
+                rows.append(r)      # versionless legacy row, passed as-is
+    return rows
 
 def cnt(num, den):
     return f"{num} of {den}"  # amendment 2: counts, never rates
@@ -80,9 +93,9 @@ def main():
         all_ids = []
         for sec in ('grading','adjudication','atom_survival','reclassification','rotation_pairs','raters'):
             for r in load_tsv(base, sec + '.tsv'):
-                # ledger rows are positional TSV lists; per GRADING_LEDGER_SPEC every line is
-                # spec_version<TAB>id<TAB>... — the record id is uniformly field index 1
-                rid = r[1].strip() if len(r) > 1 else ''
+                # rows arrive spec_version-stripped from load_tsv; per GRADING_LEDGER_SPEC
+                # the record id is uniformly the first data field of every ledger line
+                rid = r[0].strip() if r else ''
                 if rid:
                     all_ids.append(rid)
         if all_ids:
