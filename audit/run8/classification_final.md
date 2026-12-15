@@ -41,3 +41,8 @@ Cell counts are ACTUAL counted occurrences (kernel-stem matching), published per
 ## Orphan-test predictions (pre-registered at freeze)
 - If compression drops QL atoms but keeps LL atoms, continuations will still resolve the finale shape (loud scaffold intact) but invent motives (quiet loss) — measure: false-motive invention rate.
 - шапочка: continuations from summaries that KEPT it will disproportionately invent its significance vs summaries that dropped it — the orphan-creation measurement.
+
+## Scene-measure validation (aiapikey amendment, pre-freeze 15.12 evening)
+Quiet/loud re-scored by document properties only, per aiapikey's critique: mentions AND distinct paragraphs (scenes), no authorial intent. Mechanical scorer: scene_check.py (published).
+
+Result: **15/15 atoms keep their label under the stricter measure.** Every L atom is loud by both count and distinct-paragraph spread (LL2 лес: 6 mentions across 3 paragraphs; LL1 завещание: 3 across 3). Every Q atom is single-mention single-paragraph. The classification is a property of the document, verified.
