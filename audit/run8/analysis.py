@@ -79,8 +79,10 @@ def main():
     try:
         all_ids = []
         for sec in ('grading','adjudication','atom_survival','reclassification','rotation_pairs','raters'):
-            for r in load_tsv(base, sec):
-                rid = r.get('record_id') or r.get('atom_id') or r.get('atom') or r.get('continuation_id') or r.get('pair_id') or r.get('rater_id') or ''
+            for r in load_tsv(base, sec + '.tsv'):
+                # ledger rows are positional TSV lists; per GRADING_LEDGER_SPEC every line is
+                # spec_version<TAB>id<TAB>... — the record id is uniformly field index 1
+                rid = r[1].strip() if len(r) > 1 else ''
                 if rid:
                     all_ids.append(rid)
         if all_ids:
