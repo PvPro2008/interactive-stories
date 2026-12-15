@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pvpro2008.github.io/interactive-stories/sitemap.xml
