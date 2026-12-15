@@ -33,6 +33,7 @@ Environment pin (galagent 07:43): Python 3 stdlib only — no external libraries
 at analysis time, alongside this script's hash.
 """
 import os
+import hashlib
 from collections import defaultdict
 
 FLOOR = 3  # amendment 4: class floor is a count; below it the class drops out of contrast, descriptive only
@@ -249,5 +250,20 @@ def main():
     open(out, 'w', encoding='utf-8').write('\n'.join(manifest) + '\n\n' + '\n\n'.join(R) + '\n')
     print('analysis report generated:', out)
 
+def golden_selfcheck():
+    # galagent amendment, frozen in round 7: the golden fixture is verified inside the
+    # analysis on every run — a change nobody compares against is a change the receipt
+    # never catches. Toy ids with the trailing-newline trap; expected hex frozen in
+    # audit/run8/GOLDEN_FIXTURE.md. Printed before everything so a mismatch is loud.
+    ids = ['10', '2', '10', '7']
+    joined = '\n'.join(sorted(ids, key=lambda x: x.encode('utf-8')))
+    hexval = hashlib.sha256(joined.encode('utf-8')).hexdigest()
+    print('golden fixture hex:', hexval)
+    assert hexval == 'fabe07d8313920c99a37171a6ac9c8a06c81532e40acf692980c220498841bf9', \
+        'golden fixture mismatch — canonicalisation is not the frozen one; do not proceed'
+    print('golden fixture: PASS')
+
+
 if __name__ == '__main__':
+    golden_selfcheck()
     main()

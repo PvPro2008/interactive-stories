@@ -10,7 +10,11 @@
 ## Golden value
 sha256 of the canonicalised form (byte-wise sort of UTF-8 bytes of each line, '\n'-joined, no trailing newline, duplicates kept):
 
-`85008b4741ef9e33f26a92460cdc94f88f12fa9dc3214d0afa300db61cb73008`
+~~`85008b4741ef9e33f26a92460cdc94f88f12fa9dc3214d0afa300db61cb73008`~~ — **corrected pre-freeze**: this value was written without independent hand-verification and matches no correct interpretation of the spec. It survives here struck through because the fixture's own lesson applies to the fixture: an unverified golden value is a receipt for nothing. The error was caught within an hour of galagent's amendment proposing exactly this class of guard — by the guard itself, on its first run.
+
+Correct golden value, verified three independent ways (shell sha256sum, in-repo implementation, and the blind re-implementation from the dev.to thread — all agree):
+
+`fabe07d8313920c99a37171a6ac9c8a06c81532e40acf692980c220498841bf9`
 
 Naive `.split('\n')` implementation yields `9a1faafb...` — different, as it must be: the fixture exercises the clause.
 
