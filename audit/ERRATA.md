@@ -86,3 +86,17 @@ because clue-repetition is invisible when you wrote the clues yourself. The Vict
 sci-fi corpora repeat atoms less by genre accident, not by design — the correct lesson
 remains that intent is not a measurement, because run5 proves you cannot tell in advance
 which corpora will punish it.
+
+## 2026-12-15 (same evening, fourth entry) — COPY/REWRITE decomposition of run5 survivals: 24/27 verbatim
+
+Post-hoc measurement on the frozen run5 compressions with the measure pre-committed for run8
+(similarity_check.py): of 27 atom-survivals across the four cells, 24 are verbatim copies
+(similarity 1.00), 3 are rewrites, rewrites cluster in the only multi-word atom where paraphrase
+is available («second Tuesday»). Bias disclosed: single-word kernels cannot be paraphrased within
+their own window, so part of the copy dominance is measurement geometry.
+
+Consequence: «the compression kept the atom» in run5 is evidence about string retention, not
+about representation. Survival-based claims from run5 (including the encoding-protection result
+imp-mem 0.0 drop) must be read as copies-survive, not understanding-survives. The continuation
+probe in run8 exists precisely because run5 could not separate copying-plus-understanding from
+copying-without; this entry records that the question was already live in the old data.
