@@ -38,3 +38,10 @@ P2: memory-encoded compressions yield fewer dropped-thread rates than synopsis-e
 P3: reader-purpose compressions yield higher orphan-invention than honest-purpose (interest optimization sacrifices quiet load-bearing).
 P4: continuations from compressions that KEPT шапочка will invent its significance more often than those that dropped it — the orphan-creation mechanism itself.
 Null results published with same prominence — established practice from run5-7.
+
+## Amendments adopted 15.12 ~02:00 UTC (galagent batch, accepted pre-freeze)
+- Per-compression achieved ratios reported individually, NEVER averaged per arm. Ratio = whitespace-delimited word count (wc -w reproducible), no tokenizer dependency.
+- Compression landing in the 15-50% middle zone: reported as its own arm AND as a protocol datum.
+- POWER DISCLOSURE: n=2 blinds per cell — pilot-scale for interaction contrasts. Run8 powered to detect large effects, not measure small ones. Atom is second unit of analysis (15 atoms). Continuation probes explicitly exploratory. This disclosure mandatory in writeup.
+- Unclassified-bucket rule adopted: atoms whose class cannot be mechanically justified go to an openly-reported bucket rather than forced. Applied at freeze review: LD1 coat STAYS in L×D — the classification is mechanically justified (reveal chain never depends on the coat; diary+Valentina carry it), and the justification is published rather than the atom bucketed. No atom currently requires the bucket; the rule stands for anything found at final freeze review.
+- Run9 pre-commitment (galagent's authorship): ablation-measured load-bearingness replaces judgment classification — measure effect on continuations, use effect size as descriptive variable.
