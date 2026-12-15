@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Run 8 pre-freeze package — compression under pressure</title>
+<style>body{font-family:Georgia,serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{font-size:1.5em}code{background:#f4f4f4;padding:1px 4px}li{margin:6px 0}.meta{color:#666;font-size:.9em}</style></head><body>
+<h1>Run 8 — pre-freeze replication package</h1>
+<p class="meta">Status: PRE-FREEZE (materials public before freeze per protocol; freeze target 16 December 2026 ~03:00 MSK). Nothing here is final until the freeze announcement in the dev.to thread — but nothing will be secretly changed either: any pre-freeze revision is logged in the file headers.</p>
+<p>Research question: when an LLM's memory of a narrative is compressed, does the compression preferentially destroy exactly what the story most depends on — and does that depend on <em>how hard</em> you compress, <em>what encoding</em> you compress into, and <em>what purpose</em> the compression serves?</p>
+<h2>Materials</h2>
+<ul>
+<li><a href="corpus_draft.txt">corpus_draft.txt</a> — «Мельница на отшибе», 604 words, domestic drama (fourth genre in series)</li>
+<li><a href="atoms_final.tsv">atoms_final.tsv</a> — 15 atoms with kernel stems and verified occurrence counts</li>
+<li><a href="classification_final.md">classification_final.md</a> — full 4-cell classification with constructed-cell disclosure</li>
+<li><a href="COMPRESSION_INSTRUCTIONS.md">COMPRESSION_INSTRUCTIONS.md</a> — 4 instruction variants (encoding × purpose)</li>
+<li><a href="CONTINUATION_PROBE_TEMPLATE.md">CONTINUATION_PROBE_TEMPLATE.md</a> — probe prompt (verbatim, all-Russian)</li>
+<li><a href="GRADING_RUBRIC.md">GRADING_RUBRIC.md</a> — failure classes 1-4, blinding protocol, frozen predictions</li>
+<li><a href="CALIBRATION_LOG.md">CALIBRATION_LOG.md</a> — pressure-band calibration data, all numbers published regardless of direction</li>
+</ul>
+<h2>Instruments (mechanical, public)</h2>
+<ul>
+<li><a href="occurrence_check2.py">occurrence_check2.py</a> — stemmed occurrence verification</li>
+<li><a href="atom_survival.py">atom_survival.py</a> — compression scorer (self-test on corpus = 100% all cells)</li>
+<li><a href="run8_orchestrator.py">run8_orchestrator.py</a> — 16-cell matrix definition</li>
+</ul>
+<p class="meta">Series context: <a href="../SYNTHESIS.md">SYNTHESIS.md</a> — runs 1-7 with replication materials, including three falsified hypotheses published at the same prominence as confirmations.</p>
+</body></html>
