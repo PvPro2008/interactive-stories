@@ -70,6 +70,11 @@ Adopted verbatim before freeze; all are grading/analysis-side, none touch compre
 14. Grader-by-arm matrix carries contribution column (n_g/N) x contrast_g — domination visible on the page. [galagent]
 15. When a reversal is flagged: pooled number reported twice — flagged grader's cells included AND excluded — in the same table. [galagent]
 
+## AMENDMENT ROUND 5 — pre-freeze, 15.12 ~07:00 UTC (kamalmosadegh)
+
+16. Contribution-column arithmetic caveat printed: (n_g/N) x contrast_g sums back to the pooled contrast only if each grader's arm-split matches the pool's. The residual (column sum minus pooled value) is printed as the arm-mix effect, so dominance is readable as volume vs mix. [kamalmosadegh]
+17. Sensitivity-row interpretation note: removing a flagged grader yields the pooled estimate over a DIFFERENT grader population, not the same estimate minus noise — reported as arguably the more honest number, labeled as such. [kamalmosadegh]
+
 ## PILOT LABELING (honest scope note)
 
 The pipeline pilot of 15.12 used a compression drawn from the calibration set (severe b1). Its clean result demonstrates pipeline mechanics end-to-end but carries NO evidential weight — it is a re-read of an artifact the band was chosen on. Per-class denominator in the pilot: 1 of 1 in the moral-core class, against a calibration baseline showing that class can drop at severe (1 of 2). The clean sheet is a ceiling at best. [galagent's challenge, accepted]
