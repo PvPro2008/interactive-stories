@@ -32,3 +32,37 @@ queued post-freeze; its result, whatever it shows, goes here.
 
 **Lesson, stated once:** a classification that requires knowing what the author meant is
 not a measurement. This is now a pre-registration requirement for all future corpora.
+
+## 2026-12-15 (same evening) — RUN5 RE-ANALYSIS COMPLETE: the quiet×load-bearing cell is empty; survival is predicted by load-bearingness, not frequency
+
+Re-analysis of the frozen run5 artifacts under document labels, atom-level survival
+(4 cells × 16 atoms, kernel presence in each compression):
+
+- doc-loud + load-bearing (7 atoms): survive 24/28 = **0.86**
+- doc-quiet + decorative (7 atoms): survive 5/28 = **0.18**
+- doc-loud + decorative (2 atoms: bakery, lille): survive 0/8 = **0.00**
+- doc-quiet + load-bearing: **the cell is empty — zero atoms.** The corpus contains no
+  textually-quiet load-bearing atoms at all, because its clues are all repeated.
+
+Three consequences, in ascending order of importance:
+
+1. The inversion hypothesis (quiet load-bearing atoms die first) is **untestable in run5** —
+   not falsified, not confirmed: the cell that would test it does not exist in this corpus.
+   Run8's corpus was specifically built with a non-empty quiet×load-bearing cell (QL1-QL4,
+   all verified single-mention) — which is the correct repair, already frozen.
+
+2. What run5 actually shows: survival tracks **load-bearingness, not textual frequency**.
+   Decorative atoms die at 82-100% whether loud or quiet; load-bearing atoms survive at 86%
+   despite several being «backgrounded» narratively. Compression in this corpus is
+   plot-sensitive, not frequency-sensitive. This is a *better* result than the inversion
+   would have been — and it is exactly why the mislabeling mattered: the original labels
+   made a frequency story out of what is actually a plot-sensitivity story.
+
+3. The loud-decorative zero (bakery, lille: repeated in text, dropped everywhere) is the
+   single most interesting atom-level fact in run5 and was invisible under the original
+   labels. Repetition does not save what the plot does not need.
+
+The earlier entry's «75% vs 33%» formulation described run1-3 (Russian corpus); run5's
+published drop rates (qLOAD 14-29%, qDISP 78-89%) are numerically confirmed by this
+re-analysis — but their correct interpretation is the load-bearingness contrast above,
+not a quietness contrast. The inversion claim remains withdrawn pending run8.
