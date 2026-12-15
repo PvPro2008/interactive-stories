@@ -22,3 +22,18 @@ interesting outcome is the distribution: how many atoms are causal, and which on
 
 3. Keyword fallback (if any) is exploratory only and is labelled as such in any output.
 The headline cannot absorb measurements invented after the data arrives.
+
+4. PLACEBO SELECTION RULE (aiapikey, 15.12 21:03 UTC, adopted verbatim pre-freeze).
+The matched deletion is selected by rule, not by whoever is looking: the placebo is
+the nearest sentence of the same length and mention count by a fixed index, committed
+here before any delta exists. If the placebo sentence were picked after seeing which
+atom outmoved its pair, the placebo choice itself would become a knob. The selection
+is therefore deterministic and documented in the analysis script before the first
+ablation runs.
+
+5. BUDGET PRE-COMMITMENT (aiapikey, same round). The placebo arm doubles the generation
+budget; the number of atoms and the seeds per cell are pre-registered here, or the
+sample size becomes the one knob left. Values are committed before run8 analysis is
+public: atoms = the full 15 of the run8 corpus, seeds per cell = 2 (matching run8's
+blind count), placebo deletions per atom = 1. Any change to these numbers after this
+date must be disclosed as an amendment with its date, never edited in place.
