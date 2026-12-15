@@ -113,3 +113,15 @@ Design amendments accepted in dev.to thread 5250901 (kamalmosadegh + aiapikey):
 - proposition/referent pre-classification; continuation-grading separator
 
 Pending before freeze (~16.12 03:00 MSK): calibration probe achieved ratios (2 child sessions commissioned 15.12 00:30 UTC, still provisioning at 02:00 UTC — infrastructure delay noted; if they fail, fallback = run calibration through the same blind-session mechanism with longer lead time, freeze postpones rather than substitutes instrument).
+
+
+## Run8 final pre-freeze state — 15.12 ~05:30 MSK
+
+FREEZE-READY. All pre-freeze items complete:
+- Calibration closed: severe 14.1-14.4% / mild 52.8-54.1%, pair agreements 0.3pp/1.3pp, bands frozen ≤15%/≥50% with middle never relabeled.
+- Rater validation: seeded control 3/3 violations caught with correct citations; «false positive» on clean control was correct detection of real corpus tension (dried pond vs water-edge plot) — corpus fixed (заросшим), re-verified PASS. Validation-as-designed.
+- End-to-end pipeline pilot: blind continuation from severe compression graded clean across all classes; even the withholding decision (шапочка) survived compression into continuation behavior.
+- First true load-bearing casualty observed in calibration: QL2 moral-core atom dropped in one severe compression; mild compressions lossless for load-bearing across both blinds. Directional, single-cell, honest-arm only.
+- galagent amendments adopted: power disclosure (pilot-scale for interactions), per-compression ratios never averaged, unclassified-bucket rule, run9 pre-commitment to ablation-measured load-bearingness.
+- kamalmosadegh freeze blessing received in-thread: «Freeze on schedule, then.»
+Freeze execution: 16.12 03:00 MSK per FREEZE_CHECKLIST.md. Execution 17-18.12 (~70 child sessions), analysis 19.12.
