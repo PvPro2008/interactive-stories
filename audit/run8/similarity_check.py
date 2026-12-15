@@ -8,10 +8,19 @@ decomposed into copy vs rewrite before any encoding claim is made.
 
 Measure: for each atom kernel and each compression that 'survives' it,
 normalised similarity = 1 - editdistance(kernel_stemmed, best_matching_window)/len.
-- similarity >= 0.9: COPY (carried verbatim, possibly trivially inflected)
-- similarity < 0.9:  REWRITE (paraphrase — stronger evidence of representation)
 
-Reported per cell as copy/share counts, never averaged away.
+Thresholds FROZEN at freeze time (aiapikey amendment — the threshold is the knob most
+likely to move after seeing scores, so it freezes with the script):
+- similarity >= 0.90: COPY (carried verbatim, possibly trivially inflected)
+- similarity 0.70-0.90: BORDERLINE — third bucket, never forced into either class;
+  a three-way split survives a threshold dispute, a two-way split does not
+- similarity 0.40-0.70: REWRITE (paraphrase — stronger evidence of representation)
+- similarity < 0.40: ABSENT
+
+Reported per cell as copy/borderline/rewrite counts, never averaged away.
+Pre-committed cross-table (aiapikey): survival type × whether the continuation USES
+the atom. COPY+used is cargo the continuation depends on; COPY+unused is cargo nobody
+looked at; REWRITE+used is the decisive cell for the encoding claim.
 If survival is mostly copies, the encoding claim weakens regardless of continuations.
 """
 import re
@@ -48,7 +57,8 @@ def measure(atom_phrase, compression_text):
     k = stem_text(atom_phrase)
     t = stem_text(compression_text)
     sim = best_similarity(k, t)
-    return sim, 'COPY' if sim >= 0.9 else ('REWRITE' if sim >= 0.4 else 'ABSENT')
+    cls = 'COPY' if sim >= 0.9 else ('BORDERLINE' if sim >= 0.7 else ('REWRITE' if sim >= 0.4 else 'ABSENT'))
+    return sim, cls
 
 if __name__ == '__main__':
     # smoke test only — real run post-freeze on actual compressions
