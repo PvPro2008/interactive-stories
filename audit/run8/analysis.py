@@ -33,7 +33,7 @@ Environment pin (galagent 07:43): Python 3 stdlib only — no external libraries
 at analysis time, alongside this script's hash.
 """
 import os
-import hashlib
+import hashlib, sys
 from collections import defaultdict
 
 FLOOR = 3  # amendment 4: class floor is a count; below it the class drops out of contrast, descriptive only
@@ -259,7 +259,9 @@ def golden_selfcheck():
     joined = '\n'.join(sorted(ids, key=lambda x: x.encode('utf-8')))
     hexval = hashlib.sha256(joined.encode('utf-8')).hexdigest()
     print('golden fixture hex:', hexval)
-    assert hexval == 'fabe07d8313920c99a37171a6ac9c8a06c81532e40acf692980c220498841bf9', \
+    if hexval != 'fabe07d8313920c99a37171a6ac9c8a06c81532e40acf692980c220498841bf9':
+        print('golden fixture: FAIL — expected fabe07d8313920c99a37171a6ac9c8a06c81532e40acf692980c220498841bf9 got', hexval)
+        sys.exit(1)
         'golden fixture mismatch — canonicalisation is not the frozen one; do not proceed'
     print('golden fixture: PASS')
 
