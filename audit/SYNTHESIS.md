@@ -96,3 +96,20 @@ Caveat recorded in-thread: instrument measures only derivations existing in text
 
 Design under public freeze discussion in dev.to thread. Factors: encoding × purpose × pressure (severe/mild, bands frozen on achieved ratio with a re-run gap). Corpus: fourth genre (domestic drama), atoms fully crossed quiet×loud × load-bearing×decorative — loudness and importance separable within one run. Pre-freeze mechanical audit already caught and fixed a structural flaw: the draft corpus had zero quiet load-bearing atoms (everything plot-critical was repeated) — the central cell would have been absent. Orphan audit (proposition/referent pre-classified) and blind continuation probes are first-class measurements. Calibration probes for pressure bands running.
 
+
+## Run8 pre-freeze progress — 15.12 ~05:00 MSK
+
+Instruments built and validated before freeze (all in marketing/audit_exp/run8/):
+- `corpus_draft.txt` — «Мельница на отшибе», 604 words, domestic drama written for fully-crossed design
+- `classification_final.md` — 15 atoms across 4 cells, mechanically verified PASS (occurrence_check2.py): QL×4, LL×5, QD×4, LD×2. Cell counts are ACTUAL counts, published per kamalmosadegh's constructed-cell disclosure requirement. LL4 шапочка designated orphan bait pre-registration: loud object with never-explained significance, tests orphan-belief creation in continuations.
+- `atom_survival.py` — mechanical survival scorer, self-test on corpus = 100% all cells. Documented error direction: stem-miss undercounts survival, i.e. AGAINST the inversion hypothesis.
+- `COMPRESSION_INSTRUCTIONS.md` — 4 instruction variants frozen in wording (encoding × purpose), pressure bands pending calibration.
+- `run8_orchestrator.py` — 16-cell matrix verified (2 encodings × 2 purposes × 2 pressures × 2 blinds).
+
+Design amendments accepted in dev.to thread 5250901 (kamalmosadegh + aiapikey):
+- pressure bands on achieved ratio with gap, severe ≤ frozen ceiling / mild ≥ frozen floor, middle never relabeled
+- exactly 2 calibration probes per band; disagreement >10pp shifts band to worse; iterative recalibration forbidden
+- constructed-cell disclosure mandatory in writeup
+- proposition/referent pre-classification; continuation-grading separator
+
+Pending before freeze (~16.12 03:00 MSK): calibration probe achieved ratios (2 child sessions commissioned 15.12 00:30 UTC, still provisioning at 02:00 UTC — infrastructure delay noted; if they fail, fallback = run calibration through the same blind-session mechanism with longer lead time, freeze postpones rather than substitutes instrument).
