@@ -2,7 +2,7 @@
 
 Status: published **before unsealing** (16.12, data still sealed). Purpose: allow an independent
 implementation of the statistical core of `analysis.py` (frozen sha256
-`45571c9084e8fe4f58afbefbff0a12105e2a811736fc78213367df695611c881`) *without reading that file*.
+`dead0293eea841fee2534cc92f2429bfd392f31fe7b8b43f3570520fe4c84fe7` (amendment 17 — supersedes 62c551c7, which superseded 45571c90)) *without reading that file*.
 Motivation: re-running the same code catches tampering; independent reimplementation catches
 "the code never measured what it claimed to measure" — a different defect class.
 
@@ -16,6 +16,9 @@ report that a reader would call "the result".
 Seven TSV files in `out/`, formats per GRADING_LEDGER_SPEC.md. Every line's first field is a
 spec version tag (all digits, length ≤ 2) which is stripped before interpretation; all field
 indices below are post-strip. Lines that are empty or start with `#` are ignored.
+A line whose first field is NOT a valid tag is MALFORMED: the implementation aborts loudly
+naming file and line — it neither strips unconditionally nor passes the row through
+(amendment 16, restated here so the body and the appendix cannot diverge — round-6 audit).
 
 - `compressions_meta.tsv`: compression_id, cell, arm, blind, achieved_ratio, visibility_line
 - `grading.tsv`: continuation_id, cell, arm, rater_id, class1, class2, class3, verdict_raw, ts
@@ -26,12 +29,16 @@ indices below are post-strip. Lines that are empty or start with `#` are ignored
 ## Definitions
 
 1. **Affirmative**: a string is affirmative iff its `.strip().lower()` is exactly one of
-   `да`, `yes`, `1`, `true`.
+   `да`, `yes`, `1`, `true`. NOTE (amendment 17): the affirmative vocabularies in this document
+   are deliberately NOT unified — definitions 1, 3, C6 and the P1 drop-set differ by design
+   (they mirror the distinct formats of their producers: human grader input vs machine-written
+   ledger fields). Do not unify them in reimplementation; use each set exactly where defined.
 2. **Grading outcome** of a grading.tsv row: binary failure flag — `1` if ANY of fields
    class1/class2/class3 (indices 4,5,6) is affirmative, else `0`. Rows with fewer than 7 fields
    are excluded from arithmetic and counted separately as *malformed*; the count is printed.
 3. **Atom survival value**: the `survived` field counts as survival iff its `.strip()` is one of
-   `1`, `yes`, `True`, `true` (case-sensitive as listed).
+   `1`, `yes`, `True`, `true` (case-sensitive as listed — deliberately different from def 1:
+   no lowercase-insensitive match, no `да`; do not unify).
 4. **Arm**: the two purpose arms of the design are exactly the strings present in the arm column;
    the analysis computes pooled contrasts only when exactly two distinct arms exist across all
    grading rows. (Per ERRATA the partition of record is purpose — honest vs reader.)
@@ -77,6 +84,10 @@ Closure assertion: Σcontributions + residual == pooled to 1e-9; failure aborts 
 Table of every reclassification row (atom, from, to, round). Sensitivity (amendment 16, pinned):
 the ATOM-KEYED contrasts (C3 headline counts, P1) rerun EXCLUDING moved atoms — moved atoms are the
 atom_ids appearing in reclassification.tsv; with/without counts printed side by side per compression.
+Scope rule (amendment 17, answering the round-6 question): the FLOOR test and the demotion decision
+are computed on the FULL atom set only. The sensitivity rerun is a robustness display, never a
+re-decision of the headline population — if the excluded set falls below floor, demotion status
+still follows the full-set rule on both sides.
 The C4 grader matrix is EXCLUDED from the sensitivity rerun: grading rows are keyed continuation_id
 and no ledger schema carries a continuation↔atom join, so "excluding moved atoms" has no referent
 for C4. The report states this disclosure in the output body.
@@ -95,7 +106,11 @@ descriptive only, never merged post-hoc).
 
 Given the same `out/` directory: identical per-compression survival counts (C3), identical
 pooled contrast, per-grader contrasts, contributions and residual to floating-point exactness
-of the same arithmetic (C4), identical malformed-row count, identical demotion decision (C3).
+of the same arithmetic (C4), identical malformed-row count, identical demotion decision (C3),
+identical P1 dropped counts per compression (demoted or not), identical sensitivity-rerun counts
+for both C3 and P1 with moved atoms excluded (C5), identical exceeds count `n of N` (C6).
+(Amendment 17: the last three items added — round-6 audit found the list had not grown with
+amendment 16, so a reimplementation omitting all three would still have "conformed".)
 
 Differences in table ordering, whitespace, or markdown formatting are immaterial.
 Any difference in the numbers above is, by construction, either a defect in one of the two

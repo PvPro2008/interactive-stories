@@ -98,3 +98,15 @@ Defects and resolutions:
 5. **C6 exceeds syntax undefined; pooled printed as +0.000 for arms≠2; 3-arm raters mislabeled single-arm.** Resolutions: exceeds pinned to lowercase-insensitive ('1','yes','true'); pooled line prints "not estimable" unless exactly 2 arms; raters with 3+ arms labeled multi-arm.
 
 Rehearsal: synthetic-fixture run verifies all five paths (headline counts, demotion floor arithmetic, exclusion arithmetic, P1 drop counts, exceeds counting, loud abort). Golden fixture passes.
+
+## Amendment 17 — round-6 audit closure (17.12, pre-unsealing; data still sealed)
+
+Triggered by qingfeng's round-6 review of the re-frozen spec against the reference implementation. Five findings, five resolutions:
+
+1. **P1 sensitivity rerun promised by spec but never computed** (same defect class round 5 found in C5). Resolution: P1 dropped-counts now rerun excluding moved atoms, printed side by side with the full-set counts in the sensitivity block.
+2. **Conformance list had not grown with amendment 16.** Resolution: "what a conforming reimplementation must reproduce" now includes identical P1 dropped counts, identical sensitivity-rerun counts for C3 and P1, and identical exceeds count.
+3. **Three divergent affirmative vocabularies undocumented.** Resolution: the divergence is declared deliberate at each point of use (def 1, def 3, C6) — the sets mirror the distinct formats of their producers; reimplementations must not unify them.
+4. **Stale docstring + body/appendix contradiction on malformed rows.** Resolution: load_tsv docstring corrected to actual behavior (loud abort for all malformed rows); the abort rule restated in the Inputs section so body and appendix cannot diverge.
+5. **FLOOR/sensitivity interaction undefined.** Resolution: pinned — the floor test and demotion decision are computed on the full atom set only; the sensitivity rerun is a robustness display, never a re-decision of the headline population.
+
+Rehearsal: integration fixture rerun, new P1 sensitivity rows hand-verified against fixture data (severe comp_mhs_b1 = 1 of 3 dropped: QL2; comp_mrs_b1 = 1 of 1: QL1). EXPECTED_REPORT.md regenerated. Golden fixture passes. New analysis.py sha256: `dead0293eea841fee2534cc92f2429bfd392f31fe7b8b43f3570520fe4c84fe7` (supersedes 62c551c7).

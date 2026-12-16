@@ -42,8 +42,8 @@ def load_tsv(base, name):
     """Loads ledger rows. Per GRADING_LEDGER_SPEC every line begins with spec_version as
     first field — verified and stripped here so all downstream positional indices are
     spec-relative (row[0] = the record's own first data field). Rows whose first field
-    is not all-digits are passed through UNstripped only if they look versionless;
-    mixed-format rows abort loudly rather than shift silently."""
+    is not a valid spec_version tag (all digits, len <= 2) abort the run loudly, naming
+    file and line — amendment 16/17: malformed rows never pass through, stripped or not."""
     p = os.path.join(base, 'out', name)
     if not os.path.exists(p): return []
     rows = []
@@ -209,6 +209,23 @@ def main():
         mv.append(f"| memory_honest_severe | {c} | {sh.get(c, '—')} | {shx.get(c, '0 of 0 — none left') } |")
     for c in sorted(set(sr) | set(srx)):
         mv.append(f"| memory_reader_severe | {c} | {sr.get(c, '—')} | {srx.get(c, '0 of 0 — none left') } |")
+    # amendment 17: P1 is atom-keyed too — the sensitivity rerun covers it per the C5 spec sentence.
+    # (round-6 audit: the spec promised P1 in the rerun; only C3 was implemented.)
+    def dropcount_excl(rows, excl):
+        bycomp = defaultdict(list)
+        for comp, atom, sv in rows:
+            if atom in excl: continue
+            bycomp[comp].append(sv)
+        return {c: cnt(sum(1 for x in xs if x.strip() in ('0','no','False','false')), len(xs)) for c, xs in bycomp.items()}
+    dsvx = dropcount_excl(pressure_rows('severe'), moved_atoms)
+    dmix = dropcount_excl(pressure_rows('mild'), moved_atoms)
+    mv.append("\n| pressure | compression | dropped (all atoms) | dropped (moved atoms excluded) |")
+    mv.append("|---|---|---|---|")
+    for c in sorted(set(dsv) | set(dsvx)):
+        mv.append(f"| severe | {c} | {dsv.get(c, '—')} | {dsvx.get(c, '0 of 0 — none left')} |")
+    for c in sorted(set(dmi) | set(dmix)):
+        mv.append(f"| mild | {c} | {dmi.get(c, '—')} | {dmix.get(c, '0 of 0 — none left')} |")
+    mv.append("\nSensitivity-scope rule (amendment 17, pinned after qingfeng round-6 question): the floor/demotion decision is computed on the FULL atom set only. The sensitivity rerun is a robustness display, never a re-decision of the headline population — if the excluded set falls below floor on one side, both sides' demotion status still follows the full-set rule, and the display simply shows the smaller counts.")
     mv.append("\nGrader-matrix (C4) sensitivity: NOT COMPUTABLE — grading rows are keyed continuation_id and no ledger schema carries a continuation↔atom join. Disclosed per pre-unsealing audit (qingfeng round 5), not silent.")
     R.append("\n".join(mv))
 

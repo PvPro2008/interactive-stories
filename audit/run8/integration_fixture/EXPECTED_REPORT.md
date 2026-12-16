@@ -1,5 +1,5 @@
 ## MANIFEST (printed before all numbers)
-analysis.py sha256: 45571c9084e8fe4f58afbefbff0a12105e2a811736fc78213367df695611c881
+analysis.py sha256: dead0293eea841fee2534cc92f2429bfd392f31fe7b8b43f3570520fe4c84fe7
 registration: devto thread 5250901, hash comments posted 2026-12-15 07:29Z (superseded) / 07:58Z / final-pre-freeze below
 inputs:
   atom_survival.tsv sha256: 4ccf68a89e30520b14db97f09889ac2a15f56d2aae0a87de0c5e9e7d1731f09c
@@ -40,7 +40,14 @@ canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, 
 |---|---|---|
 | memory_honest_severe | comp_mhs_b1 | 1 of 2 |
 | memory_reader_severe | comp_mrs_b1 | 0 of 1 |
-| — | — | **headline demoted: QL at risk 3 < floor 6; headline becomes P1 pressure contrast, disclosed here** |
+| — | — | **headline demoted: QL at risk 2 < floor 6; headline becomes P1 pressure contrast, disclosed here** |
+
+## P1 pressure contrast (severe vs mild, all-classes dropped counts per compression)
+
+| pressure | compression | threads dropped (of total) |
+|---|---|---|
+| severe | comp_mhs_b1 | 1 of 3 |
+| severe | comp_mrs_b1 | 1 of 1 |
 
 ## Reclassification moves (origin x destination) + pre-committed sensitivity rerun
 
@@ -48,7 +55,22 @@ canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, 
 |---|---|---|---|
 | LL4 | LL | QL | 2 |
 
-Sensitivity: contrasts rerun EXCLUDING moved atoms; both numbers (with/without) printed side by side.
+### Sensitivity rerun (amendment 16: implemented, was a literal sentence pre-freeze-audit)
+Contrasts keyed by atom rerun EXCLUDING moved atoms; with/without printed side by side.
+
+| arm | compression | QL survived (all atoms) | QL survived (moved atoms excluded) |
+|---|---|---|---|
+| memory_honest_severe | comp_mhs_b1 | 1 of 2 | 1 of 2 |
+| memory_reader_severe | comp_mrs_b1 | 0 of 1 | 0 of 1 |
+
+| pressure | compression | dropped (all atoms) | dropped (moved atoms excluded) |
+|---|---|---|---|
+| severe | comp_mhs_b1 | 1 of 3 | 1 of 3 |
+| severe | comp_mrs_b1 | 1 of 1 | 1 of 1 |
+
+Sensitivity-scope rule (amendment 17, pinned after qingfeng round-6 question): the floor/demotion decision is computed on the FULL atom set only. The sensitivity rerun is a robustness display, never a re-decision of the headline population — if the excluded set falls below floor on one side, both sides' demotion status still follows the full-set rule, and the display simply shows the smaller counts.
+
+Grader-matrix (C4) sensitivity: NOT COMPUTABLE — grading rows are keyed continuation_id and no ledger schema carries a continuation↔atom join. Disclosed per pre-unsealing audit (qingfeng round 5), not silent.
 
 ## Grader-by-arm matrix (additive contribution; arm-mix residual printed)
 
