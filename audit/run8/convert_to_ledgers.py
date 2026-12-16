@@ -106,28 +106,39 @@ with open(os.path.join(BASE, 'out', 'atom_survival.tsv'), 'w', encoding='utf-8')
 print('atom_survival:', len(sr), 'rows')
 
 # ---------- raters.tsv ----------
+# pseudonyms key on SESSION ids (one session = one rater-person); per-cell numbers 1/2
+# in verdicts json are scheduling slots, not identities — mapping must join on session.
 mapping = json.load(open(os.path.join(BASE, 'rater_mapping.json'), encoding='utf-8'))
-rr = {}
+sessions = sorted({item['session'] for item in mapping if item.get('session')})
+sess2r = {s: f'R{i+1}' for i, s in enumerate(sessions)}
+# rewrite grading rows to use session-keyed pseudonyms: grading rows were written with
+# per-cell slot numbers above — correct them here by re-deriving from verdicts.
+slot_to_pseudo = {}  # (cellblind, slot) -> pseudo, for grading correction
 for item in mapping:
-    rid = f"R{item['rater']}"
-    sess = item.get('session', '')
-    rr.setdefault((rid, item['cell']), sess)
-# unique rater rows
-rows = []
-for (rid, cellblind), sess in sorted(rr.items()):
-    rows.append(('1', rid, f'https://app.devin.ai/sessions/{sess}', '', '', ''))
-# dedupe rater ids — one row per rater per cell assignment is fine per spec? spec says one row per rater.
-# keep first occurrence per rater id
-seen_r = set()
-final_rows = []
-for r in rows:
-    if r[1] in seen_r: continue
-    seen_r.add(r[1])
-    final_rows.append(r)
+    if item.get('session'):
+        slot_to_pseudo[(item['cell'], item['rater'])] = sess2r[item['session']]
 with open(os.path.join(BASE, 'out', 'raters.tsv'), 'w', encoding='utf-8') as f:
-    for r in final_rows:
-        f.write('\t'.join(r) + '\n')
-print('raters:', len(final_rows), 'rows')
+    for s in sessions:
+        f.write('\t'.join(('1', sess2r[s], f'https://app.devin.ai/sessions/{s}', '', '', '')) + '\n')
+print('raters:', len(sessions), 'rows')
+# fix grading.tsv rater ids in-place
+fixed = []
+for line in open(os.path.join(BASE, 'out', 'grading.tsv'), encoding='utf-8'):
+    parts = line.rstrip('\n').split('\t')
+    cont_id = parts[1]  # cont_mhs_b1
+    cellblind = cont_id.replace('cont_', '', 1)
+    # expand abbreviation back: mhs_b1 -> memory_honest_severe_b1
+    abc, blind = cellblind.rsplit('_', 1)
+    full = {'mhs':'memory_honest_severe','mhm':'memory_honest_mild','mrs':'memory_reader_severe',
+            'mrm':'memory_reader_mild','shs':'synopsis_honest_severe','shm':'synopsis_honest_mild',
+            'srs':'synopsis_reader_severe','srm':'synopsis_reader_mild'}[abc] + '_' + blind
+    slot = int(parts[4][1:])  # R1 -> 1
+    pseudo = slot_to_pseudo.get((full, slot), parts[4])
+    parts[4] = pseudo
+    fixed.append('\t'.join(parts))
+with open(os.path.join(BASE, 'out', 'grading.tsv'), 'w', encoding='utf-8') as f:
+    f.write('\n'.join(fixed) + '\n')
+print('grading rater ids corrected:', len(fixed))
 
 # ---------- empty-format ledgers (headers-as-examples per spec; zero rows means nothing occurred) ----------
 for name in ('adjudication.tsv', 'reclassification.tsv', 'rotation_pairs.tsv'):
