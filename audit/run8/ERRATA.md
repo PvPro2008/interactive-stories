@@ -73,3 +73,13 @@ Five more defects from his re-audit, all addressed before unsealing:
 4. **Silent fallback paths now assert.** Pseudonym lookup misses print and assert zero (a spelling mismatch in the re-expansion table would previously have produced output indistinguishable from success). Missing verdict batch files print a WARNING line and per-batch row counts print beside the total, so a shrunken input can never again look like a complete one.
 
 5. **Sensitivity flips persist to file.** stemmer_sensitivity_summary.txt is written next to the TSV; the file itself notes that frozen analysis.py reads neither, and both publish alongside the report as converter-output evidence.
+
+## Dated addendum 6 — 2026-12-16, ~14:30 UTC (pre-unsealing) — the fourth Qingfeng round
+
+Three leftovers, all addressed before unsealing:
+
+1. **Unparsed verdicts are no longer graded.** He is right: a row the parser could not read was appended with blank class fields, and frozen analysis.py codes blanks as 0 — indistinguishable from a clean нет/нет/нет. An unreadable verdict would have silently become a negative one. Unparsed rows are now excluded from grading.tsv exactly like conflicted rows and carried in adjudication.tsv with the verdict fragment. The species is the one he named in round one: caught-and-then-counted is worse than uncaught, because it looks handled.
+
+2. **Adjudication rows now carry enough to adjudicate.** Conflicting restatements are recorded as class:first->second in order, plus the rater slot (pseudonymized downstream) and a verdict fragment sufficient to locate the original. Previously the row said only that a conflict existed, which is adjudication-input-shaped but not adjudication-input.
+
+3. **Manifest arithmetic correction — frozen-side, errata-only.** analysis.py's manifest sentence says "rows = wc -l − 1 (header) reads the FILE", but the converter writes no header lines, and must not: load_tsv would ingest a header as a data row. On these files wc -l IS the row count. The manifest text is therefore off by one in description, not in consequence — the closure arithmetic in the analyzer is unaffected because it never subtracts a header it doesn't receive. Since analysis.py is frozen, this line is the correction, and the discrepancy is disclosed rather than patched.

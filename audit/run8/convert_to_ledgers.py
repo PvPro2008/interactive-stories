@@ -56,7 +56,7 @@ def parse_verdict(text):
         v = m.group(2).lower()
         val = 'да' if v.startswith('да') or v == 'yes' else ('нет' if v.startswith('нет') or v == 'no' else v)
         if cls in seen_vals and seen_vals[cls] != val:
-            dups.append(cls)
+            dups.append((cls, seen_vals[cls], val))
         seen_vals[cls] = val
         out[cls] = val
     return out, dups
@@ -86,12 +86,20 @@ for bn in (1, 2, 3):
         seen.add(key)
         v, dups = parse_verdict(item.get('verdict', ''))
         if len(v) < 3:
+            # unparsed rows are NOT graded: frozen analysis codes blank classes as 0,
+            # which would silently read an unreadable verdict as a clean нет/нет/нет.
+            # they go to adjudication.tsv with full evidence instead (errata addendum 6)
             unparsed.append((cont_id, item['rater'], item.get('verdict','')[:60]))
+            for cls in ('class1', 'class2', 'class3'):
+                if cls not in v:
+                    dup_rows.append((cont_id, item['rater'], f'{cls}:UNPARSED|{item.get("verdict","")[:80]}'))
+            continue
         if dups:
             # conflicted rows are adjudication input, NOT parser input: excluded from grading.tsv
             # (frozen analysis.py never reads adjudication.tsv — so exclusion must happen here,
             #  disclosed in errata addendum 5)
-            dup_rows.append((cont_id, item['rater'], ','.join(dups)))
+            evidence = ';'.join(f'{cls}:{first}->{second}' for cls, first, second in dups)
+            dup_rows.append((cont_id, item['rater'], evidence + '|verdict:' + item.get('verdict','')[:80]))
             continue
         arm = cell.split('_')[1]  # purpose arm: honest|reader — the two-arm partition per analysis.py's own comment (see errata addendum 5)
         gr.append(('1', cont_id, cell, arm, f"R{item['rater']}",
