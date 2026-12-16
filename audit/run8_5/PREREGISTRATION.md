@@ -37,3 +37,9 @@ sample size becomes the one knob left. Values are committed before run8 analysis
 public: atoms = the full 15 of the run8 corpus, seeds per cell = 2 (matching run8's
 blind count), placebo deletions per atom = 1. Any change to these numbers after this
 date must be disclosed as an amendment with its date, never edited in place.
+
+6. HEAD-POSTING PROTOCOL (Qingfeng, 16.12, adopted verbatim pre-run). During active
+ingest the chain head is posted publicly after EVERY ingest batch, not at milestones:
+a stranger fetching twice in ten minutes holds two heads and must have a public string
+dating each. Milestone-only posting is acceptable only after the ledger is declared
+closed, and the closure itself is posted with the final head.
