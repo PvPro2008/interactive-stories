@@ -1,0 +1,16 @@
+atom	host_idx	placebo_idx	host_len	placebo_len	host_mentions	placebo_mentions
+QL1	41	4	58	23	1	0
+QL2	9	4	27	23	1	0
+QL3	26	10	4	4	1	0
+QL4	36	4	26	23	1	0
+LL1	30	4	22	23	1	0
+LL2	22	42	5	5	1	0
+LL3	6	31	25	23	1	1
+LL4	30	4	22	23	1	0
+LL5	25	4	22	23	1	0
+QD1	13	18	15	15	1	0
+QD2	14	18	16	15	1	0
+QD3	5	12	10	10	1	0
+QD4	14	18	16	15	1	0
+LD1	0	4	23	23	1	0
+LD2	8	12	10	10	1	0
