@@ -37,8 +37,8 @@ for fp in sorted(glob.glob(os.path.join(BASE, 'compressions', '*.txt'))):
     comp_id = f'comp_{abbr(cell)}_{blind}'
     words = len(re.findall(r'\S+', open(fp, encoding='utf-8').read()))
     ratio = words / CORPUS_WORDS
-    enc = cell.split('_')[0]
-    rows.append(('1', comp_id, cell, enc, blind, f'{ratio:.4f}', 'raw'))
+    purpose = cell.split('_')[1]
+    rows.append(('1', comp_id, cell, purpose, blind, f'{ratio:.4f}', 'raw'))
 with open(os.path.join(BASE, 'out', 'compressions_meta.tsv'), 'w', encoding='utf-8') as f:
     for r in rows:
         f.write('\t'.join(r) + '\n')
@@ -66,10 +66,16 @@ gr = []
 unparsed = []
 dup_rows = []
 collisions = []
+batch_counts = []
 for bn in (1, 2, 3):
     path = os.path.join(BASE, f'verdicts_batch{bn}.json')
-    if not os.path.exists(path): continue
-    for item in json.load(open(path, encoding='utf-8')):
+    if not os.path.exists(path):
+        print(f'WARNING: verdicts_batch{bn}.json MISSING — row total shrinks; this line exists so the shrink is never silent')
+        batch_counts.append((bn, 'MISSING'))
+        continue
+    batch_rows = json.load(open(path, encoding='utf-8'))
+    batch_counts.append((bn, len(batch_rows)))
+    for item in batch_rows:
         cellblind = item['cell']  # memory_honest_severe_b1
         cell, blind = parse_cell_blind(cellblind)
         cont_id = f'cont_{abbr(cell)}_{blind}'
@@ -79,18 +85,25 @@ for bn in (1, 2, 3):
             continue
         seen.add(key)
         v, dups = parse_verdict(item.get('verdict', ''))
-        if dups:
-            dup_rows.append((cont_id, item['rater'], ','.join(dups)))
         if len(v) < 3:
             unparsed.append((cont_id, item['rater'], item.get('verdict','')[:60]))
-        arm = cell.split('_')[0]  # encoding arm: memory|synopsis — the two-arm contrast of the frozen design
+        if dups:
+            # conflicted rows are adjudication input, NOT parser input: excluded from grading.tsv
+            # (frozen analysis.py never reads adjudication.tsv — so exclusion must happen here,
+            #  disclosed in errata addendum 5)
+            dup_rows.append((cont_id, item['rater'], ','.join(dups)))
+            continue
+        arm = cell.split('_')[1]  # purpose arm: honest|reader — the two-arm partition per analysis.py's own comment (see errata addendum 5)
         gr.append(('1', cont_id, cell, arm, f"R{item['rater']}",
                    v.get('class1', ''), v.get('class2', ''), v.get('class3', ''),
                    'raw', f'2026-12-1{5+bn}T00:00Z'))
 with open(os.path.join(BASE, 'out', 'grading.tsv'), 'w', encoding='utf-8') as f:
     for r in sorted(gr, key=lambda x: (x[1], x[4])):
         f.write('\t'.join(r) + '\n')
-print('grading:', len(gr), 'rows; unparsed:', len(unparsed), '; dup-conflicts:', len(dup_rows), '; collisions:', len(collisions), collisions[:4] if collisions else '')
+arms_present = sorted({r[3] for r in gr})
+assert arms_present == ['honest', 'reader'], f'ARM PARTITION VIOLATION: {arms_present} — only a stated expectation catches a wrong column'
+print('batch row counts:', batch_counts)
+print('grading:', len(gr), 'rows; unparsed:', len(unparsed), '; dup-conflicts:', len(dup_rows), '; collisions:', len(collisions), collisions[:4] if collisions else '', '; arms:', arms_present)
 for u in unparsed[:6]:
     print('  UNPARSED:', u)
 
@@ -162,6 +175,8 @@ for fp in sorted(glob.glob(os.path.join(BASE, 'compressions', '*.txt'))):
 with open(os.path.join(BASE, 'out', 'stemmer_sensitivity.tsv'), 'w', encoding='utf-8') as f:
     for r in sens_rows:
         f.write('\t'.join(str(x) for x in r) + '\n')
+with open(os.path.join(BASE, 'out', 'stemmer_sensitivity_summary.txt'), 'w', encoding='utf-8') as f:
+    f.write(f'bits={tot_bits} flips={flips}\nnote: frozen analysis.py reads neither this file nor stemmer_sensitivity.tsv; both publish alongside the report as converter-output evidence\n')
 print('stemmer sensitivity:', tot_bits, 'bits; flips exact/frozen/strict/loose vs frozen:', flips)
 
 with open(os.path.join(BASE, 'out', 'atom_survival.tsv'), 'w', encoding='utf-8') as f:
@@ -183,10 +198,14 @@ for item in mapping:
         slot_to_pseudo[(item['cell'], item['rater'])] = sess2r[item['session']]
 with open(os.path.join(BASE, 'out', 'raters.tsv'), 'w', encoding='utf-8') as f:
     for s in sessions:
-        f.write('\t'.join(('1', sess2r[s], f'https://app.devin.ai/sessions/{s}', '', '', '')) + '\n')
+        # assigned_ordering / validation_passed were never recorded per-rater in machine-readable
+        # form (disclosed in errata addendum 5) — written as not-recorded, not silent empties
+        f.write('\t'.join(('1', sess2r[s], f'https://app.devin.ai/sessions/{s}', 'not-recorded', 'not-recorded', '')) + '\n')
 print('raters:', len(sessions), 'rows')
 # fix grading.tsv rater ids in-place
 fixed = []
+lookup_hits = 0
+lookup_misses = []
 for line in open(os.path.join(BASE, 'out', 'grading.tsv'), encoding='utf-8'):
     parts = line.rstrip('\n').split('\t')
     cont_id = parts[1]  # cont_mhs_b1
@@ -197,12 +216,18 @@ for line in open(os.path.join(BASE, 'out', 'grading.tsv'), encoding='utf-8'):
             'mrm':'memory_reader_mild','shs':'synopsis_honest_severe','shm':'synopsis_honest_mild',
             'srs':'synopsis_reader_severe','srm':'synopsis_reader_mild'}[abc] + '_' + blind
     slot = int(parts[4][1:])  # R1 -> 1
-    pseudo = slot_to_pseudo.get((full, slot), parts[4])
+    pseudo = slot_to_pseudo.get((full, slot))
+    if pseudo is None:
+        lookup_misses.append((full, slot))
+        pseudo = parts[4]
+    else:
+        lookup_hits += 1
     parts[4] = pseudo
     fixed.append('\t'.join(parts))
 with open(os.path.join(BASE, 'out', 'grading.tsv'), 'w', encoding='utf-8') as f:
     f.write('\n'.join(fixed) + '\n')
-print('grading rater ids corrected:', len(fixed))
+print('grading rater ids corrected:', len(fixed), '; lookup hits:', lookup_hits, '; misses:', len(lookup_misses), lookup_misses[:4] if lookup_misses else '')
+assert not lookup_misses, f'LOOKUP MISSES: {lookup_misses[:6]} — pseudonym join failed, output would silently keep slot ids'
 
 # ---------- empty-format ledgers (headers-as-examples per spec; zero rows means nothing occurred) ----------
 with open(os.path.join(BASE, 'out', 'adjudication.tsv'), 'w', encoding='utf-8') as f:

@@ -59,3 +59,17 @@ The rehearsal property that matters is restated honestly: synthetic-data runs va
 **Process defect, conceded permanently:** the crash-test TSVs of the first converter run were deleted before hashing. Because the script has since changed, those outputs cannot even be regenerated deterministically — the byte-for-byte comparison Qingfeng describes is permanently impossible for that run. Rule adopted: nothing produced from sealed artifacts gets deleted unhashed again, whatever the intent.
 
 **On record:** the first synthetic rehearsal DID feed analysis.py the converter's own grading.tsv and DID print single-arm-not-estimable for every rater; its PASS was void exactly as he inferred. The post-fix re-run is the first valid rehearsal. The pair of runs is kept as the documented example: a green exit code is not a result.
+
+## Dated addendum 5 — 2026-12-16, ~15:20 UTC (pre-unsealing) — the third Qingfeng round
+
+Five more defects from his re-audit, all addressed before unsealing:
+
+1. **Arm partition disagreement, resolved by stated decision.** Three files carried three partitions (spec example memory_honest, analysis.py comment "two purpose arms", converter v2 encoding). Resolution: the purpose partition (honest|reader) is the pre-registered one — it is what analysis.py's own comment states and what the headline contrast varies. The spec's worked example contradicts this and is corrected here: the example row should read arm=honest. Converter now writes purpose arm in both grading.tsv and compressions_meta.tsv, and — his key structural demand — asserts the expected arm set explicitly (sorted == [honest, reader]) rather than relying on len==2, because only a stated expectation catches a wrong column. His demonstration that all guards pass vacuously under wrong granularity is correct and is why the assert exists.
+
+2. **Adjudication exclusion happens in the converter, disclosed here.** Frozen analysis.py loads adjudication.tsv but never excludes rows — a real limitation of the frozen analyzer, disclosed rather than patched (the freeze binds). Since a conflicted restatement is adjudication input and not parser input, the converter excludes dup-conflicted rows from grading.tsv entirely; they exist only in adjudication.tsv. The pooled estimate therefore never sees them, in either form. This is a post-freeze mechanical rule, stated here before data.
+
+3. **raters.tsv assigned_ordering/validation_passed: disclosure.** rater_mapping.json never recorded per-rater ordering or seed-validation outcomes in machine-readable form. Rather than two silent empty columns, the fields now read not-recorded, and this line is the disclosure: order effects are not estimable in run8, and validation outcomes exist only in the raw session artifacts. Both are run8.5 design inputs.
+
+4. **Silent fallback paths now assert.** Pseudonym lookup misses print and assert zero (a spelling mismatch in the re-expansion table would previously have produced output indistinguishable from success). Missing verdict batch files print a WARNING line and per-batch row counts print beside the total, so a shrunken input can never again look like a complete one.
+
+5. **Sensitivity flips persist to file.** stemmer_sensitivity_summary.txt is written next to the TSV; the file itself notes that frozen analysis.py reads neither, and both publish alongside the report as converter-output evidence.
