@@ -51,13 +51,22 @@ D=dropped is the failure event; M/V are non-failure exits.
 Population: atom_survival rows where atom_id starts with `QL`, cell contains `severe`,
 cell starts with `memory`, and cell contains the purpose string (`honest` or `reader`).
 For each compression_id: `survived-count of total-at-risk` per C3-definition-3.
-Printed per compression per arm, sorted. If total QL atoms at risk across both arms is
+Printed per compression per arm, sorted. If total DISTINCT QL atom_ids across both arms is
 strictly less than 6 (2×FLOOR, FLOOR=3), the headline is demoted to the P1 pressure contrast
-and the demotion is disclosed in the headline row itself.
+and the demotion is disclosed in the headline row itself. (Amendment 16: distinct atom_ids,
+not rows — the same atom tracked across chained compressions must count once.)
+
+P1 pressure contrast definition (amendment 16 — was referenced but undefined pre-round-5):
+atom_survival rows where cell starts with `memory` and contains `severe` (vs `mild`),
+ALL atom classes. Per compression_id: dropped-count of total, where dropped means
+survived in {'0','no','False','false'}. Printed always — demoted or not.
 
 ### C4. Grader-by-arm matrix
 Per rater per arm: mean of grading outcomes. Within-grader contrast = mean(arm2) − mean(arm1),
-computable only for raters with rows in both arms (others print "single-arm only — not estimable").
+computable only for raters with rows in exactly 2 arms; raters with rows in 1 arm print
+"single-arm only — not estimable", raters in 3+ arms print "multi-arm (N) — not estimable as single number" (amendment 16).
+If the total set of arms present is not exactly 2, the pooled contrast and arm-mix residual print
+"not estimable" and the closure assertion is skipped (amendment 16).
 Contribution = (grader's total rows / all rows) × contrast.
 Pooled contrast = mean over all rows in arm2 − mean over all rows in arm1 (arm ordering:
 lexical sort of arm strings; arm2 − arm1).
@@ -65,12 +74,17 @@ Arm-mix residual = pooled − Σcontributions, printed never hidden.
 Closure assertion: Σcontributions + residual == pooled to 1e-9; failure aborts the run.
 
 ### C5. Reclassification moves + sensitivity
-Table of every reclassification row (atom, from, to, round). Sensitivity: all contrasts rerun
-EXCLUDING moved atoms; with/without numbers printed side by side.
+Table of every reclassification row (atom, from, to, round). Sensitivity (amendment 16, pinned):
+the ATOM-KEYED contrasts (C3 headline counts, P1) rerun EXCLUDING moved atoms — moved atoms are the
+atom_ids appearing in reclassification.tsv; with/without counts printed side by side per compression.
+The C4 grader matrix is EXCLUDED from the sensitivity rerun: grading rows are keyed continuation_id
+and no ledger schema carries a continuation↔atom join, so "excluding moved atoms" has no referent
+for C4. The report states this disclosure in the output body.
 
 ### C6. Rotation pairs
 Table: pair_id, len_ratio, rarity_ratio, exceeds-threshold flag. Count of exceeding pairs printed
-as `n of N`.
+as `n of N`. The exceeds field is parsed affirmative iff its lowercase form is in {'1','yes','true'}
+(amendment 16 — pinned after round-5 audit found the reference implementation's mixed-case set).
 
 ### C7. Descriptive-only blocks (no computation specified, populated at analysis)
 Reversal flags (with double-report rule if flagged), rater agreement raw 2×2 per class,
@@ -86,3 +100,11 @@ of the same arithmetic (C4), identical malformed-row count, identical demotion d
 Differences in table ordering, whitespace, or markdown formatting are immaterial.
 Any difference in the numbers above is, by construction, either a defect in one of the two
 implementations or an underspecification in this document — both are publishable findings.
+
+
+## Amendment 16 — malformed rows (16.12, pre-unsealing)
+
+Per the ledger spec every line carries a spec_version tag as its first field. A line whose first field
+is not a valid tag is MALFORMED: a conforming implementation must abort loudly (naming file and line),
+not strip unconditionally (which would shift every index) and not pass the row through silently
+(the superseded reference behavior). If the sealed data is uniform this never fires; that is the point.
