@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://pvpro2008.github.io/interactive-stories/</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/catalog.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/go.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/index.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/press.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/pricing.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/quiz.html</loc></url>
   <url><loc>https://pvpro2008.github.io/interactive-stories/blog/faq.html</loc></url>
   <url><loc>https://pvpro2008.github.io/interactive-stories/blog/index.html</loc></url>
   <url><loc>https://pvpro2008.github.io/interactive-stories/blog/night1.html</loc></url>
@@ -238,5 +245,23 @@
   <url><loc>https://pvpro2008.github.io/interactive-stories/blog/night97.html</loc></url>
   <url><loc>https://pvpro2008.github.io/interactive-stories/blog/night98.html</loc></url>
   <url><loc>https://pvpro2008.github.io/interactive-stories/blog/night99.html</loc></url>
-  <url><loc>https://pvpro2008.github.io/interactive-stories/</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/begi.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/dopusk.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/dvor.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/edem.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/eirik.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/hizhina.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/igrushki.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/iney.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/laguna.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/osobnyak.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/pererabotka.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/renessans.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/san-telmo.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/soobshchenie.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/stop-kadr.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/ty-kto-takaya.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/voskhozhdenie.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/zagadochnoe-foto.html</loc></url>
+  <url><loc>https://pvpro2008.github.io/interactive-stories/demo/zhemchuzhina.html</loc></url>
 </urlset>
