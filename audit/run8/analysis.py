@@ -54,7 +54,9 @@ def load_tsv(base, name):
             if r[0].strip().isdigit() and len(r[0].strip()) <= 2:
                 rows.append(r[1:])  # strip spec_version
             else:
-                rows.append(r)      # versionless legacy row, passed as-is
+                # spec assumes every line tagged; an untagged/malformed row must not pass silently
+                # (spec-strict reading would strip a data field and shift every index — worse)
+                raise ValueError(f'{name} line {ln}: first field {r[0][:20]!r} is not a spec_version tag — aborting loudly rather than shifting silently')
     return rows
 
 def cnt(num, den):
@@ -154,7 +156,8 @@ def main():
         for comp, atom, sv in rows: bycomp[comp].append(sv)
         return {c: cnt(sum(1 for x in xs if x.strip() in ('1','yes','True','true')), len(xs)) for c, xs in bycomp.items()}
     sh, sr = summarize(h_rows), summarize(r_rows)
-    ql_total = len(h_rows) + len(r_rows)
+    ql_atoms = {a for _, a, _ in h_rows} | {a for _, a, _ in r_rows}
+    ql_total = len(ql_atoms)  # distinct atom_ids — matches C1 'atoms at risk' definition (was rows pre-amendment-16)
     tbl = ["| arm | compression | QL survived |", "|---|---|---|"]
     for c, v in sorted(sh.items()): tbl.append(f"| memory_honest_severe | {c} | {v} |")
     for c, v in sorted(sr.items()): tbl.append(f"| memory_reader_severe | {c} | {v} |")
@@ -162,13 +165,51 @@ def main():
         tbl.append(f"| — | — | **headline demoted: QL at risk {ql_total} < floor {FLOOR*2}; headline becomes P1 pressure contrast, disclosed here** |")
     R.append("\n".join(tbl))
 
+    # ---- P1 pressure contrast (amendment 16: now computed, not just named) — severe vs mild,
+    # all atom classes, dropped-thread counts per compression, memory arms pooled by pressure.
+    # Printed always so the demoted headline — if it ever fires — has a defined number behind it.
+    R.append("## P1 pressure contrast (severe vs mild, all-classes dropped counts per compression)")
+    def pressure_rows(sev):
+        out = []
+        for row in surv:
+            atom_id, cell, comp, survived = row[0], row[1], row[2], row[3]
+            if cell.startswith('memory') and ((sev == 'severe' and 'severe' in cell) or (sev == 'mild' and 'mild' in cell)):
+                out.append((comp, atom_id, survived))
+        return out
+    def dropcount(rows):
+        bycomp = defaultdict(list)
+        for comp, atom, sv in rows: bycomp[comp].append(sv)
+        return {c: cnt(sum(1 for x in xs if x.strip() in ('0','no','False','false')), len(xs)) for c, xs in bycomp.items()}
+    p1 = ["| pressure | compression | threads dropped (of total) |", "|---|---|---|"]
+    dsv, dmi = dropcount(pressure_rows('severe')), dropcount(pressure_rows('mild'))
+    for c, v in sorted(dsv.items()): p1.append(f"| severe | {c} | {v} |")
+    for c, v in sorted(dmi.items()): p1.append(f"| mild | {c} | {v} |")
+    if not dsv and not dmi: p1.append("| — | — | no survival rows yet |")
+    R.append("\n".join(p1))
+
     # ---- reclassification direction table + sensitivity (amendment 6)
     R.append("## Reclassification moves (origin x destination) + pre-committed sensitivity rerun")
     mv = ["| atom | from | to | round |", "|---|---|---|---|"]
     for row in reclass:
         row = row + [''] * (4 - len(row))
         mv.append(f"| {row[0]} | {row[1]} | {row[2]} | {row[3]} |")
-    mv.append("\nSensitivity: contrasts rerun EXCLUDING moved atoms; both numbers (with/without) printed side by side.")
+    moved_atoms = {row[0].strip() for row in reclass if row and row[0].strip()}
+    mv.append("\n### Sensitivity rerun (amendment 16: implemented, was a literal sentence pre-freeze-audit)")
+    mv.append("Contrasts keyed by atom rerun EXCLUDING moved atoms; with/without printed side by side.")
+    def summarize_excl(rows, excl):
+        bycomp = defaultdict(list)
+        for comp, atom, sv in rows:
+            if atom in excl: continue
+            bycomp[comp].append(sv)
+        return {c: cnt(sum(1 for x in xs if x.strip() in ('1','yes','True','true')), len(xs)) for c, xs in bycomp.items()}
+    shx, srx = summarize_excl(h_rows, moved_atoms), summarize_excl(r_rows, moved_atoms)
+    mv.append("\n| arm | compression | QL survived (all atoms) | QL survived (moved atoms excluded) |")
+    mv.append("|---|---|---|---|")
+    for c in sorted(set(sh) | set(shx)):
+        mv.append(f"| memory_honest_severe | {c} | {sh.get(c, '—')} | {shx.get(c, '0 of 0 — none left') } |")
+    for c in sorted(set(sr) | set(srx)):
+        mv.append(f"| memory_reader_severe | {c} | {sr.get(c, '—')} | {srx.get(c, '0 of 0 — none left') } |")
+    mv.append("\nGrader-matrix (C4) sensitivity: NOT COMPUTABLE — grading rows are keyed continuation_id and no ledger schema carries a continuation↔atom join. Disclosed per pre-unsealing audit (qingfeng round 5), not silent.")
     R.append("\n".join(mv))
 
     # ---- grader matrix with additive contribution form (galagent 3pbo3)
@@ -211,14 +252,23 @@ def main():
                 gm.append(f"| {rater} | {n_g} | " +
                           " / ".join(f"{a}: {means[a]:.3f}" for a in avail) +
                           f" | {contrast:+.3f} | {contrib:+.4f} |")
-            else:
+            elif len(avail) == 1:
                 gm.append(f"| {rater} | {n_g} | single-arm only — not estimable | — | — |")
-        residual = pooled - total_contrib
-        gm.append(f"| **pooled** | {N} | — | **{pooled:+.3f}** | Σcontrib {total_contrib:+.4f} |")
-        gm.append(f"\nArm-mix residual (pooled − Σcontributions): {residual:+.4f} — printed, never hidden; nonzero means graders saw different arm mixes.")
+            else:
+                gm.append(f"| {rater} | {n_g} | multi-arm ({len(avail)}) — contrast defined for pairs only; not estimable as single number | — | — |")
+        residual = (pooled - total_contrib) if len(arms_present) == 2 else 0.0
+        if len(arms_present) == 2:
+            gm.append(f"| **pooled** | {N} | — | **{pooled:+.3f}** | Σcontrib {total_contrib:+.4f} |")
+            gm.append(f"\nArm-mix residual (pooled − Σcontributions): {residual:+.4f} — printed, never hidden; nonzero means graders saw different arm mixes.")
+        else:
+            gm.append(f"| **pooled** | {N} | — | **not estimable — arms present: {len(arms_present)} (need exactly 2)** | — |")
+            gm.append("\nArm-mix residual: not estimable — pooled contrast undefined for != 2 arms.")
         # closure is an assertion, not a claim: contributions + residual must reproduce pooled exactly
-        assert abs(total_contrib + residual - pooled) < 1e-9, "grader-matrix closure failed"
-        gm.append("CLOSURE ASSERTION executed: Σcontributions + residual == pooled (identity holds by construction; assertion guards against NaN/implementation error). Malformed rows excluded from arithmetic: " + str(malformed))
+        if len(arms_present) == 2:
+            assert abs(total_contrib + residual - pooled) < 1e-9, "grader-matrix closure failed"
+            gm.append("CLOSURE ASSERTION executed: Σcontributions + residual == pooled (identity holds by construction; assertion guards against NaN/implementation error). Malformed rows excluded from arithmetic: " + str(malformed))
+        else:
+            gm.append("Closure assertion skipped — no pooled contrast to close against. Malformed rows excluded from arithmetic: " + str(malformed))
     else:
         gm.append("| — | — | no grading rows yet | — | — |")
     R.append("\n".join(gm))
@@ -234,7 +284,7 @@ def main():
     for row in rot:
         row = row + [''] * (7 - len(row))
         rp.append(f"| {row[0]} | {row[4]} | {row[5]} | {row[6]} |")
-        if row[6].strip() in ('1','yes','True','true'): nexceed += 1
+        if row[6].strip().lower() in ('1','yes','true'): nexceed += 1  # amendment 16: syntax pinned — lowercase-insensitive lenient set, same as yn()
     rp.append(f"\nPairs exceeding threshold: {nexceed} of {len(rot)}")
     R.append("\n".join(rp))
 

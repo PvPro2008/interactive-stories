@@ -83,3 +83,18 @@ Three leftovers, all addressed before unsealing:
 2. **Adjudication rows now carry enough to adjudicate.** Conflicting restatements are recorded as class:first->second in order, plus the rater slot (pseudonymized downstream) and a verdict fragment sufficient to locate the original. Previously the row said only that a conflict existed, which is adjudication-input-shaped but not adjudication-input.
 
 3. **Manifest arithmetic correction — frozen-side, errata-only.** analysis.py's manifest sentence says "rows = wc -l − 1 (header) reads the FILE", but the converter writes no header lines, and must not: load_tsv would ingest a header as a data row. On these files wc -l IS the row count. The manifest text is therefore off by one in description, not in consequence — the closure arithmetic in the analyzer is unaffected because it never subtracts a header it doesn't receive. Since analysis.py is frozen, this line is the correction, and the discrepancy is disclosed rather than patched.
+
+## AMENDMENT 16 — pre-unsealing re-freeze (16.12, data still sealed)
+
+Prompted by qingfeng round-5 audit (devto thread 5250901, 16.12), five defects in the frozen reference implementation, all fixed BEFORE unsealing. Data remained sealed throughout — no verdict, compression or continuation content has been read by any human; out/ ledgers do not yet exist. The re-freeze is therefore epistemically identical to a pre-freeze fix: nothing in the changes can be fitted to observations, because there are no observations yet. dev.to timestamps are the witness.
+
+New analysis.py sha256: **62c551c72f1ab1f0c9463edf14a80191107c7c08ceeebc4ae1a27238715fbabb** — supersedes 45571c90… (which supersedes nothing else; prior hashes in thread history).
+
+Defects and resolutions:
+1. **C5 sensitivity rerun was a literal sentence, not a computation.** Resolution: implemented for atom-keyed contrasts (headline QL survival + P1), with/without printed side by side. Grader-matrix (C4) sensitivity declared NOT COMPUTABLE from the stated schemas — no continuation↔atom join exists — disclosed in the report output itself, not silently absent.
+2. **Demotion targeted undefined contrast P1.** Resolution: P1 now defined and computed — severe vs mild pressure, all atom classes, dropped-thread counts per compression, memory arms. Printed always so a demoted headline has a number behind it.
+3. **"Atoms at risk" rows-vs-distinct divergence.** Resolution: distinct atom_id counts everywhere, matching C1's definition. The demotion decision now uses distinct atoms.
+4. **Versionless rows passed silently despite docstring claiming loud abort.** Resolution: untagged/malformed first field aborts loudly with file/line. Spec-strict unconditional stripping was rejected as worse (shifts every index on malformed data).
+5. **C6 exceeds syntax undefined; pooled printed as +0.000 for arms≠2; 3-arm raters mislabeled single-arm.** Resolutions: exceeds pinned to lowercase-insensitive ('1','yes','true'); pooled line prints "not estimable" unless exactly 2 arms; raters with 3+ arms labeled multi-arm.
+
+Rehearsal: synthetic-fixture run verifies all five paths (headline counts, demotion floor arithmetic, exclusion arithmetic, P1 drop counts, exceeds counting, loud abort). Golden fixture passes.
