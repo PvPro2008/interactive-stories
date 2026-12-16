@@ -2,7 +2,7 @@
 
 ## Preconditions (verify first)
 1. All 16 compressions + 16 continuations + verdicts_batch{1,2,3}.json present in ~/marketing/audit_exp/run8/
-2. ingest_hashes.log hash-chain verified: `bash verify_chain.sh`
+2. ingest_hashes.log hash-chain verified: `bash verify_chain.sh ingest_hashes.log`
 3. convert_to_ledgers.py == blog-repo committed version: `diff ~/marketing/audit_exp/run8/convert_to_ledgers.py ~/blog-repo/audit/run8/convert_to_ledgers.py`
 4. analysis.py sha256 == 45571c9084e8fe4f58afbefbff0a12105e2a811736fc78213367df695611c881 (registered). If it does not match: STOP — post to thread, do not improvise.
 
