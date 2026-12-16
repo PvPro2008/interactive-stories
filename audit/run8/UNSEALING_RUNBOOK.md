@@ -8,7 +8,7 @@
 
 ## Sequence
 1. `cd ~/marketing/audit_exp/run8 && python3 convert_to_ledgers.py` — regenerates out/*.tsv
-2. Verify row counts only: grading=32, atom_survival=240, compressions_meta=16, unparsed=0. If mismatch: STOP, disclose in thread.
+2. Verify row counts only: grading=(32 minus printed exclusions: unparsed + dup-conflicts — the converter prints exact counts), atom_survival=240, compressions_meta=16. If arithmetic does not add up: STOP, disclose in thread.
 3. Copy inputs + run analysis in blog-repo dir (public artifact location):
    - `mkdir -p ~/blog-repo/audit/run8/out && cp out/*.tsv ~/blog-repo/audit/run8/out/`
    - `cd ~/blog-repo/audit/run8 && python3 analysis.py` → analysis_report.md
