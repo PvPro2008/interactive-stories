@@ -110,3 +110,30 @@ Triggered by qingfeng's round-6 review of the re-frozen spec against the referen
 5. **FLOOR/sensitivity interaction undefined.** Resolution: pinned — the floor test and demotion decision are computed on the full atom set only; the sensitivity rerun is a robustness display, never a re-decision of the headline population.
 
 Rehearsal: integration fixture rerun, new P1 sensitivity rows hand-verified against fixture data (severe comp_mhs_b1 = 1 of 3 dropped: QL2; comp_mrs_b1 = 1 of 1: QL1). EXPECTED_REPORT.md regenerated. Golden fixture passes. New analysis.py sha256: `dead0293eea841fee2534cc92f2429bfd392f31fe7b8b43f3570520fe4c84fe7` (supersedes 62c551c7).
+
+## Amendment 18 (17.12, pre-unsealing — qingfeng round-7 findings)
+
+Two defects found in round-7 audit of the amendment-17 freeze, both fixed before data unsealing:
+
+1. **Integration fixture rehearsed the exclusion paths zero times.** The only moved atom (LL4)
+   had no atom_survival row, so every "moved atoms excluded" cell equalled the all-atoms cell;
+   a reimplementation printing the full-set column twice would have reproduced EXPECTED_REPORT.md
+   exactly. Fixed: reclassification.tsv gained a QL-keyed moved atom (QL2, QL→LL — exercises the
+   C3 sensitive path, since QL2 already had survival rows) and atom_survival.tsv gained an LL4
+   row in memory_honest_severe comp_mhs_b1 with survived=0 (exercises the P1 sensitive path).
+   Hand-verified arithmetic pre-freeze: C3 honest severe comp_mhs_b1 = 1 of 2 all-atoms vs 1 of 1
+   excluded; P1 severe comp_mhs_b1 = 2 of 4 all-atoms vs 0 of 2 excluded. EXPECTED_REPORT.md
+   regenerated and byte-diffed against the rerun.
+2. **Vocabulary declarations did not fully ship, and the hardest pair had no principled reason.**
+   The deliberate-divergence note was present at def 1 and def 3 but missing at C6 and the P1
+   drop-set points of use. Worse: def 3 (survival) and the P1 drop-set read the SAME machine-written
+   column, so the human-vs-machine rationale did not cover them — their mixed-case asymmetry was
+   heritage, not design. Resolution: UNIFIED — both machine-column sets are now lowercase-insensitive
+   polarity forms ({'1','yes','true'} / {'0','no','false'}), since the machine writes digits `1`/`0`
+   and every listed superset is numerically equivalent on real data — a hygiene fix, not a semantic one.
+   The def-1 split (human grader input, includes да) remains deliberate and is now scoped correctly.
+   Points of use updated in ANALYSIS_SPEC.md.
+
+Rehearsal: integration fixture rerun byte-identical to regenerated EXPECTED_REPORT.md; golden
+fixture passes. New analysis.py sha256: `b5e492aadefceebd60764c8b5dd2f674cef1b7ce6e99c2407574bc85f2883bed`
+(supersedes dead0293, 62c551c7, 45571c90). Re-registered publicly pre-unsealing.

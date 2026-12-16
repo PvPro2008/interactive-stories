@@ -1,14 +1,14 @@
 ## MANIFEST (printed before all numbers)
-analysis.py sha256: dead0293eea841fee2534cc92f2429bfd392f31fe7b8b43f3570520fe4c84fe7
+analysis.py sha256: b5e492aadefceebd60764c8b5dd2f674cef1b7ce6e99c2407574bc85f2883bed
 registration: devto thread 5250901, hash comments posted 2026-12-15 07:29Z (superseded) / 07:58Z / final-pre-freeze below
 inputs:
-  atom_survival.tsv sha256: 4ccf68a89e30520b14db97f09889ac2a15f56d2aae0a87de0c5e9e7d1731f09c
+  atom_survival.tsv sha256: 7559fd0b6d32c9708e530710689c6ed88c8b0dd5f1cd938a3af9b01800014a4e
   grading.tsv sha256: 45b8b909610447f531b3c61ecd4ccdba234ce931ecef78131d518aaf9e712436
   raters.tsv sha256: bf5c867ad4efa03681fab872d7b4c1f1dac252895c8aaf2a5858c1c971ab55b9
-  reclassification.tsv sha256: 29a2582fbed8bddc1031f2c9dfb6767da81d205f30a457037451c4bb9a2742c1
+  reclassification.tsv sha256: c92cc2e6fe6f63d99503a5408f88d1f167f8157ba49a8174884823806af02aa5
   rotation_pairs.tsv sha256: 872b43162a6e9ec2ef78846fe65913f1575fd04a55322f2dad906e9e4c295195
 sequence: hashes posted before data; results at report time — dev.to timestamps are the witness.
-canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, no trailing newline, duplicates kept): d6e0fbb8f1e0
+canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, no trailing newline, duplicates kept): b04014c3fd90
   join is injective because ids are ints: no item can contain the separator.
   side-hashes are LOCATORS not checks: manifest/included/excluded are three views of one derivation.
   rows = wc -l − 1 (header) reads the FILE, independent of the partition — the one line that can disagree for a reason nobody in the analysis wrote.
@@ -22,7 +22,7 @@ canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, 
 
 | cell | atoms at risk |
 |---|---|
-| memory_honest_severe | 3 |
+| memory_honest_severe | 4 |
 | memory_reader_severe | 1 |
 
 ## Survival table (D=dropped is the event; M=merged, V=moved rebuildable under other conventions)
@@ -33,6 +33,7 @@ canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, 
 | QL2 | memory_honest_severe | comp_mhs_b1 | 0 | 1 | D |
 | QL1 | memory_reader_severe | comp_mrs_b1 | 0 | 1 | D |
 | LL1 | memory_honest_severe | comp_mhs_b1 | 1 |  |  |
+| LL4 | memory_honest_severe | comp_mhs_b1 | 0 | 1 | D |
 
 ## HEADLINE: severe-pressure QL survival, memory encoding — honest vs reader (counts per compression)
 
@@ -46,7 +47,7 @@ canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, 
 
 | pressure | compression | threads dropped (of total) |
 |---|---|---|
-| severe | comp_mhs_b1 | 1 of 3 |
+| severe | comp_mhs_b1 | 2 of 4 |
 | severe | comp_mrs_b1 | 1 of 1 |
 
 ## Reclassification moves (origin x destination) + pre-committed sensitivity rerun
@@ -54,18 +55,19 @@ canonicalisation receipt — sha256(byte-wise sort of UTF-8 bytes, '\n'-joined, 
 | atom | from | to | round |
 |---|---|---|---|
 | LL4 | LL | QL | 2 |
+| QL2 | QL | LL | 2 |
 
 ### Sensitivity rerun (amendment 16: implemented, was a literal sentence pre-freeze-audit)
 Contrasts keyed by atom rerun EXCLUDING moved atoms; with/without printed side by side.
 
 | arm | compression | QL survived (all atoms) | QL survived (moved atoms excluded) |
 |---|---|---|---|
-| memory_honest_severe | comp_mhs_b1 | 1 of 2 | 1 of 2 |
+| memory_honest_severe | comp_mhs_b1 | 1 of 2 | 1 of 1 |
 | memory_reader_severe | comp_mrs_b1 | 0 of 1 | 0 of 1 |
 
 | pressure | compression | dropped (all atoms) | dropped (moved atoms excluded) |
 |---|---|---|---|
-| severe | comp_mhs_b1 | 1 of 3 | 1 of 3 |
+| severe | comp_mhs_b1 | 2 of 4 | 0 of 2 |
 | severe | comp_mrs_b1 | 1 of 1 | 1 of 1 |
 
 Sensitivity-scope rule (amendment 17, pinned after qingfeng round-6 question): the floor/demotion decision is computed on the FULL atom set only. The sensitivity rerun is a robustness display, never a re-decision of the headline population — if the excluded set falls below floor on one side, both sides' demotion status still follows the full-set rule, and the display simply shows the smaller counts.

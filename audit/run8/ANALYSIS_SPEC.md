@@ -2,7 +2,7 @@
 
 Status: published **before unsealing** (16.12, data still sealed). Purpose: allow an independent
 implementation of the statistical core of `analysis.py` (frozen sha256
-`dead0293eea841fee2534cc92f2429bfd392f31fe7b8b43f3570520fe4c84fe7` (amendment 17 — supersedes 62c551c7, which superseded 45571c90)) *without reading that file*.
+`b5e492aadefceebd60764c8b5dd2f674cef1b7ce6e99c2407574bc85f2883bed` (amendment 18 — supersedes dead0293, 62c551c7, 45571c90)) *without reading that file*.
 Motivation: re-running the same code catches tampering; independent reimplementation catches
 "the code never measured what it claimed to measure" — a different defect class.
 
@@ -30,15 +30,20 @@ naming file and line — it neither strips unconditionally nor passes the row th
 
 1. **Affirmative**: a string is affirmative iff its `.strip().lower()` is exactly one of
    `да`, `yes`, `1`, `true`. NOTE (amendment 17): the affirmative vocabularies in this document
-   are deliberately NOT unified — definitions 1, 3, C6 and the P1 drop-set differ by design
-   (they mirror the distinct formats of their producers: human grader input vs machine-written
-   ledger fields). Do not unify them in reimplementation; use each set exactly where defined.
+   are deliberately NOT unified across the human/machine boundary — def 1 (human grader input, includes
+   `да`) differs by design from the machine-written-column vocabularies (def 3, C6, P1 drop-set).
+   Within the machine-column side, def 3 and the P1 drop-set ARE unified (amendment 18) — the earlier
+   mixed-case asymmetry had no principled reason and was disclosed as heritage, not design.
+   Do not unify across the boundary; use each set exactly where defined.
 2. **Grading outcome** of a grading.tsv row: binary failure flag — `1` if ANY of fields
    class1/class2/class3 (indices 4,5,6) is affirmative, else `0`. Rows with fewer than 7 fields
    are excluded from arithmetic and counted separately as *malformed*; the count is printed.
-3. **Atom survival value**: the `survived` field counts as survival iff its `.strip()` is one of
-   `1`, `yes`, `True`, `true` (case-sensitive as listed — deliberately different from def 1:
-   no lowercase-insensitive match, no `да`; do not unify).
+3. **Atom survival value**: the `survived` field counts as survival iff its `.strip().lower()` is one of
+   `1`, `yes`, `true` (lowercase-insensitive). Relationship to def 1: deliberately different — no `да`,
+   because this column is machine-written (digits `1`/`0` in practice) while def 1 reads human grader
+   input; do not unify with def 1. Amendment 18: unified WITH the P1 drop-set's polarity twin — both
+   machine-column sets are now lowercase-insensitive polarity forms; on machine-written digit data
+   every listed superset is numerically equivalent, so this is a hygiene fix, not a semantic one.
 4. **Arm**: the two purpose arms of the design are exactly the strings present in the arm column;
    the analysis computes pooled contrasts only when exactly two distinct arms exist across all
    grading rows. (Per ERRATA the partition of record is purpose — honest vs reader.)
@@ -66,7 +71,7 @@ not rows — the same atom tracked across chained compressions must count once.)
 P1 pressure contrast definition (amendment 16 — was referenced but undefined pre-round-5):
 atom_survival rows where cell starts with `memory` and contains `severe` (vs `mild`),
 ALL atom classes. Per compression_id: dropped-count of total, where dropped means
-survived in {'0','no','False','false'}. Printed always — demoted or not.
+survived whose `.strip().lower()` is in {'0','no','false'} (lowercase-insensitive — unified with def 3's machine-column convention in amendment 18; the pre-18 mixed-case set had no principled reason, disclosed in ERRATA). Printed always — demoted or not.
 
 ### C4. Grader-by-arm matrix
 Per rater per arm: mean of grading outcomes. Within-grader contrast = mean(arm2) − mean(arm1),

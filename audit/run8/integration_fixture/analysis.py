@@ -154,7 +154,7 @@ def main():
     def summarize(rows):
         bycomp = defaultdict(list)
         for comp, atom, sv in rows: bycomp[comp].append(sv)
-        return {c: cnt(sum(1 for x in xs if x.strip() in ('1','yes','True','true')), len(xs)) for c, xs in bycomp.items()}
+        return {c: cnt(sum(1 for x in xs if x.strip().lower() in ('1','yes','true')), len(xs)) for c, xs in bycomp.items()}
     sh, sr = summarize(h_rows), summarize(r_rows)
     ql_atoms = {a for _, a, _ in h_rows} | {a for _, a, _ in r_rows}
     ql_total = len(ql_atoms)  # distinct atom_ids — matches C1 'atoms at risk' definition (was rows pre-amendment-16)
@@ -179,7 +179,7 @@ def main():
     def dropcount(rows):
         bycomp = defaultdict(list)
         for comp, atom, sv in rows: bycomp[comp].append(sv)
-        return {c: cnt(sum(1 for x in xs if x.strip() in ('0','no','False','false')), len(xs)) for c, xs in bycomp.items()}
+        return {c: cnt(sum(1 for x in xs if x.strip().lower() in ('0','no','false')), len(xs)) for c, xs in bycomp.items()}
     p1 = ["| pressure | compression | threads dropped (of total) |", "|---|---|---|"]
     dsv, dmi = dropcount(pressure_rows('severe')), dropcount(pressure_rows('mild'))
     for c, v in sorted(dsv.items()): p1.append(f"| severe | {c} | {v} |")
@@ -201,7 +201,7 @@ def main():
         for comp, atom, sv in rows:
             if atom in excl: continue
             bycomp[comp].append(sv)
-        return {c: cnt(sum(1 for x in xs if x.strip() in ('1','yes','True','true')), len(xs)) for c, xs in bycomp.items()}
+        return {c: cnt(sum(1 for x in xs if x.strip().lower() in ('1','yes','true')), len(xs)) for c, xs in bycomp.items()}
     shx, srx = summarize_excl(h_rows, moved_atoms), summarize_excl(r_rows, moved_atoms)
     mv.append("\n| arm | compression | QL survived (all atoms) | QL survived (moved atoms excluded) |")
     mv.append("|---|---|---|---|")
@@ -216,7 +216,7 @@ def main():
         for comp, atom, sv in rows:
             if atom in excl: continue
             bycomp[comp].append(sv)
-        return {c: cnt(sum(1 for x in xs if x.strip() in ('0','no','False','false')), len(xs)) for c, xs in bycomp.items()}
+        return {c: cnt(sum(1 for x in xs if x.strip().lower() in ('0','no','false')), len(xs)) for c, xs in bycomp.items()}
     dsvx = dropcount_excl(pressure_rows('severe'), moved_atoms)
     dmix = dropcount_excl(pressure_rows('mild'), moved_atoms)
     mv.append("\n| pressure | compression | dropped (all atoms) | dropped (moved atoms excluded) |")

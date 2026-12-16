@@ -4,7 +4,7 @@
 1. All 16 compressions + 16 continuations + verdicts_batch{1,2,3}.json present in ~/marketing/audit_exp/run8/
 2. ingest_hashes.log hash-chain verified: `bash verify_chain.sh ingest_hashes.log`
 3. convert_to_ledgers.py == blog-repo committed version: `diff ~/marketing/audit_exp/run8/convert_to_ledgers.py ~/blog-repo/audit/run8/convert_to_ledgers.py`
-4. analysis.py sha256 == dead0293eea841fee2534cc92f2429bfd392f31fe7b8b43f3570520fe4c84fe7 (registered amendment 17, supersedes 62c551c7 / 45571c90). If it does not match: STOP — post to thread, do not improvise.
+4. analysis.py sha256 == b5e492aadefceebd60764c8b5dd2f674cef1b7ce6e99c2407574bc85f2883bed (registered amendment 18, supersedes dead0293 / 62c551c7 / 45571c90). If it does not match: STOP — post to thread, do not improvise.
 
 ## Sequence
 1. `cd ~/marketing/audit_exp/run8 && python3 convert_to_ledgers.py` — regenerates out/*.tsv
