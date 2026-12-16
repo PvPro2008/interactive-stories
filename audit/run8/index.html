@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Run 8 pre-freeze package — compression under pressure</title>
 <style>body{font-family:Georgia,serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{font-size:1.5em}code{background:#f4f4f4;padding:1px 4px}li{margin:6px 0}.meta{color:#666;font-size:.9em}</style></head><body>
 <h1>Run 8 — pre-freeze replication package</h1>
-<p class="meta">Status: PRE-FREEZE (materials public before freeze per protocol; freeze target 16 December 2026 ~03:00 MSK). Nothing here is final until the freeze announcement in the dev.to thread — but nothing will be secretly changed either: any pre-freeze revision is logged in the file headers.</p>
+<p class="meta">Status: FROZEN + DATA SEALED (materials public before freeze per protocol; freeze target 16 December 2026 ~03:00 MSK). Nothing here is final until the freeze announcement in the dev.to thread — but nothing will be secretly changed either: any pre-freeze revision is logged in the file headers.</p>
 <p>Research question: when an LLM's memory of a narrative is compressed, does the compression preferentially destroy exactly what the story most depends on — and does that depend on <em>how hard</em> you compress, <em>what encoding</em> you compress into, and <em>what purpose</em> the compression serves?</p>
 <h2>Materials</h2>
 <ul>
@@ -19,5 +19,9 @@
 <li><a href="atom_survival.py">atom_survival.py</a> — compression scorer (self-test on corpus = 100% all cells)</li>
 <li><a href="run8_orchestrator.py">run8_orchestrator.py</a> — 16-cell matrix definition</li>
 </ul>
+<h2>Data seal status (updated 16.12)</h2>
+<p>Data collection is COMPLETE: all 16 cells through compression, continuation and blind rating. The ingest chain is closed at 5 lines, final head <code>8ffce1c3b6c58906116c458f711c8deec21ccaad7c95aa82d7580d25615db74f</code> (sha256 of line 5 including trailing newline, per <a href="CHAIN_SPEC.md">CHAIN_SPEC.md</a>).</p>
+<p><strong>Why artifact files currently 404:</strong> compression/continuation/verdict files named in <a href="run8_data.ledger">run8_data.ledger</a> are sealed by design until unsealing on 19.12.2026 — the hashes are committed now so that content published at unsealing can be verified as unchanged. A hash without the file is not a missing artifact; it is the point of the seal. The ledger itself and the ingest log are public in full: <a href="run8_data.ledger">run8_data.ledger</a>, <a href="ingest_hashes.log">ingest_hashes.log</a>.</p>
+<p class="meta">rows=N in the ingest log means: count of non-empty lines in run8_data.ledger at ingest time; all line types (compressions, continuations, verdict batch entries) count. Analysis is one-shot after unsealing — no data is read by anyone, including us, before then.</p>
 <p class="meta">Series context: <a href="../SYNTHESIS.md">SYNTHESIS.md</a> — runs 1-7 with replication materials, including three falsified hypotheses published at the same prominence as confirmations.</p>
 </body></html>
