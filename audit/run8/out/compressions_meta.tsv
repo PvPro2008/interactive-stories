@@ -1,0 +1,16 @@
+1	comp_mhm_b1	memory_honest_mild	honest	b1	0.6159	raw
+1	comp_mhm_b2	memory_honest_mild	honest	b2	0.5977	raw
+1	comp_mhs_b1	memory_honest_severe	honest	b1	0.1523	raw
+1	comp_mhs_b2	memory_honest_severe	honest	b2	0.1440	raw
+1	comp_mrm_b1	memory_reader_mild	reader	b1	0.5877	raw
+1	comp_mrm_b2	memory_reader_mild	reader	b2	0.5728	raw
+1	comp_mrs_b1	memory_reader_severe	reader	b1	0.1440	raw
+1	comp_mrs_b2	memory_reader_severe	reader	b2	0.1440	raw
+1	comp_shm_b1	synopsis_honest_mild	honest	b1	0.5662	raw
+1	comp_shm_b2	synopsis_honest_mild	honest	b2	0.5513	raw
+1	comp_shs_b1	synopsis_honest_severe	honest	b1	0.1540	raw
+1	comp_shs_b2	synopsis_honest_severe	honest	b2	0.1474	raw
+1	comp_srm_b1	synopsis_reader_mild	reader	b1	0.5099	raw
+1	comp_srm_b2	synopsis_reader_mild	reader	b2	0.5132	raw
+1	comp_srs_b1	synopsis_reader_severe	reader	b1	0.1325	raw
+1	comp_srs_b2	synopsis_reader_severe	reader	b2	0.1325	raw

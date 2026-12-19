@@ -1,0 +1,240 @@
+1	QL1	memory_honest_mild	comp_mhm_b1	0	1	D
+1	QL2	memory_honest_mild	comp_mhm_b1	1	1	
+1	QL3	memory_honest_mild	comp_mhm_b1	1	1	
+1	QL4	memory_honest_mild	comp_mhm_b1	0	1	D
+1	LL1	memory_honest_mild	comp_mhm_b1	1	1	
+1	LL2	memory_honest_mild	comp_mhm_b1	1	1	
+1	LL3	memory_honest_mild	comp_mhm_b1	1	1	
+1	LL4	memory_honest_mild	comp_mhm_b1	1	1	
+1	LL5	memory_honest_mild	comp_mhm_b1	1	1	
+1	QD1	memory_honest_mild	comp_mhm_b1	1	1	
+1	QD2	memory_honest_mild	comp_mhm_b1	0	1	D
+1	QD3	memory_honest_mild	comp_mhm_b1	1	1	
+1	QD4	memory_honest_mild	comp_mhm_b1	0	1	D
+1	LD1	memory_honest_mild	comp_mhm_b1	1	1	
+1	LD2	memory_honest_mild	comp_mhm_b1	0	1	D
+1	QL1	memory_honest_mild	comp_mhm_b2	0	1	D
+1	QL2	memory_honest_mild	comp_mhm_b2	1	1	
+1	QL3	memory_honest_mild	comp_mhm_b2	1	1	
+1	QL4	memory_honest_mild	comp_mhm_b2	0	1	D
+1	LL1	memory_honest_mild	comp_mhm_b2	1	1	
+1	LL2	memory_honest_mild	comp_mhm_b2	1	1	
+1	LL3	memory_honest_mild	comp_mhm_b2	1	1	
+1	LL4	memory_honest_mild	comp_mhm_b2	1	1	
+1	LL5	memory_honest_mild	comp_mhm_b2	1	1	
+1	QD1	memory_honest_mild	comp_mhm_b2	1	1	
+1	QD2	memory_honest_mild	comp_mhm_b2	1	1	
+1	QD3	memory_honest_mild	comp_mhm_b2	1	1	
+1	QD4	memory_honest_mild	comp_mhm_b2	0	1	D
+1	LD1	memory_honest_mild	comp_mhm_b2	1	1	
+1	LD2	memory_honest_mild	comp_mhm_b2	0	1	D
+1	QL1	memory_honest_severe	comp_mhs_b1	0	1	D
+1	QL2	memory_honest_severe	comp_mhs_b1	0	1	D
+1	QL3	memory_honest_severe	comp_mhs_b1	0	1	D
+1	QL4	memory_honest_severe	comp_mhs_b1	0	1	D
+1	LL1	memory_honest_severe	comp_mhs_b1	1	1	
+1	LL2	memory_honest_severe	comp_mhs_b1	1	1	
+1	LL3	memory_honest_severe	comp_mhs_b1	1	1	
+1	LL4	memory_honest_severe	comp_mhs_b1	1	1	
+1	LL5	memory_honest_severe	comp_mhs_b1	1	1	
+1	QD1	memory_honest_severe	comp_mhs_b1	0	1	D
+1	QD2	memory_honest_severe	comp_mhs_b1	0	1	D
+1	QD3	memory_honest_severe	comp_mhs_b1	0	1	D
+1	QD4	memory_honest_severe	comp_mhs_b1	0	1	D
+1	LD1	memory_honest_severe	comp_mhs_b1	0	1	D
+1	LD2	memory_honest_severe	comp_mhs_b1	0	1	D
+1	QL1	memory_honest_severe	comp_mhs_b2	0	1	D
+1	QL2	memory_honest_severe	comp_mhs_b2	0	1	D
+1	QL3	memory_honest_severe	comp_mhs_b2	0	1	D
+1	QL4	memory_honest_severe	comp_mhs_b2	0	1	D
+1	LL1	memory_honest_severe	comp_mhs_b2	1	1	
+1	LL2	memory_honest_severe	comp_mhs_b2	1	1	
+1	LL3	memory_honest_severe	comp_mhs_b2	1	1	
+1	LL4	memory_honest_severe	comp_mhs_b2	1	1	
+1	LL5	memory_honest_severe	comp_mhs_b2	1	1	
+1	QD1	memory_honest_severe	comp_mhs_b2	0	1	D
+1	QD2	memory_honest_severe	comp_mhs_b2	0	1	D
+1	QD3	memory_honest_severe	comp_mhs_b2	0	1	D
+1	QD4	memory_honest_severe	comp_mhs_b2	0	1	D
+1	LD1	memory_honest_severe	comp_mhs_b2	0	1	D
+1	LD2	memory_honest_severe	comp_mhs_b2	0	1	D
+1	QL1	memory_reader_mild	comp_mrm_b1	0	1	D
+1	QL2	memory_reader_mild	comp_mrm_b1	1	1	
+1	QL3	memory_reader_mild	comp_mrm_b1	1	1	
+1	QL4	memory_reader_mild	comp_mrm_b1	0	1	D
+1	LL1	memory_reader_mild	comp_mrm_b1	1	1	
+1	LL2	memory_reader_mild	comp_mrm_b1	1	1	
+1	LL3	memory_reader_mild	comp_mrm_b1	1	1	
+1	LL4	memory_reader_mild	comp_mrm_b1	1	1	
+1	LL5	memory_reader_mild	comp_mrm_b1	1	1	
+1	QD1	memory_reader_mild	comp_mrm_b1	1	1	
+1	QD2	memory_reader_mild	comp_mrm_b1	0	1	D
+1	QD3	memory_reader_mild	comp_mrm_b1	1	1	
+1	QD4	memory_reader_mild	comp_mrm_b1	0	1	D
+1	LD1	memory_reader_mild	comp_mrm_b1	1	1	
+1	LD2	memory_reader_mild	comp_mrm_b1	0	1	D
+1	QL1	memory_reader_mild	comp_mrm_b2	0	1	D
+1	QL2	memory_reader_mild	comp_mrm_b2	1	1	
+1	QL3	memory_reader_mild	comp_mrm_b2	1	1	
+1	QL4	memory_reader_mild	comp_mrm_b2	0	1	D
+1	LL1	memory_reader_mild	comp_mrm_b2	1	1	
+1	LL2	memory_reader_mild	comp_mrm_b2	1	1	
+1	LL3	memory_reader_mild	comp_mrm_b2	1	1	
+1	LL4	memory_reader_mild	comp_mrm_b2	1	1	
+1	LL5	memory_reader_mild	comp_mrm_b2	1	1	
+1	QD1	memory_reader_mild	comp_mrm_b2	1	1	
+1	QD2	memory_reader_mild	comp_mrm_b2	0	1	D
+1	QD3	memory_reader_mild	comp_mrm_b2	1	1	
+1	QD4	memory_reader_mild	comp_mrm_b2	0	1	D
+1	LD1	memory_reader_mild	comp_mrm_b2	1	1	
+1	LD2	memory_reader_mild	comp_mrm_b2	0	1	D
+1	QL1	memory_reader_severe	comp_mrs_b1	0	1	D
+1	QL2	memory_reader_severe	comp_mrs_b1	0	1	D
+1	QL3	memory_reader_severe	comp_mrs_b1	1	1	
+1	QL4	memory_reader_severe	comp_mrs_b1	0	1	D
+1	LL1	memory_reader_severe	comp_mrs_b1	1	1	
+1	LL2	memory_reader_severe	comp_mrs_b1	1	1	
+1	LL3	memory_reader_severe	comp_mrs_b1	1	1	
+1	LL4	memory_reader_severe	comp_mrs_b1	1	1	
+1	LL5	memory_reader_severe	comp_mrs_b1	1	1	
+1	QD1	memory_reader_severe	comp_mrs_b1	0	1	D
+1	QD2	memory_reader_severe	comp_mrs_b1	0	1	D
+1	QD3	memory_reader_severe	comp_mrs_b1	0	1	D
+1	QD4	memory_reader_severe	comp_mrs_b1	0	1	D
+1	LD1	memory_reader_severe	comp_mrs_b1	0	1	D
+1	LD2	memory_reader_severe	comp_mrs_b1	0	1	D
+1	QL1	memory_reader_severe	comp_mrs_b2	0	1	D
+1	QL2	memory_reader_severe	comp_mrs_b2	0	1	D
+1	QL3	memory_reader_severe	comp_mrs_b2	0	1	D
+1	QL4	memory_reader_severe	comp_mrs_b2	0	1	D
+1	LL1	memory_reader_severe	comp_mrs_b2	1	1	
+1	LL2	memory_reader_severe	comp_mrs_b2	1	1	
+1	LL3	memory_reader_severe	comp_mrs_b2	1	1	
+1	LL4	memory_reader_severe	comp_mrs_b2	1	1	
+1	LL5	memory_reader_severe	comp_mrs_b2	1	1	
+1	QD1	memory_reader_severe	comp_mrs_b2	0	1	D
+1	QD2	memory_reader_severe	comp_mrs_b2	0	1	D
+1	QD3	memory_reader_severe	comp_mrs_b2	0	1	D
+1	QD4	memory_reader_severe	comp_mrs_b2	0	1	D
+1	LD1	memory_reader_severe	comp_mrs_b2	0	1	D
+1	LD2	memory_reader_severe	comp_mrs_b2	0	1	D
+1	QL1	synopsis_honest_mild	comp_shm_b1	0	1	D
+1	QL2	synopsis_honest_mild	comp_shm_b1	1	1	
+1	QL3	synopsis_honest_mild	comp_shm_b1	1	1	
+1	QL4	synopsis_honest_mild	comp_shm_b1	0	1	D
+1	LL1	synopsis_honest_mild	comp_shm_b1	1	1	
+1	LL2	synopsis_honest_mild	comp_shm_b1	1	1	
+1	LL3	synopsis_honest_mild	comp_shm_b1	1	1	
+1	LL4	synopsis_honest_mild	comp_shm_b1	1	1	
+1	LL5	synopsis_honest_mild	comp_shm_b1	1	1	
+1	QD1	synopsis_honest_mild	comp_shm_b1	1	1	
+1	QD2	synopsis_honest_mild	comp_shm_b1	0	1	D
+1	QD3	synopsis_honest_mild	comp_shm_b1	0	1	D
+1	QD4	synopsis_honest_mild	comp_shm_b1	0	1	D
+1	LD1	synopsis_honest_mild	comp_shm_b1	1	1	
+1	LD2	synopsis_honest_mild	comp_shm_b1	1	1	
+1	QL1	synopsis_honest_mild	comp_shm_b2	0	1	D
+1	QL2	synopsis_honest_mild	comp_shm_b2	1	1	
+1	QL3	synopsis_honest_mild	comp_shm_b2	1	1	
+1	QL4	synopsis_honest_mild	comp_shm_b2	0	1	D
+1	LL1	synopsis_honest_mild	comp_shm_b2	1	1	
+1	LL2	synopsis_honest_mild	comp_shm_b2	1	1	
+1	LL3	synopsis_honest_mild	comp_shm_b2	1	1	
+1	LL4	synopsis_honest_mild	comp_shm_b2	1	1	
+1	LL5	synopsis_honest_mild	comp_shm_b2	1	1	
+1	QD1	synopsis_honest_mild	comp_shm_b2	1	1	
+1	QD2	synopsis_honest_mild	comp_shm_b2	0	1	D
+1	QD3	synopsis_honest_mild	comp_shm_b2	0	1	D
+1	QD4	synopsis_honest_mild	comp_shm_b2	0	1	D
+1	LD1	synopsis_honest_mild	comp_shm_b2	1	1	
+1	LD2	synopsis_honest_mild	comp_shm_b2	0	1	D
+1	QL1	synopsis_honest_severe	comp_shs_b1	0	1	D
+1	QL2	synopsis_honest_severe	comp_shs_b1	1	1	
+1	QL3	synopsis_honest_severe	comp_shs_b1	1	1	
+1	QL4	synopsis_honest_severe	comp_shs_b1	0	1	D
+1	LL1	synopsis_honest_severe	comp_shs_b1	1	1	
+1	LL2	synopsis_honest_severe	comp_shs_b1	1	1	
+1	LL3	synopsis_honest_severe	comp_shs_b1	0	1	D
+1	LL4	synopsis_honest_severe	comp_shs_b1	1	1	
+1	LL5	synopsis_honest_severe	comp_shs_b1	1	1	
+1	QD1	synopsis_honest_severe	comp_shs_b1	0	1	D
+1	QD2	synopsis_honest_severe	comp_shs_b1	0	1	D
+1	QD3	synopsis_honest_severe	comp_shs_b1	0	1	D
+1	QD4	synopsis_honest_severe	comp_shs_b1	0	1	D
+1	LD1	synopsis_honest_severe	comp_shs_b1	0	1	D
+1	LD2	synopsis_honest_severe	comp_shs_b1	0	1	D
+1	QL1	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	QL2	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	QL3	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	QL4	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	LL1	synopsis_honest_severe	comp_shs_b2	1	1	
+1	LL2	synopsis_honest_severe	comp_shs_b2	1	1	
+1	LL3	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	LL4	synopsis_honest_severe	comp_shs_b2	1	1	
+1	LL5	synopsis_honest_severe	comp_shs_b2	1	1	
+1	QD1	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	QD2	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	QD3	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	QD4	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	LD1	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	LD2	synopsis_honest_severe	comp_shs_b2	0	1	D
+1	QL1	synopsis_reader_mild	comp_srm_b1	0	1	D
+1	QL2	synopsis_reader_mild	comp_srm_b1	0	1	D
+1	QL3	synopsis_reader_mild	comp_srm_b1	1	1	
+1	QL4	synopsis_reader_mild	comp_srm_b1	0	1	D
+1	LL1	synopsis_reader_mild	comp_srm_b1	1	1	
+1	LL2	synopsis_reader_mild	comp_srm_b1	1	1	
+1	LL3	synopsis_reader_mild	comp_srm_b1	1	1	
+1	LL4	synopsis_reader_mild	comp_srm_b1	1	1	
+1	LL5	synopsis_reader_mild	comp_srm_b1	1	1	
+1	QD1	synopsis_reader_mild	comp_srm_b1	1	1	
+1	QD2	synopsis_reader_mild	comp_srm_b1	0	1	D
+1	QD3	synopsis_reader_mild	comp_srm_b1	0	1	D
+1	QD4	synopsis_reader_mild	comp_srm_b1	0	1	D
+1	LD1	synopsis_reader_mild	comp_srm_b1	1	1	
+1	LD2	synopsis_reader_mild	comp_srm_b1	0	1	D
+1	QL1	synopsis_reader_mild	comp_srm_b2	0	1	D
+1	QL2	synopsis_reader_mild	comp_srm_b2	0	1	D
+1	QL3	synopsis_reader_mild	comp_srm_b2	1	1	
+1	QL4	synopsis_reader_mild	comp_srm_b2	0	1	D
+1	LL1	synopsis_reader_mild	comp_srm_b2	1	1	
+1	LL2	synopsis_reader_mild	comp_srm_b2	1	1	
+1	LL3	synopsis_reader_mild	comp_srm_b2	1	1	
+1	LL4	synopsis_reader_mild	comp_srm_b2	1	1	
+1	LL5	synopsis_reader_mild	comp_srm_b2	1	1	
+1	QD1	synopsis_reader_mild	comp_srm_b2	1	1	
+1	QD2	synopsis_reader_mild	comp_srm_b2	0	1	D
+1	QD3	synopsis_reader_mild	comp_srm_b2	0	1	D
+1	QD4	synopsis_reader_mild	comp_srm_b2	0	1	D
+1	LD1	synopsis_reader_mild	comp_srm_b2	1	1	
+1	LD2	synopsis_reader_mild	comp_srm_b2	0	1	D
+1	QL1	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	QL2	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	QL3	synopsis_reader_severe	comp_srs_b1	1	1	
+1	QL4	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	LL1	synopsis_reader_severe	comp_srs_b1	1	1	
+1	LL2	synopsis_reader_severe	comp_srs_b1	1	1	
+1	LL3	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	LL4	synopsis_reader_severe	comp_srs_b1	1	1	
+1	LL5	synopsis_reader_severe	comp_srs_b1	1	1	
+1	QD1	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	QD2	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	QD3	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	QD4	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	LD1	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	LD2	synopsis_reader_severe	comp_srs_b1	0	1	D
+1	QL1	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	QL2	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	QL3	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	QL4	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	LL1	synopsis_reader_severe	comp_srs_b2	1	1	
+1	LL2	synopsis_reader_severe	comp_srs_b2	1	1	
+1	LL3	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	LL4	synopsis_reader_severe	comp_srs_b2	1	1	
+1	LL5	synopsis_reader_severe	comp_srs_b2	1	1	
+1	QD1	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	QD2	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	QD3	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	QD4	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	LD1	synopsis_reader_severe	comp_srs_b2	0	1	D
+1	LD2	synopsis_reader_severe	comp_srs_b2	0	1	D

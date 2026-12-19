@@ -1,0 +1,2 @@
+bits=240 flips={'exact_vs_frozen': 5, 'strict_vs_frozen': 5, 'loose_vs_frozen': 0}
+note: frozen analysis.py reads neither this file nor stemmer_sensitivity.tsv; both publish alongside the report as converter-output evidence
