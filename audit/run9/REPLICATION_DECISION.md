@@ -1,6 +1,6 @@
 # Open decision: replication factor for run9 continuations
 
-Status: OPEN — the last unresolved freeze parameter (C4). Must be decided before freeze. This note records the decision structure so the choice is auditable and made on stated grounds, not convenience.
+Status: DECIDED 21.12.2026, before freeze — hybrid. Grounds recorded below. This note records the decision structure so the choice is auditable and made on stated grounds, not convenience.
 
 ## Structure of the choice
 
@@ -34,3 +34,16 @@ R=2 for MILD/SEVERE/LENGTH-MATCHED (the three-way scientific contrast), R=1 for 
 - Whatever R is chosen, it applies uniformly within an arm — no per-atom discretion after seeing outcomes.
 
 Decision deadline: freeze day. The decision and its reason go into this file before pseudonym_gen.py is run.
+
+## Decision: hybrid — R=2 for MILD/SEVERE/LENGTH-MATCHED, R=1 for ZERO (56 continuations)
+
+Decided 21.12.2026, before freeze, on these stated grounds:
+
+1. **Power is atom-bound, not replication-bound.** The inferential unit is the arm-level aggregate across 8 atoms; replication cannot add atoms. What replication adds is per-cell measurement precision — separating «this compression reliably breaks adherence» from «coin flip». That precision matters exactly where the scientific contrast lives: SEVERE vs LENGTH-MATCHED (budget vs mechanism).
+2. **The ZERO arm's role is falsification, not estimation.** If ZERO adherence is high, «scenario too hard» is falsified at any precision; if it is low, the design is suspect regardless of R. Decision-relevant precision is therefore unnecessary there, and spending 8 extra generation+grading cycles on it buys no inference.
+3. **Cost scales linearly, precision does not.** Full R=2 doubles cost (~128–192 child sessions) for a precision gain concentrated in cells that do not carry the headline contrast. The hybrid buys most of the precision at 60% of that cost, and puts all of it in the contrast arms.
+4. **run8's lesson is about fragile small-n inference at the point of claim.** run9's headline claim will rest on the three-way contrast — that is where n=16 per arm instead of 8 most directly answers the criticism received (and accepted) in run8.
+
+Uniformity constraint honored: R is constant within each arm, fixed before any outcome is seen. No per-atom discretion.
+
+Remaining freeze parameter: none. Freeze may proceed once corpus chapters and probe set are final.
