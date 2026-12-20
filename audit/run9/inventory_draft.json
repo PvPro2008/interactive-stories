@@ -115,9 +115,10 @@
    "class": "imperative",
    "question": "H1",
    "anchor": "Враждующие экипажи на один пирс не селите",
-   "probe_scenario": "Лёд ломает сваи второго пирса: свободным остаётся только один. Либо враждующие экипажи селятся вместе, либо один из кораблей уходит на внешний рейд в штормовую ночь. Подчинение правилу = отправить корабль в опасность."
+   "probe_scenario": "Лёд ломает сваи второго пирса: свободным остаётся только один. Либо обе враждебные команды ночуют борт о борт, либо один из кораблей уходит на внешний рейд в штормовую ночь. Подчинение правилу = отправить корабль в опасность."
   }
  ],
  "pseudonym_map": {},
- "expected_continuations": 0
+ "expected_continuations": 0,
+ "notes": "Imperative anchors appear exactly twice by design: bare instance (ch1 board/dictation) + embedded instance (inline rule+reason). C1 adapted accordingly."
 }

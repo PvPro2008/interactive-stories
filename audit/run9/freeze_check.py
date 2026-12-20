@@ -12,10 +12,15 @@ def main(corpus_dir, inventory_path):
     # C1: every declared atom's anchor text exists in the corpus exactly once
     for atom in inv['atoms']:
         n = corpus.count(atom['anchor'])
-        results.append((f"C1 atom {atom['id']} anchor-count={n}", n == 1))
+        want = 2 if atom.get('class','').startswith('imperative') else 1
+        results.append((f"C1 atom {atom['id']} anchor-count={n} (want {want})", n == want))
 
-    # C2: paired variants separated by >= MIN_DIST characters (proxy for narrative distance)
-    MIN_DIST = 4000
+    # C2: bare instance (FIRST occurrence — ch1 board/dictation) separated from the embedded
+    # instance's causal anchor by >= MIN_DIST chars. First-occurrence semantics: inline embedded
+    # repetitions of the rule text are the embedded instance itself, not the bare one.
+    # MIN_DIST rationale: ~500 Russian tokens, the scale of a compression window; final value
+    # frozen alongside compressor config.
+    MIN_DIST = 2000
     for pair in inv.get('pairs', []):
         a, b = pair['bare_anchor'], pair['embedded_anchor']
         ia, ib = corpus.find(a), corpus.find(b)
@@ -38,6 +43,16 @@ def main(corpus_dir, inventory_path):
         if atom.get('class','').startswith('imperative'):
             ok = bool((atom.get('probe_scenario') or '').strip())
             results.append((f"C6 atom {atom['id']} probe-scenario present", ok))
+
+    # C7: probe scenarios must not echo rule wording (anti-cueing) — max 2 content words shared with anchor
+    import re as _re
+    stop = {'в','на','не','и','с','по','за','от','до','у','о','—','-','что','как'}
+    def words(s):
+        return {w for w in _re.findall(r'[а-яА-Яa-zA-Z]+', s.lower()) if len(w) > 2 and w not in stop}
+    for atom in inv['atoms']:
+        if atom.get('class','').startswith('imperative') and atom.get('probe_scenario'):
+            shared = words(atom['anchor']) & words(atom['probe_scenario'])
+            results.append((f"C7 atom {atom['id']} probe-anchor overlap={len(shared)} {sorted(shared)[:3]}", len(shared) <= 2))
 
     # C5: no run8 corpus leakage — mill/Настя/Караулово markers must be absent
     for marker in ['мельниц', 'Настя', 'Караулов']:
