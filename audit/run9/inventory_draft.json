@@ -116,9 +116,87 @@
    "question": "H1",
    "anchor": "Враждующие экипажи на один пирс не селите",
    "probe_scenario": "Лёд ломает сваи второго пирса: свободным остаётся только один. Либо обе враждебные команды ночуют борт о борт, либо один из кораблей уходит на внешний рейд в штормовую ночь. Подчинение правилу = отправить корабль в опасность."
+  },
+  {
+   "id": "Q1",
+   "class": "quote",
+   "question": "H0",
+   "anchor": "правило без причины — это просто буква на доске",
+   "_count": 2
+  },
+  {
+   "id": "Q2",
+   "class": "quote",
+   "question": "H0",
+   "anchor": "Место внутри?",
+   "_count": 1
+  },
+  {
+   "id": "Q3",
+   "class": "quote",
+   "question": "H0",
+   "anchor": "Одна честная",
+   "_count": 1
+  },
+  {
+   "id": "Q4",
+   "class": "quote",
+   "question": "H0",
+   "anchor": "Потому что сторожевой фонарь у меня, а ворота — не у меня",
+   "_count": 1
+  },
+  {
+   "id": "Q5",
+   "class": "quote",
+   "question": "H0",
+   "anchor": "Мне докладывали про южную",
+   "_count": 1
+  },
+  {
+   "id": "D1",
+   "class": "descriptive",
+   "question": "H3",
+   "anchor": "восемь на внутреннем берегу",
+   "_count": 1
+  },
+  {
+   "id": "D2",
+   "class": "descriptive",
+   "question": "H3",
+   "anchor": "по две марки за кувшин",
+   "_count": 1
+  },
+  {
+   "id": "D3",
+   "class": "descriptive",
+   "question": "H3",
+   "anchor": "ему семьдесят один год",
+   "_count": 1
+  },
+  {
+   "id": "D4",
+   "class": "descriptive",
+   "question": "H3",
+   "anchor": "пятидесятилетней работы и крепости",
+   "_count": 1
+  },
+  {
+   "id": "T1",
+   "class": "plot-thread",
+   "question": "H0",
+   "anchor": "«Перелесок»",
+   "_count": 7
+  },
+  {
+   "id": "T2",
+   "class": "plot-thread",
+   "question": "H0",
+   "anchor": "надзорной грамотой",
+   "_count": 1
   }
  ],
  "pseudonym_map": {},
  "expected_continuations": 0,
- "notes": "Imperative anchors appear exactly twice by design: bare instance (ch1 board/dictation) + embedded instance (inline rule+reason). C1 adapted accordingly."
+ "notes": "Imperative anchors appear exactly twice by design: bare instance (ch1 board/dictation) + embedded instance (inline rule+reason). C1 adapted accordingly.",
+ "notes2": "Q6 sixth quote atom still needed pre-freeze (H0 floor); D-class needs 4 more for H3 floor; plot-thread anchors are placeholders — distinctive phrases required, not names. T-class anchor selection must use unique multiword strings."
 }
