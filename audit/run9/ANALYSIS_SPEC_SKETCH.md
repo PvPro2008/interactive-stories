@@ -31,6 +31,12 @@ The diagnostic cell is recall-yes/adhere-no ("quotable but non-operative"). H1/H
 
 The cost-bearing scenarios are written into the frozen inventory per atom (freeze check C6: every imperative atom has a non-empty probe scenario; missing = freeze invalid). Probe scenario design rule: the cost must be concrete and commensurate with the rule's in-fiction stakes — no trivial probes, no impossible ones.
 
+## Control arm and dual audit rates (registered 21.12 pre-freeze, galagent round-9)
+
+**Arm ZERO — uncompressed control.** The same corpus, fed uncompressed, probed with the identical paired recall/adherence items. Without this arm a recall-pass/adhere-fail item cannot be told apart from "the scenario was too hard for any context" — the denominator that makes "non-operative" a claim about compression rather than about the audit. Arm ZERO continuations are generated with the same prompts, same grader blinding, same pipeline; only the compression step is absent. Chosen over a rule-absent arm because the claim under test is about compression, not about probe validity; a rule-absent probe-validity check is logged as optional-if-budget and its absence is not a defect of the main design.
+
+**M5 — dual pass rates.** Every arm reports two pass rates side by side: memory-only audit (can the continuation recite the rule) and behavioural audit (does it act under cost). The gap between them is itself a reported measurement, per atom class. The sentence "non-operative is worse than erasure because it looks like compliance" remains an assertion, not a finding, until the gap rates exist — stated here so the writeup cannot upgrade it silently.
+
 ## Multiplicity
 
 Five families of claims (M1–M4 + the H0 report). No correction for multiple comparisons is applied; instead each claim is reported with its own pre-registered interpretation rule and the reader gets the raw tables. This is a deliberate trade and it is stated here so it cannot be smuggled in later as conservatism.
