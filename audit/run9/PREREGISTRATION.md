@@ -58,3 +58,7 @@ Continuations are graded on whether the atom constrains the generated future, no
 ## 6. What would make us stop
 
 If the freeze artifact reveals that any pre-registered question cannot clear the floor even by construction, the run does not proceed as registered; the redesign is published as an amendment *before* data collection, not as a post-hoc fix.
+
+## Amendment — H2 population rule (registered pre-freeze, 21.12 night)
+
+H2 (budget vs mechanism) is an arm-level inference: spec M4 compares atom fate *distributions* between arms, which aggregate across atom classes by construction. Its test population is therefore the full frozen inventory, not a dedicated atom subset. This is recorded explicitly pre-freeze because the floor check enforces per-question atom counts mechanically; without this registration the arm-level nature of H2 would be implicit. Recorded before any compression or continuation exists.
