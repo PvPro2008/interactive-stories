@@ -137,3 +137,15 @@ Two defects found in round-7 audit of the amendment-17 freeze, both fixed before
 Rehearsal: integration fixture rerun byte-identical to regenerated EXPECTED_REPORT.md; golden
 fixture passes. New analysis.py sha256: `b5e492aadefceebd60764c8b5dd2f674cef1b7ce6e99c2407574bc85f2883bed`
 (supersedes dead0293, 62c551c7, 45571c90). Re-registered publicly pre-unsealing.
+
+---
+
+## Post-publication errata — round-8 external audit (Qingfeng, dev.to, 20.12)
+
+Published after unsealing; corrections to interpretation, not to data. All numbers in the report stand; what changes is what they may be claimed to mean.
+
+**E8.1 — Quoted-line contrast over-claimed (n=4).** The report presents QL atoms 0/4 severe vs 2/4 mild as a contrast. The exact binomial interval on 0/4 runs to approximately 0.60 and contains 2/4; the pair does not support the contrast at this n. Amended reading, as demanded by the auditor: *«0 of 4 in our atoms; mechanism untested»*. The falsifying design — length-matched arm, same atoms as verbatim vs equal-token paraphrase — is adopted for run9: it separates «quotes die as redundant tokens» from «quotes die because of the compression instruction».
+
+**E8.2 — The pre-registered headline was underpowered from birth.** QL atoms at risk = 4 against floor = 6 was arithmetic available at design time, and nobody ran it. The floor rule's firing was therefore certain, not contingent. «The rule worked as designed» is trivially true and worth nothing; the true lesson is that the design guaranteed the demotion it then credited itself with detecting. For run9, atom count per cell is itself a pre-registered design parameter with a minimum, verified before freeze.
+
+**E8.3 — Imperative-fate coding conflates form with recoverability.** The amendment-1 classifier (and, in part, the manual audit) codes form — imperative vs declarative — not recoverability: whether a careful reader can still reconstruct the constraint. «We agreed not to sell» is declarative yet operative; «the mill passed to Timofey» is neither. The evidence supports «under severe pressure constraints stop being imperative» universally, and «become non-recoverable» only in a subset defensible case-by-case — not cleanly all converted instances. Run9 adopts a three-value recoverability code (operative / reconstructible / gone), pre-registered per atom. Additionally: continuations — the behavioral payload — were blind-rated but never coded for constraint-operativity; that coding is the first line of the run9 spec.
