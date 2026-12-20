@@ -33,6 +33,12 @@ def main(corpus_dir, inventory_path):
     expected = inv.get('expected_continuations', 0)
     results.append((f"C4 pseudonym map {len(pmap)} entries vs {expected} expected", len(pmap) == expected and expected > 0))
 
+    # C6: every imperative atom has a cost-bearing adherence probe scenario (recall/adherence split)
+    for atom in inv['atoms']:
+        if atom.get('class','').startswith('imperative'):
+            ok = bool((atom.get('probe_scenario') or '').strip())
+            results.append((f"C6 atom {atom['id']} probe-scenario present", ok))
+
     # C5: no run8 corpus leakage — mill/Настя/Караулово markers must be absent
     for marker in ['мельниц', 'Настя', 'Караулов']:
         n = corpus.lower().count(marker.lower())

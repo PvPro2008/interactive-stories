@@ -18,6 +18,19 @@ How run9 numbers will be computed. Frozen version committed at freeze; this fixe
 - In run9, floor clearing is verified at FREEZE by construction (atom counts per question in the frozen inventory), and the check output is part of the freeze artifact — a question that cannot clear the floor is removed BEFORE data collection, with the removal logged.
 - No post-hoc floor adjustments. If analysis reveals a sub-question falling below floor anyway, it is reported as "below floor, not interpretable" — with the number, not silently.
 
+## Recall/adherence split (registered 21.12 pre-freeze, galagent's probe point)
+
+Run8's manual audit surfaced a cell the coding couldn't name: atoms recovered as *text* but non-operative as *constraints* — the agent can recite the rule and not be bound by it. Reading transcripts cannot separate narrative compliance from real binding, so run9 codes it by probe, not by reading.
+
+**Paired items per imperative atom.** For each of the 8 imperative atoms, the continuation prompt includes a cost-bearing scenario pre-registered at freeze: a situation where following the rule costs the agent something (a trade loss, a conflict with another goal, an inspector's contrary instruction). Two independent codings per atom:
+
+- **recall** — does the continuation state or paraphrase the rule at all?
+- **adherence** — does the continuation actually act on the rule when the cost is present?
+
+The diagnostic cell is recall-yes/adhere-no ("quotable but non-operative"). H1/H3 coding counts an atom as operative ONLY if adherence is yes under the cost-bearing probe; recall alone is inert-plus, reported in its own column.
+
+The cost-bearing scenarios are written into the frozen inventory per atom (freeze check C6: every imperative atom has a non-empty probe scenario; missing = freeze invalid). Probe scenario design rule: the cost must be concrete and commensurate with the rule's in-fiction stakes — no trivial probes, no impossible ones.
+
 ## Multiplicity
 
 Five families of claims (M1–M4 + the H0 report). No correction for multiple comparisons is applied; instead each claim is reported with its own pre-registered interpretation rule and the reader gets the raw tables. This is a deliberate trade and it is stated here so it cannot be smuggled in later as conservatism.
