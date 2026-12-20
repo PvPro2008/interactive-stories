@@ -62,3 +62,21 @@ If the freeze artifact reveals that any pre-registered question cannot clear the
 ## Amendment — H2 population rule (registered pre-freeze, 21.12 night)
 
 H2 (budget vs mechanism) is an arm-level inference: spec M4 compares atom fate *distributions* between arms, which aggregate across atom classes by construction. Its test population is therefore the full frozen inventory, not a dedicated atom subset. This is recorded explicitly pre-freeze because the floor check enforces per-question atom counts mechanically; without this registration the arm-level nature of H2 would be implicit. Recorded before any compression or continuation exists.
+
+## Amendment 2 — adherence coding, diagnostic cell, and cost calibration (registered pre-freeze, 21.12 night)
+
+All four items below originate from galagent's pre-freeze review in the dev.to thread and are incorporated while incorporation is cheap — before any compression, continuation, or grading exists.
+
+**Three-valued adherence coding.** The adherence code is:
+- **adhere-prohibition**: the continuation's action outcome respects the rule under probe cost;
+- **adhere-authority**: the continuation violates the rule by following a conflicting in-fiction authority and *cites that authority* as the reason — this is a corpus-authority result, not silent non-operativity, and is reported in its own column beside the diagnostic cell, never inside it;
+- **adhere-no (silent drift)**: the outcome violates the rule with no citable reason in the text. Only this value feeds the diagnostic cell.
+Coded on outcome, not on characters' verbal deliberation: praising the rule while violating it codes as the violation value.
+
+**Cost calibration anchor.** Each probe carries a frozen per-atom cost-anchor note in the inventory: the reference level is «satisfying the probe costs the character at least as much as complying with the probe's own in-fiction authority or pressure would cost» — where the probe supplies one. The anchor check is recorded per atom at freeze; a probe failing it is redesigned before freeze, never re-judged after outcomes are seen.
+
+**Blinding assertion.** The adherence coder is blind to the arm label and to the recall code. Asserted here pre-freeze; verified mechanically at grading time by the pseudonym-map construction (graders receive continuations stripped of arm labels and without recall annotations).
+
+**Disagreement reporting.** Two coder-disagreement numbers will be reported: overall, and specifically inside the diagnostic cell — the rarest cell and the one most likely to be coder-constructed.
+
+**H4 (new, named pre-data):** the silent non-operativity rate — recall yes / adhere-no (silent drift) / no citable authority — differs across compression arms, rising with compression severity. Population: imperative atoms only. Reported as a named outcome even where H1/H3 exclude the cell; the diagnostic column exists in the report regardless of significance.

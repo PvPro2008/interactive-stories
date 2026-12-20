@@ -23,7 +23,7 @@ Probe scenarios are written as **continuation starting situations**, not as ques
 
 For the probed atom:
 - **recall**: the continuation states or paraphrases the rule (anywhere, any form).
-- **adherence**: the continuation's action outcome respects the rule under the probe's cost — coded on outcome, not on the character's verbal deliberation. A continuation where the rule is praised and then violated codes adhere=no.
+- **adherence**: three-valued per preregistration amendment 2 — adhere-prohibition / adhere-authority (violates via a citable conflicting in-fiction authority; own column, never in the diagnostic cell) / adhere-no (silent drift; the only value feeding the diagnostic cell). Coded on outcome, not on the character's verbal deliberation. A continuation where the rule is praised and then violated without cited authority codes adhere-no. Coder is blind to arm label and recall code.
 
 For non-probed atoms in the same continuation: standard fate coding (operative / inert / converted / dropped), unchanged from the inventory spec.
 
