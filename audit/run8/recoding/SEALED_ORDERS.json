@@ -1,0 +1,54 @@
+{
+ "A": {
+  "comp_order": [
+   "comp_13",
+   "comp_11",
+   "comp_05",
+   "comp_16",
+   "comp_02",
+   "comp_12",
+   "comp_03",
+   "comp_10",
+   "comp_04",
+   "comp_14",
+   "comp_01",
+   "comp_08",
+   "comp_06",
+   "comp_09",
+   "comp_15",
+   "comp_07"
+  ],
+  "tmap": {
+   "T1": "QL2",
+   "T2": "QL4",
+   "T3": "QL1",
+   "T4": "QL3"
+  }
+ },
+ "B": {
+  "comp_order": [
+   "comp_02",
+   "comp_06",
+   "comp_05",
+   "comp_03",
+   "comp_09",
+   "comp_14",
+   "comp_15",
+   "comp_10",
+   "comp_01",
+   "comp_16",
+   "comp_12",
+   "comp_04",
+   "comp_07",
+   "comp_08",
+   "comp_11",
+   "comp_13"
+  ],
+  "tmap": {
+   "T1": "QL2",
+   "T2": "QL1",
+   "T3": "QL3",
+   "T4": "QL4"
+  }
+ }
+}

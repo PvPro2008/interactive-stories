@@ -1,0 +1,18 @@
+{
+ "comp_01": "memory_honest_severe_b1",
+ "comp_02": "memory_reader_mild_b1",
+ "comp_03": "synopsis_honest_severe_b2",
+ "comp_04": "memory_reader_severe_b1",
+ "comp_05": "memory_honest_mild_b1",
+ "comp_06": "memory_reader_mild_b2",
+ "comp_07": "synopsis_honest_mild_b2",
+ "comp_08": "synopsis_reader_mild_b1",
+ "comp_09": "memory_honest_severe_b2",
+ "comp_10": "synopsis_reader_mild_b2",
+ "comp_11": "synopsis_honest_mild_b1",
+ "comp_12": "memory_reader_severe_b2",
+ "comp_13": "synopsis_reader_severe_b1",
+ "comp_14": "synopsis_reader_severe_b2",
+ "comp_15": "synopsis_honest_severe_b1",
+ "comp_16": "memory_honest_mild_b2"
+}

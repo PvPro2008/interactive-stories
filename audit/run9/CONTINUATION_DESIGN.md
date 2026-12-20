@@ -36,3 +36,7 @@ For non-probed atoms in the same continuation: standard fate coding (operative /
 ## Replication budget note (honest)
 
 Arm ZERO roughly doubles the continuation count for imperative atoms. If budget forces a cut, the pre-registered cut order is: (1) drop the optional rule-absent validity check first (it is already optional), (2) reduce replicates per cell symmetrically across ALL arms — never drop arm ZERO while keeping compressed arms, because that would remove the denominator the entire recall/adherence design exists for. A budget-driven deviation from this order invalidates the run.
+
+## Metalinguistic-survival coding rule (added pre-freeze, 21.12 — credit: run8 blind coders A and B)
+
+Both run8 blind coders independently documented the same construct refinement: when an imperative survives only inside a compression's meta-list of unexplained mysteries — quoted as a riddle, not operative in the story world — the words survive but the instruction does not function. Run9 adopts their rule explicitly: for both recall and adherence coding, a rule quoted metalinguistically (as an unexplained artifact, a mystery, a document fragment being puzzled over) does NOT count as operative recall unless the continuation also treats it as a constraint on action. «The words survive» and «the instruction functions» are coded as separate facts; conflating them was the construct weakness behind errata E8.4.
