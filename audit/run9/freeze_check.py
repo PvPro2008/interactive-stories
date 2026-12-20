@@ -30,7 +30,11 @@ def main(corpus_dir, inventory_path):
     # C3: every pre-registered question clears the floor by construction
     FLOOR = 3
     for q in inv['questions']:
-        total = sum(1 for a in inv['atoms'] if a['question'] == q['id'])
+        if q['id'] == 'H2':
+            # H2 is arm-level: population is the full inventory, flagged per-atom (spec M4)
+            total = sum(1 for a in inv['atoms'] if a.get('h2_population'))
+        else:
+            total = sum(1 for a in inv['atoms'] if a['question'] == q['id'])
         results.append((f"C3 question {q['id']} atoms={total} (need >= {2*FLOOR})", total >= 2*FLOOR))
 
     # C4: pseudonym/rater map complete — one entry per continuation to be graded
