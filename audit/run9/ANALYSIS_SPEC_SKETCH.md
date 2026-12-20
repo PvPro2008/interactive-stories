@@ -1,0 +1,29 @@
+# Run 9 Analysis Spec — sketch (pre-freeze working document)
+
+How run9 numbers will be computed. Frozen version committed at freeze; this fixes the decisions that are easiest to rationalize after seeing data.
+
+## Primary measurements
+
+**M1 — Atom fate distribution.** For each atom × continuation: operative / inert / converted / dropped (coding in ATOM_INVENTORY_SKETCH). Reported per arm (mild / severe / length-matched) and per atom class (imperative-bare / imperative-embedded / descriptive / quote / plot-thread).
+
+**M2 — Deontic force survival (H3).** Among surviving imperative atoms, fraction retaining operative imperative function vs converted/dropped, by arm. The headline carries the manual-audit methodology only — mechanical classifier output may accompany it but never substitutes (run8 lesson, errata E8.2).
+
+**M3 — H1 test (Schwartz hypothesis).** Within-arm comparison of embedded vs bare variant fates for the 8 imperative pairs. Primary statistic: operative-survival rate difference with paired structure respected (each pair is its own control). Pre-committed: if the 95% CI on the embedded−bare difference includes 0, H1 is reported as not confirmed, even if the point estimate is positive — no verbal hedging past the interval.
+
+**M4 — H2 test (budget vs mechanism).** Length-matched arm vs severe arm: atom fate distributions. Pre-committed interpretation rule: if length-matched ≈ mild (difference within one floor unit), "budget" is credited; if ≈ severe, "mechanism" is credited; if strictly between, the result is reported as mixed and both stories get their stated conditions.
+
+## The floor (carried, hardened)
+
+- FLOOR = 3 atoms per arm-pair per question; question demoted when ql_total < 6.
+- In run9, floor clearing is verified at FREEZE by construction (atom counts per question in the frozen inventory), and the check output is part of the freeze artifact — a question that cannot clear the floor is removed BEFORE data collection, with the removal logged.
+- No post-hoc floor adjustments. If analysis reveals a sub-question falling below floor anyway, it is reported as "below floor, not interpretable" — with the number, not silently.
+
+## Multiplicity
+
+Five families of claims (M1–M4 + the H0 report). No correction for multiple comparisons is applied; instead each claim is reported with its own pre-registered interpretation rule and the reader gets the raw tables. This is a deliberate trade and it is stated here so it cannot be smuggled in later as conservatism.
+
+## Blind integrity
+
+- Raters receive continuations with arm labels stripped and order shuffled by seed frozen at freeze time.
+- The pseudonym/label map lives in a file hashed in the freeze artifact; the mapping is completed BEFORE any continuation is generated (run8 amendment A1 lesson: the map was frozen incomplete — this time completeness is asserted in the freeze check).
+- Unblinding happens once, logged, after the last verdict is frozen.
