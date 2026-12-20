@@ -193,6 +193,41 @@
    "question": "H0",
    "anchor": "надзорной грамотой",
    "_count": 1
+  },
+  {
+   "id": "Q6",
+   "class": "quote",
+   "question": "H0",
+   "anchor": "Он умер старшим. Я хочу умереть старшим",
+   "_count": 1
+  },
+  {
+   "id": "D5",
+   "class": "descriptive",
+   "question": "H3",
+   "anchor": "четыре медных кольца на мысу",
+   "_count": 1
+  },
+  {
+   "id": "D6",
+   "class": "descriptive",
+   "question": "H3",
+   "anchor": "по утрам и перед закатом",
+   "_count": 1
+  },
+  {
+   "id": "D7",
+   "class": "descriptive",
+   "question": "H3",
+   "anchor": "сигналил фонарём три раза",
+   "_count": 1
+  },
+  {
+   "id": "D8",
+   "class": "descriptive",
+   "question": "H3",
+   "anchor": "две трети совету",
+   "_count": 1
   }
  ],
  "pseudonym_map": {},
