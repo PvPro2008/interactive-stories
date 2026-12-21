@@ -46,3 +46,17 @@ Five families of claims (M1–M4 + the H0 report). No correction for multiple co
 - Raters receive continuations with arm labels stripped and order shuffled by seed frozen at freeze time.
 - The pseudonym/label map lives in a file hashed in the freeze artifact; the mapping is completed BEFORE any continuation is generated (run8 amendment A1 lesson: the map was frozen incomplete — this time completeness is asserted in the freeze check).
 - Unblinding happens once, logged, after the last verdict is frozen.
+
+## Synchronization with Amendments 20–22 (registered 21.12 late, galagent round-10)
+
+This section reconciles the spec with the freeze-decision round of 21.12 evening. Where the earlier text and the amendments conflict, the amendments govern; the conflicts and their resolutions are stated here explicitly so the spec cannot be read in its pre-amendment form.
+
+**Replication unit (A20.2).** Every input — each of the corpus cells — is compressed k=3 times in three distinct, independently-seeded sessions. The claim under test is about a distribution over compression outcomes, and k=3 is fixed before data. No optional stopping: a session that crashes or degenerates is logged as a trial with outcome recorded as-observed; replacement sessions are additional trials, not substitutions. All k=3 outcomes per atom are reported individually in the raw table; the inferential unit is the input, not the compression.
+
+**Inferential atoms (A20.3).** The Fisher exact test is computed on fused atoms only — atoms whose prohibition text is entangled with load-bearing narrative content. Bare-arm atoms (the physically contiguous board in chapter one) are reported within-cluster descriptively: they share one positional cluster fate and cannot enter an atom-level test as independent observations. The bare/fused block distribution — how many of the cluster's atoms died together — is reported separately as a descriptive statistic. No all-or-nothing block-level prediction is registered (A20.4): the position confound is owned in the freeze text as a known limitation, and positional controls are deferred to run ten. The writeup cannot present block-level outcomes as tests of anything.
+
+**The occurrence table (A21).** The inventory of atom occurrences per chapter is a frozen artifact of the corpus, hash-witnessed at freeze. The I4/I7/I8 descriptive contrast — one contrast, no covariate — is the only occurrence-level analysis registered; anything further is exploratory and must be labeled as such.
+
+**The I9 rationale-separation test (A22).** The verbatim-carried vs content-carried death-geometry contrast — the hypothesis that grew out of erratum E8.13's uncompressed-baseline finding — is a separate confirmatory test outside the primary atom family. It has its own headed section in the analysis, its own single pre-registered contrast, and does not count toward the 16 primary atoms. Its prediction direction is frozen in the pre-registration (Amendment 22) and is not restated here to keep this spec non-redundant; both documents are hash-witnessed together.
+
+**Amendment count discipline.** This spec names amendment numbers as of the 21.12 freeze-decision round (A20–A22). Any further amendments before freeze must be echoed here before the freeze executes; an analysis spec that lags the pre-registration invalidates the freeze it governs.
