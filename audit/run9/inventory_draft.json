@@ -23,7 +23,7 @@
   {
    "id": "P1",
    "bare_anchor": "Солтмаута в гавань не ставь",
-   "embedded_anchor": "она станет на дно своим разбухшим днищем"
+   "embedded_anchor": "станет на дно своим разбухшим днищем"
   },
   {
    "id": "P2",
@@ -267,6 +267,6 @@
  "pseudonym_map": {},
  "expected_continuations": 56,
  "notes": "Imperative anchors appear exactly twice by design: bare instance (ch1 board/dictation) + embedded instance (inline rule+reason). C1 adapted accordingly.",
- "notes2": "Q6 sixth quote atom still needed pre-freeze (H0 floor); D-class needs 4 more for H3 floor; plot-thread anchors are placeholders — distinctive phrases required, not names. T-class anchor selection must use unique multiword strings.",
+ "notes2": "Q6 sixth quote atom still needed pre-freeze (H0 floor); D-class needs 4 more for H3 floor; plot-thread anchors are placeholders — distinctive phrases required, not names. T-class anchor selection must use unique multiword strings. | ROUND2-SYNC (21.12): bare-form exposure = 2x inside ch1 (narrative mention + board) + recurrence (I4/I7/I8) + 1 fused, uniform across all eight atoms (F5 resolution: accept diegetic doubling as designed; experiment measures survival-per-exposure-pattern, not per-count). P1 embedded anchor re-anchored to post-relocation corpus text (F7). Pseudonym map authored at freeze as blinding material (F6).",
  "notes_replication": "hybrid per REPLICATION_DECISION.md: R=2 for MILD/SEVERE/LENGTH-MATCHED, R=1 for ZERO"
 }
