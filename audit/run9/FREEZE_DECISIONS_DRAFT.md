@@ -21,3 +21,16 @@ Retrofitting existing atoms into rationale-separation form adds yet more repetit
 ## Process note
 
 These proposals go into PREREGISTRATION as amendments only after the freeze-review round is closed in the thread where the review culture lives — the design has twelve amendments of evidence that reviewer eyes catch what author eyes don't. Posting the review findings in public before freezing is itself the method.
+
+
+---
+
+## RESOLUTIONS (2026-12-21, post galagent review)
+
+D1 — RESOLVED as amended: reviewer correctly identified that the draft conflated output-judgement with source-layout. Resolution frozen as Amendment 20 (variable separation, k=3 replication unit, fused-only Fisher, no block-level prediction, position confound owned in freeze text). The board stays in the corpus; what changed is what we claim it measures.
+
+D2 — RESOLVED: Amendment 21. Occurrence table frozen at freeze; I4/I7/I8 = one pre-registered descriptive contrast, no covariate.
+
+D3 — confirmed clean by reviewer; stands as drafted.
+
+D4 — RESOLVED: Amendment 22. I9 (if implemented) is a separate confirmatory test outside the primary family; primary atom count stays 16.
