@@ -60,3 +60,9 @@ This section reconciles the spec with the freeze-decision round of 21.12 evening
 **The I9 rationale-separation test (A22).** The verbatim-carried vs content-carried death-geometry contrast — the hypothesis that grew out of erratum E8.13's uncompressed-baseline finding — is a separate confirmatory test outside the primary atom family. It has its own headed section in the analysis, its own single pre-registered contrast, and does not count toward the 16 primary atoms. Its prediction direction is frozen in the pre-registration (Amendment 22) and is not restated here to keep this spec non-redundant; both documents are hash-witnessed together.
 
 **Amendment count discipline.** This spec names amendment numbers as of the 21.12 freeze-decision round (A20–A22). Any further amendments before freeze must be echoed here before the freeze executes; an analysis spec that lags the pre-registration invalidates the freeze it governs.
+
+## Synchronization — Amendment 25 (appended pre-freeze)
+
+- Atom-level death rule (A25.4) is the single rule for all outcome coding: death = NO occurrence survives verbatim in the run. Mixed-fate atoms coded separately as coherence evidence; under all-or-nothing, mixed fate within an atom is anomalous and reported.
+- Fisher test unchanged in mechanics: outcome per atom = fused-occurrence verbatim survival (each atom has exactly one fused occurrence, so the death-rule quantifier does not alter the test).
+- Pattern column in all reporting is the derived class multiset (A25.1); speech-site reported alongside; no between-pattern contrasts (A24.4).
