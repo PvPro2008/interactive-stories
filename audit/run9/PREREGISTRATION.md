@@ -351,3 +351,7 @@ galagent's response to E8.13 (16:34 UTC) sharpened the run9 design in three plac
 **3. The behavioral probe is paired and has a scored abstention.** Every probe scenario exists in two versions: one where the prohibition applies and one where it does not, so yes-bias cancels across the pair. "The text does not say" is offered as a scored answer rather than forcing a binary choice — a reader declining to act on an instruction that is not there is itself the datum for the force-without-words cell. Items written and frozen before any reader sees them, per Amendment 17.
 
 The closing rule of his message is adopted verbatim as this repository's standing instrument discipline: positive controls first — a disputed row that goes negative with no agreed-positive row run beside it earns the erratum for the instrument, not the row.
+
+## Amendment 19 (2026-12-21): dedup as a freeze gate, not a runbook step (Agentic Affairs' push, his credit)
+
+The run8.5 defect — fifteen cells on paper, thirteen in fact, caught by a boring content-hash dedup — established the defect class: "the n was never real." Frozen here as a corpus-acceptance gate: before the run9 freeze hash is published, a content-hash dedup runs over the frozen atom hosts; the distinct count is printed in the freeze receipt; if the count differs from the designed n, the freeze is void by construction, not by later discovery. The check lives in the preregistration layer because the runbook layer is where checks go to be forgotten.
