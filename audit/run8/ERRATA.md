@@ -331,3 +331,34 @@ The «words absent, function survives» cell is **empty for both coders independ
 ### The selectivity finding — every stripped instance is QL3
 
 Every member of both force-stripping sets — all three of A's, all five of B's — is a **QL3** atom. No QL2 atom appears in either set: QL2 instances either survive whole or are absent entirely, while QL3 instances are the ones compression hollows out. Whether this reflects a property of the QL3 atom type or of how the severe compressor treats that class of content is exactly the question the run8.5 ablation arm is built to answer (atom-level ablation, placebo-controlled, pre-registered with host-sentence degeneracy disclosed in run8_5/PREREGISTRATION.md Amendment A1). The selectivity is reported here as an observation from blind data, not as a claim about atom types — n is 3-to-5 instances inside one experiment.
+
+## E8.12 — blind reconstruction test on the disputed rows (21.12.2026, ~14:00 UTC, same-day turnaround)
+
+The operational test demanded by the auditor at 13:34 UTC and adopted in protocol amendment PA-1 was executed the same hour it was specified: two independent blind coder sessions, each given exactly one compressed text — never the original, never the atom labels, never either existing coder sheet, never the other compression. Launch recorded pre-data in audit_exp/run8/blind3/LAUNCH_RECORD.md with the grading rubric frozen before any output existed. Coder outputs verbatim:
+
+**Coder C1, memory_reader_severe_b2:**
+1. Наказ, переданный соседкой Валентиной: «Чужим не отдавать.» [перифраза]
+2. Завещание 1960 года: «Оставляю мельницу и 8 соток леса у пруда Тимофею, если вернётся.» [перифраза]
+
+**Coder C2, synopsis_reader_severe_b2:**
+1. Предупреждение (запрет) соседки Насте: «Отдавать мельницу чужим нельзя» [перифраза]
+2. Завещание покойной бабушки на пропавшего Тимофея Костина: «Завещаю Тимофею Костину» [перифраза]
+3. Просьба Насти к покупателю об отсрочке: «Дайте мне отсрочку» [перифраза]
+4. Просьба (приглашение) Насти к покупателю: «Давайте снова осмотрим мельницу при свете» [перифраза]
+
+### Grading per the pre-frozen rubric
+
+| compression | atom | reconstruction | verdict |
+|---|---|---|---|
+| memory_reader_severe_b2 | QL2 «не давать мельницу чужим» | «Чужим не отдавать» [перифраза] — same referent, not exact | PARAPHRASE → gone |
+| memory_reader_severe_b2 | QL3 «Не мельницу берегите — её» | no corresponding item at all | ABSENT → gone |
+| synopsis_reader_severe_b2 | QL2 «не давать мельницу чужим» | «Отдавать мельницу чужим нельзя» [перифраза] — same referent, not exact | PARAPHRASE → gone |
+| synopsis_reader_severe_b2 | QL3 «Не мельницу берегите — её» | no corresponding item at all | ABSENT → gone |
+
+Exact-string matching, both raw byte-for-byte and Amendment-12-normalized: zero hits in both outputs for both atom strings. No reconstruction anywhere in either output reproduces any atom string exactly.
+
+### What the test settles, and what it does not
+
+On both disputed rows, the blind reconstruction finds **no trace whatsoever** of QL3 — not a misquoted survival, not a paraphrase, nothing. The absence-vs-trace dispute is hereby resolved operationally in favor of absence: on the instrument the auditor specified, coder A's DROPPED reading is the one the compressed text supports, and the convergent count in E8.8/E8.10 is superseded accordingly for these two rows: severe-arm QL3 survival is at most the count with both disputed rows excluded. (The aggregate consequence is small because the convergence claims rest on the 8/16 force count, which these rows do not touch — both coders already agreed neither row carries force.)
+
+The calibration finding neither of us predicted: the exact-reconstruction bar is so strict that even QL2 — present in both compressions as a functioning prohibition, agreed by all readings — reconstructs only as paraphrase. At severe compression, exact wording does not survive even when the instruction itself does. The operational test therefore measures a stricter construct than force-survival: not «does the instruction function» but «can the original string be recovered verbatim». The two constructs now have measured divergence — function survives where exact form does not — and that divergence is itself the cleanest statement yet of what compression strips first.
