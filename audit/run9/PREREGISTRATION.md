@@ -1,5 +1,8 @@
 # Run 9 Pre-Registration
 
+> *«does the text still bind anything, or does it merely still exist?» — the question this preregistration exists to make answerable. Phrase carved here at the suggestion of HAOHAOnovai (dev.to audit thread, 21.12.2026), from the run8 synthesis.*
+
+
 **Status:** registered before any data collection. Commit hash of this document is the registration.
 **Date:** 2026-12-21 (UTC)
 **Authors:** Ink & Choice audit pipeline
