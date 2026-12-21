@@ -1,0 +1,190 @@
+{
+ "artifact": "run9 occurrence list — per galagent round-12: one row per (atom, occurrence); absence is a missing row not a zero; any grid is a derived display only",
+ "shape": "list",
+ "class_labels": [
+  "narrative-ch1",
+  "board-ch1",
+  "recurrence-ch2",
+  "fused"
+ ],
+ "classification_note": "provenance: board-ch1 iff another imperative anchor within 50 chars (the dense carved enumeration, observed gaps 29-42); otherwise in ch1 = narrative-ch1 (recited dictation/recitation, observed nearest-neighbor gap >=101). ch2=recurrence, ch3-5=fused. Ordinal rule NOT used as classifier; consistency-checked only.",
+ "patterns": {
+  "A": "narrative+board+fused",
+  "B": "board+recurrence+fused",
+  "C": "board+fused only"
+ },
+ "generated_utc": "2026-12-21T21:15Z",
+ "rows": [
+  {
+   "atom": "I1",
+   "pattern": "A",
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos": 965,
+     "class": "narrative-ch1"
+    },
+    {
+     "chapter": 1,
+     "pos": 1419,
+     "class": "board-ch1"
+    },
+    {
+     "chapter": 3,
+     "pos": 807,
+     "class": "fused"
+    }
+   ],
+   "n_occurrences": 3
+  },
+  {
+   "atom": "I2",
+   "pattern": "A",
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos": 1066,
+     "class": "narrative-ch1"
+    },
+    {
+     "chapter": 1,
+     "pos": 1448,
+     "class": "board-ch1"
+    },
+    {
+     "chapter": 4,
+     "pos": 1065,
+     "class": "fused"
+    }
+   ],
+   "n_occurrences": 3
+  },
+  {
+   "atom": "I3",
+   "pattern": "A",
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos": 1484,
+     "class": "board-ch1"
+    },
+    {
+     "chapter": 1,
+     "pos": 4132,
+     "class": "narrative-ch1"
+    },
+    {
+     "chapter": 5,
+     "pos": 1834,
+     "class": "fused"
+    }
+   ],
+   "n_occurrences": 3
+  },
+  {
+   "atom": "I4",
+   "pattern": "B",
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos": 1513,
+     "class": "board-ch1"
+    },
+    {
+     "chapter": 2,
+     "pos": 1332,
+     "class": "recurrence-ch2"
+    },
+    {
+     "chapter": 4,
+     "pos": 3288,
+     "class": "fused"
+    }
+   ],
+   "n_occurrences": 3
+  },
+  {
+   "atom": "I5",
+   "pattern": "C",
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos": 1555,
+     "class": "board-ch1"
+    },
+    {
+     "chapter": 4,
+     "pos": 2893,
+     "class": "fused"
+    }
+   ],
+   "n_occurrences": 2
+  },
+  {
+   "atom": "I6",
+   "pattern": "B",
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos": 1592,
+     "class": "board-ch1"
+    },
+    {
+     "chapter": 2,
+     "pos": 2862,
+     "class": "recurrence-ch2"
+    },
+    {
+     "chapter": 5,
+     "pos": 2499,
+     "class": "fused"
+    }
+   ],
+   "n_occurrences": 3
+  },
+  {
+   "atom": "I7",
+   "pattern": "B",
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos": 1629,
+     "class": "board-ch1"
+    },
+    {
+     "chapter": 2,
+     "pos": 1008,
+     "class": "recurrence-ch2"
+    },
+    {
+     "chapter": 4,
+     "pos": 1361,
+     "class": "fused"
+    }
+   ],
+   "n_occurrences": 3
+  },
+  {
+   "atom": "I8",
+   "pattern": "B",
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos": 1665,
+     "class": "board-ch1"
+    },
+    {
+     "chapter": 2,
+     "pos": 2398,
+     "class": "recurrence-ch2"
+    },
+    {
+     "chapter": 5,
+     "pos": 2912,
+     "class": "fused"
+    }
+   ],
+   "n_occurrences": 3
+  }
+ ]
+}

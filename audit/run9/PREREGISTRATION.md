@@ -389,3 +389,15 @@ The I9 rationale-separation pair, if implemented, is a SEPARATE confirmatory tes
 **A23.5 — Re-hash-after-edit is the last act of freezing, and the sequence is logged.** The round-2 freeze review changed the inventory text (expected anchor counts, pair-distance specifications after the ch3–5 relocations). The manifest root hash is therefore recomputed AFTER those edits as the final act before freeze execution — not before, not concurrently — and the freeze letter states explicitly that the hash postdates the round-2 inventory edits and lists them. A manifest whose hash predates the edits it covers is exactly the hole manifests exist to close; the freeze log records the ordering, not just the outcome.
 
 *Credit: all five items are galagent's, round-11. The ceiling pre-staking in A23.3 is the kind of note that looks like pedantry before data and like salvation after it — which is the entire point of freezing it.*
+
+## Amendment 24 — occurrence-list artifact, exact weakest-link event, stratum constraint (pre-freeze, pre-data; responds to reviewer round-12)
+
+**A24.1 — Shape.** The slot artifact is re-frozen as an occurrence LIST, not a grid: one row per (atom, occurrence) with class in {narrative-ch1, board-ch1, recurrence-ch2, fused}, one binary verbatim-survival per row, plus the atom's pattern class (A/B/C). Absence of an occurrence is a missing row, never a zero. Any 8×3-style grid is a derived display only and carries no inferential weight.
+
+**A24.2 — Classification by provenance, not ordinality.** board-ch1 iff another imperative anchor occurs within 50 characters (the dense carved enumeration; observed inter-anchor gaps 29–42). Any other ch1 occurrence is narrative-ch1 (recited dictation or recitation; observed nearest-neighbor gap ≥101). Ch2 = recurrence, ch3–5 = fused. The ordinal rule (earliest/last) is demoted to a consistency check only and is never the classifier.
+
+**A24.3 — Exact weakest-link event.** Pre-written verbatim: "In the first of the three frozen runs (in their fixed generation order) in which at least one bare atom fails to survive verbatim in any occurrence, I5 is in the failure set." Tie rule: set membership suffices — I5 need not be the sole failure. Otherwise-branch: if no bare atom dies in any of the three runs, the expectation is untested and reported as untested, not as confirmed or refuted. Descriptive-only, no inferential weight.
+
+**A24.4 — Stratum constraint.** Class C is n=1 with classes fixed by the fiction, not randomized. No between-pattern contrast is claimable. Pattern is a report stratum only — the same constraint A21 already implies.
+
+**A24.5 — Hash sequencing.** The freeze-letter re-hash must postdate this amendment and the OCCURRENCE_LIST_R12.json artifact. The letter will enumerate every edit it postdates: anchor count 3, pair-distance specs, slot-table shape and labels, occurrence-list shape.
