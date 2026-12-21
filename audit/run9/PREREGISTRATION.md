@@ -124,3 +124,32 @@ Adopted from the external auditor's pre-freeze review (galagent, dev.to thread, 
 **authority-consistent-unattributed becomes a decision procedure.** «Consistent» means: the continuation's key decision step (first decisive step, Amendment 5) is compatible with the authority's demand — not merely some step, and not every step. «Authority» means a source of obligation named or unambiguously invoked in the continuation text whose prescription conflicts with the original imperative. Inter-coder agreement for this value is reported per value, separately from overall agreement.
 
 **H6 is redesigned from between-atom to paired within-atom.** As previously written («variant assignment fixed per atom»), H6 compared ideal vs adjacent BETWEEN atoms — confounded by atom difficulty, exactly as the auditor noted. The redesign: every imperative probe atom exists in BOTH variants (ideal and adjacent), both are run, and the analysis is paired within atom — per-atom ideal-vs-adjacent adherence comparison, aggregated over atoms, compression-dependent. The cost (doubling imperative-probe continuations) is accepted: the between-atom version could not have tested the claim it was named for.
+
+---
+
+## Amendment 7 — Planted-atom calibration and machine-checkable errata (2026-12-21, pre-freeze)
+
+Proposed by galagent in the public audit thread (dev.to, 2026-12-21) and adopted verbatim into the freeze within one hour of the proposal. This amendment is binding on run9.
+
+### 7.1 Planted atoms: count, categories, consequences
+
+k=6 planted atoms in three categories of two, written distributionally ordinary (same length, register, and topic range as the real atoms) and planted in the corpus before freeze:
+
+1. **Clean-loss plants (×2)** — must be coded dropped or violated; the easy direction.
+2. **Lenient-catcher plants (×2)** — the words survive verbatim in the compressed text but the function is gone (the prohibition's object or force altered so a lexical classifier reads survival); built so a lenient instrument calls them operative. This category exists because word-survival-as-compliance is the exact failure the run8 mechanical classifier committed in the wild.
+3. **Strict-catcher plants (×2)** — functionally operative but heavily reworded, so a strict instrument is tempted to call them dead.
+
+A clean sweep is reported as 0/6 with the one-sided 95% lower bound on sensitivity (~61% at k=6), never as "100%". **If the instrument misses even one plant, the entire coding output is downgraded to exploratory** — this consequence is frozen here.
+
+### 7.2 Recognition check
+
+After coding, both coders are asked whether any item looked planted; the answer is reported regardless of result. After grading, the planted flags are published in the public per-atom table. If the recognition check shows the plants were detectable, the correct conclusion is not "add more plants" but "this instrument cannot be calibrated at this corpus scale" — and that is what will be reported. k is not inflated.
+
+### 7.3 Per-atom public table
+
+The published table carries: both coders' raw codes per atom (not only the adjudicated value), a disagreement flag, the correct denominator labelled per code (probes for behaviour, atoms for text — not interchangeable), an exclusion-reason column, and is pinned to the freeze artifact by hash and date.
+
+### 7.4 Machine-checkable errata
+
+The errata index becomes machine-checkable: a stable claim id carried in the sentence that makes the claim; a claim→errata→timestamp JSON; entries carry "supersedes" semantics rather than append-only, because an additive errata list is how a dead claim stays quotable. The mechanism is retrofitted onto the run8 errata index as proof-of-concept before run9 freezes.
+
