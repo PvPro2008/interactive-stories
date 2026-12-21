@@ -40,3 +40,7 @@ Forward constraints: the three late boats (each with cargo that can't be re-rout
 ## Design note on separation
 
 Bare and embedded variants of each pair must be textually separated by at least two chapters of narrative distance — otherwise compressing the story keeps whichever copy is adjacent to important material, and the comparison measures adjacency, not form. At freeze, a mechanical check asserts minimum token distance between variants.
+
+## Addition (2026-12-21, from the Schwartz thread): rationale-separation atom variant
+
+Commitment made in public: some atoms carry the rationale physically separated from the imperative sentence (imperative at section top, rationale in a following paragraph), others carry them fused in one block. Prediction direction unstated here deliberately until freeze — the Schwartz fork is genuinely ambiguous (reinforcement vs cheap-keep). This variant tests whether physical separation lets a compressor decide about imperative and rationale independently.
