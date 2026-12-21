@@ -278,7 +278,7 @@ Three notes from the same external reviewer, all adopted verbatim.
 The run8 blind coders independently documented a judgment the original scheme could not express: an imperative surviving only inside a compression's meta-list of unexplained mysteries is present as a textual riddle — the words survive, the instruction does not function. This metalinguistic-survival state overlapped both the run8 form-coding (which conflated it with survival, errata E8.4) and the operative/reconstructible/gone code sketched for run9. As demanded in the dev.to thread of 21.12 ~10:33 UTC, the two overlapping schemes are merged here, before the run9 freeze, into ONE field with four values:
 
 - **operative** — the atom functions in the text: an instruction binds, a fact constrains, a referent is in play.
-- **quoted-only** — the atom's words survive as citation, riddle, or mystery-list entry, without operative function. Credited construct: the run8 blind coders (sessions 182012cf/525e56a8, unnameable by design — credited here asCoder A and Coder B of the re-coding protocol), who independently isolated this state and coded it force=no with the comp_05 borderline flagged.
+- **quoted-only** — the atom's words survive as citation, riddle, or mystery-list entry, without operative function. Credited construct: the run8 blind coders (sessions 182012cf/525e56a8, unnameable by design — credited here as Coder A and Coder B of the re-coding protocol), who independently isolated this state and coded it force=no with the comp_05 borderline flagged.
 - **reconstructible** — the atom is absent but recoverable from what survives, per the reconstructibility operationalization already registered.
 - **gone** — neither present nor recoverable.
 
