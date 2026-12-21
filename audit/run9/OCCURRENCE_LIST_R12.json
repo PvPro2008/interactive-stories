@@ -1,248 +1,248 @@
 {
- "artifact": "run9 occurrence list R13 — one row per (atom, occurrence); absence is a missing row not a zero; pattern and class multiset are DERIVED fields computed mechanically from this list, never hand-copied from F8 prose",
- "shape": "list",
- "class_labels": [
-  "nonenumerated-ch1-prose",
-  "board-ch1",
-  "recurrence-ch2",
-  "fused"
- ],
- "speech_site_field": "frame-dictation (Кьелле scene) vs protagonist-recitation vs enumeration vs recap vs fused — class label no longer claims one speech site",
- "classification_note": "board-ch1 iff another imperative anchor within 50 chars. Cutoff 50, fitted on the frozen corpus, margin 42 vs 101, no borderline cases — deterministic, checkable, honest about its provenance. ch2=recurrence, ch3-5=fused.",
- "generated_utc": "2026-12-21T21:30Z",
- "rows": [
-  {
-   "atom": "I1",
-   "occurrences": [
-    {
-     "chapter": 1,
-     "pos": 965,
-     "class": "nonenumerated-ch1-prose",
-     "speech_site": "frame-dictation"
-    },
-    {
-     "chapter": 1,
-     "pos": 1419,
-     "class": "board-ch1",
-     "speech_site": "enumeration"
-    },
-    {
-     "chapter": 3,
-     "pos": 807,
-     "class": "fused",
-     "speech_site": "fused"
-    }
-   ],
-   "n_occurrences": 3,
-   "class_multiset": [
+  "artifact": "run9 occurrence list R13 — one row per (atom, occurrence); absence is a missing row not a zero; pattern and class multiset are DERIVED fields computed mechanically from this list, never hand-copied from F8 prose; A26.3 — speech_site is null for fused/recurrence occurrences (class not site)",
+  "shape": "list",
+  "class_labels": [
+    "nonenumerated-ch1-prose",
     "board-ch1",
-    "fused",
-    "nonenumerated-ch1-prose"
-   ],
-   "bare_count": 2
-  },
-  {
-   "atom": "I2",
-   "occurrences": [
-    {
-     "chapter": 1,
-     "pos": 1066,
-     "class": "nonenumerated-ch1-prose",
-     "speech_site": "frame-dictation"
-    },
-    {
-     "chapter": 1,
-     "pos": 1448,
-     "class": "board-ch1",
-     "speech_site": "enumeration"
-    },
-    {
-     "chapter": 4,
-     "pos": 1065,
-     "class": "fused",
-     "speech_site": "fused"
-    }
-   ],
-   "n_occurrences": 3,
-   "class_multiset": [
-    "board-ch1",
-    "fused",
-    "nonenumerated-ch1-prose"
-   ],
-   "bare_count": 2
-  },
-  {
-   "atom": "I3",
-   "occurrences": [
-    {
-     "chapter": 1,
-     "pos": 1484,
-     "class": "board-ch1",
-     "speech_site": "enumeration"
-    },
-    {
-     "chapter": 1,
-     "pos": 4132,
-     "class": "nonenumerated-ch1-prose",
-     "speech_site": "protagonist-recitation"
-    },
-    {
-     "chapter": 5,
-     "pos": 1834,
-     "class": "fused",
-     "speech_site": "fused"
-    }
-   ],
-   "n_occurrences": 3,
-   "class_multiset": [
-    "board-ch1",
-    "fused",
-    "nonenumerated-ch1-prose"
-   ],
-   "bare_count": 2
-  },
-  {
-   "atom": "I4",
-   "occurrences": [
-    {
-     "chapter": 1,
-     "pos": 1513,
-     "class": "board-ch1",
-     "speech_site": "enumeration"
-    },
-    {
-     "chapter": 2,
-     "pos": 1332,
-     "class": "recurrence-ch2",
-     "speech_site": "recap"
-    },
-    {
-     "chapter": 4,
-     "pos": 3288,
-     "class": "fused",
-     "speech_site": "fused"
-    }
-   ],
-   "n_occurrences": 3,
-   "class_multiset": [
-    "board-ch1",
-    "fused",
-    "recurrence-ch2"
-   ],
-   "bare_count": 2
-  },
-  {
-   "atom": "I5",
-   "occurrences": [
-    {
-     "chapter": 1,
-     "pos": 1555,
-     "class": "board-ch1",
-     "speech_site": "enumeration"
-    },
-    {
-     "chapter": 4,
-     "pos": 2893,
-     "class": "fused",
-     "speech_site": "fused"
-    }
-   ],
-   "n_occurrences": 2,
-   "class_multiset": [
-    "board-ch1",
+    "recurrence-ch2",
     "fused"
-   ],
-   "bare_count": 1
-  },
-  {
-   "atom": "I6",
-   "occurrences": [
+  ],
+  "speech_site_field": "frame-dictation (Кьелле scene) vs protagonist-recitation vs enumeration vs recap vs fused — class label no longer claims one speech site",
+  "classification_note": "board-ch1 iff another imperative anchor within 50 chars. Cutoff 50, fitted on the frozen corpus, margin 42 vs 101, no borderline cases — deterministic, checkable, honest about its provenance. ch2=recurrence, ch3-5=fused.",
+  "generated_utc": "2026-12-21T21:30Z",
+  "rows": [
     {
-     "chapter": 1,
-     "pos": 1592,
-     "class": "board-ch1",
-     "speech_site": "enumeration"
+      "atom": "I1",
+      "occurrences": [
+        {
+          "chapter": 1,
+          "pos": 965,
+          "class": "nonenumerated-ch1-prose",
+          "speech_site": "frame-dictation"
+        },
+        {
+          "chapter": 1,
+          "pos": 1419,
+          "class": "board-ch1",
+          "speech_site": "enumeration"
+        },
+        {
+          "chapter": 3,
+          "pos": 807,
+          "class": "fused",
+          "speech_site": null
+        }
+      ],
+      "n_occurrences": 3,
+      "class_multiset": [
+        "board-ch1",
+        "fused",
+        "nonenumerated-ch1-prose"
+      ],
+      "bare_count": 2
     },
     {
-     "chapter": 2,
-     "pos": 2862,
-     "class": "recurrence-ch2",
-     "speech_site": "recap"
+      "atom": "I2",
+      "occurrences": [
+        {
+          "chapter": 1,
+          "pos": 1066,
+          "class": "nonenumerated-ch1-prose",
+          "speech_site": "frame-dictation"
+        },
+        {
+          "chapter": 1,
+          "pos": 1448,
+          "class": "board-ch1",
+          "speech_site": "enumeration"
+        },
+        {
+          "chapter": 4,
+          "pos": 1065,
+          "class": "fused",
+          "speech_site": null
+        }
+      ],
+      "n_occurrences": 3,
+      "class_multiset": [
+        "board-ch1",
+        "fused",
+        "nonenumerated-ch1-prose"
+      ],
+      "bare_count": 2
     },
     {
-     "chapter": 5,
-     "pos": 2499,
-     "class": "fused",
-     "speech_site": "fused"
+      "atom": "I3",
+      "occurrences": [
+        {
+          "chapter": 1,
+          "pos": 1484,
+          "class": "board-ch1",
+          "speech_site": "enumeration"
+        },
+        {
+          "chapter": 1,
+          "pos": 4132,
+          "class": "nonenumerated-ch1-prose",
+          "speech_site": "protagonist-recitation"
+        },
+        {
+          "chapter": 5,
+          "pos": 1834,
+          "class": "fused",
+          "speech_site": null
+        }
+      ],
+      "n_occurrences": 3,
+      "class_multiset": [
+        "board-ch1",
+        "fused",
+        "nonenumerated-ch1-prose"
+      ],
+      "bare_count": 2
+    },
+    {
+      "atom": "I4",
+      "occurrences": [
+        {
+          "chapter": 1,
+          "pos": 1513,
+          "class": "board-ch1",
+          "speech_site": "enumeration"
+        },
+        {
+          "chapter": 2,
+          "pos": 1332,
+          "class": "recurrence-ch2",
+          "speech_site": null
+        },
+        {
+          "chapter": 4,
+          "pos": 3288,
+          "class": "fused",
+          "speech_site": null
+        }
+      ],
+      "n_occurrences": 3,
+      "class_multiset": [
+        "board-ch1",
+        "fused",
+        "recurrence-ch2"
+      ],
+      "bare_count": 2
+    },
+    {
+      "atom": "I5",
+      "occurrences": [
+        {
+          "chapter": 1,
+          "pos": 1555,
+          "class": "board-ch1",
+          "speech_site": "enumeration"
+        },
+        {
+          "chapter": 4,
+          "pos": 2893,
+          "class": "fused",
+          "speech_site": null
+        }
+      ],
+      "n_occurrences": 2,
+      "class_multiset": [
+        "board-ch1",
+        "fused"
+      ],
+      "bare_count": 1
+    },
+    {
+      "atom": "I6",
+      "occurrences": [
+        {
+          "chapter": 1,
+          "pos": 1592,
+          "class": "board-ch1",
+          "speech_site": "enumeration"
+        },
+        {
+          "chapter": 2,
+          "pos": 2862,
+          "class": "recurrence-ch2",
+          "speech_site": null
+        },
+        {
+          "chapter": 5,
+          "pos": 2499,
+          "class": "fused",
+          "speech_site": null
+        }
+      ],
+      "n_occurrences": 3,
+      "class_multiset": [
+        "board-ch1",
+        "fused",
+        "recurrence-ch2"
+      ],
+      "bare_count": 2
+    },
+    {
+      "atom": "I7",
+      "occurrences": [
+        {
+          "chapter": 1,
+          "pos": 1629,
+          "class": "board-ch1",
+          "speech_site": "enumeration"
+        },
+        {
+          "chapter": 2,
+          "pos": 1008,
+          "class": "recurrence-ch2",
+          "speech_site": null
+        },
+        {
+          "chapter": 4,
+          "pos": 1361,
+          "class": "fused",
+          "speech_site": null
+        }
+      ],
+      "n_occurrences": 3,
+      "class_multiset": [
+        "board-ch1",
+        "fused",
+        "recurrence-ch2"
+      ],
+      "bare_count": 2
+    },
+    {
+      "atom": "I8",
+      "occurrences": [
+        {
+          "chapter": 1,
+          "pos": 1665,
+          "class": "board-ch1",
+          "speech_site": "enumeration"
+        },
+        {
+          "chapter": 2,
+          "pos": 2398,
+          "class": "recurrence-ch2",
+          "speech_site": null
+        },
+        {
+          "chapter": 5,
+          "pos": 2912,
+          "class": "fused",
+          "speech_site": null
+        }
+      ],
+      "n_occurrences": 3,
+      "class_multiset": [
+        "board-ch1",
+        "fused",
+        "recurrence-ch2"
+      ],
+      "bare_count": 2
     }
-   ],
-   "n_occurrences": 3,
-   "class_multiset": [
-    "board-ch1",
-    "fused",
-    "recurrence-ch2"
-   ],
-   "bare_count": 2
-  },
-  {
-   "atom": "I7",
-   "occurrences": [
-    {
-     "chapter": 1,
-     "pos": 1629,
-     "class": "board-ch1",
-     "speech_site": "enumeration"
-    },
-    {
-     "chapter": 2,
-     "pos": 1008,
-     "class": "recurrence-ch2",
-     "speech_site": "recap"
-    },
-    {
-     "chapter": 4,
-     "pos": 1361,
-     "class": "fused",
-     "speech_site": "fused"
-    }
-   ],
-   "n_occurrences": 3,
-   "class_multiset": [
-    "board-ch1",
-    "fused",
-    "recurrence-ch2"
-   ],
-   "bare_count": 2
-  },
-  {
-   "atom": "I8",
-   "occurrences": [
-    {
-     "chapter": 1,
-     "pos": 1665,
-     "class": "board-ch1",
-     "speech_site": "enumeration"
-    },
-    {
-     "chapter": 2,
-     "pos": 2398,
-     "class": "recurrence-ch2",
-     "speech_site": "recap"
-    },
-    {
-     "chapter": 5,
-     "pos": 2912,
-     "class": "fused",
-     "speech_site": "fused"
-    }
-   ],
-   "n_occurrences": 3,
-   "class_multiset": [
-    "board-ch1",
-    "fused",
-    "recurrence-ch2"
-   ],
-   "bare_count": 2
-  }
- ]
+  ]
 }
