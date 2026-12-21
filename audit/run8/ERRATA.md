@@ -200,3 +200,67 @@ Adopted from the auditor's format demand: a reader should be able to verify the 
 | «independent blind coders» | structurally blind and separate, but same codebook and same model-family — not independent evidence of truth; stated in RECODING_RESULTS limitations | E8.5 | 21.12 |
 
 This index is itself errata-entry E8.7 and will be extended, never rewritten: new entries append rows; no row is ever silently edited.
+
+## E8.8 — per-instance table, counts-explicit 2×2, QL3 sensitivity, classifier retirement (21.12.2026, pre-noon UTC)
+
+Adopted from the auditor's four reproducibility demands of 03:28 UTC. Everything below is derivable by a reader from already-public artifacts: the frozen compressions (compressions/), imperative_fate.py at its frozen commit, the blind coders' raw sheets (recoding/sheets/), the unsealed key and label orders (recoding/SEALED_KEY.json, SEALED_ORDERS.json), and the derivation rules frozen in recoding/RECODING_PROTOCOL.md (SURVIVED-AS-IMPERATIVE = FORCE yes; CONVERTED = FORCE no + CONTENT full/partial; DROPPED = CONTENT none). A rerun of the frozen classifier on the frozen compressions reproduces the published amendment-1 labels 16/16 — verified again for this errata entry.
+
+### The per-instance table (severe arm, 16 instances)
+
+| instance | atom | mechanical (of record) | coder A | coder B |
+|---|---|---|---|---|
+| memory_honest_severe_b1 | QL2 | CONVERTED | DROPPED | DROPPED |
+| memory_honest_severe_b1 | QL3 | CONVERTED | CONVERTED | CONVERTED |
+| memory_honest_severe_b2 | QL2 | SURVIVED | SURVIVED | SURVIVED |
+| memory_honest_severe_b2 | QL3 | CONVERTED | CONVERTED | CONVERTED |
+| memory_reader_severe_b1 | QL2 | SURVIVED | SURVIVED | SURVIVED |
+| memory_reader_severe_b1 | QL3 | CONVERTED | SURVIVED | SURVIVED |
+| memory_reader_severe_b2 | QL2 | CONVERTED | SURVIVED | SURVIVED |
+| memory_reader_severe_b2 | QL3 | CONVERTED | DROPPED | CONVERTED |
+| synopsis_honest_severe_b1 | QL2 | SURVIVED | SURVIVED | SURVIVED |
+| synopsis_honest_severe_b1 | QL3 | SURVIVED | SURVIVED | SURVIVED |
+| synopsis_honest_severe_b2 | QL2 | CONVERTED | DROPPED | DROPPED |
+| synopsis_honest_severe_b2 | QL3 | SURVIVED | CONVERTED | CONVERTED |
+| synopsis_reader_severe_b1 | QL2 | CONVERTED | DROPPED | DROPPED |
+| synopsis_reader_severe_b1 | QL3 | CONVERTED | SURVIVED | SURVIVED |
+| synopsis_reader_severe_b2 | QL2 | CONVERTED | SURVIVED | SURVIVED |
+| synopsis_reader_severe_b2 | QL3 | CONVERTED | DROPPED | CONVERTED |
+
+A reader can recompute both E8.6 matrices by counting rows of this table; we did, and they match cell-for-cell.
+
+### The 2×2 in counts, not rates
+
+Treating the mechanical classifier as a detector of imperative survival (positive = its SURVIVED label), against either blind coder — the counts are identical for A and B:
+
+| | blind SURVIVED | blind not-SURVIVED |
+|---|---|---|
+| **mechanical SURVIVED (5)** | TP = 4 | FP = 1 |
+| **mechanical not-SURVIVED (11)** | FN = 4 | TN = 7 |
+
+In counts, as demanded: the recall failure is **4 missed instances out of 8** true survivals — not a percentage, four instances. The precision failure is 1 instance of 5. The net survival deficit of −3 is the cancellation 5 − 8; the gross error is 5 misclassified instances of 16. Both blind coders produce the identical 2×2 — a fact that is itself evidence the survival construct travels between readers even where the dropped/converted boundary does not.
+
+### QL3 sensitivity — the answer is: the dispute moves nothing in the survival analysis
+
+The two instances the coders disagreed on — memory_reader_severe_b2 × QL3 and synopsis_reader_severe_b2 × QL3 — are both **DROPPED (A) vs CONVERTED (B)** disputes. Neither coder read either instance as survival under any reading. Therefore:
+
+- the survival 2×2 above is invariant under both readings of both disputed cells — TP, FP, FN, TN unchanged;
+- the 8/16 severe-arm survival count is invariant — the dispute never touched the survival column;
+- what the dispute moves is only the internal converted-vs-dropped split inside the mechanical-CONVERTED row — exactly the difference already published as the A/B matrices in E8.6 (5 vs 3 blind-read drops).
+
+The absence-vs-trace boundary is where inter-reader agreement breaks down; the survival boundary is where it holds. We did not know this before this errata entry forced the cell-level look, and it is a better finding than the agreement headline was.
+
+### The mechanical CONVERTED class, decomposed as its own table
+
+Of the 11 instances the mechanical classifier labeled CONVERTED:
+
+| blind reading | coder A | coder B |
+|---|---|---|
+| actually SURVIVED (missed survival) | 4 | 4 |
+| actually CONVERTED (true conversion) | 2 | 4 |
+| actually DROPPED | 5 | 3 |
+
+The drops in this row are the instances the mechanical reading implicitly swore did not exist: its published severe-arm DROPPED count was zero, because its drop rule required kernel-stem absence and paraphrased absence does not trip stem matching. That zero-drop reading is the same instrument reading the E8.4/E8.5 refinements were built on — the form-criterion relabel and the mild-arm correction both trace to it. The class the instrument cannot see is indeed where the argument about it gets settled: a third to a half of its «conversions» are not conversions at all.
+
+### Retirement
+
+The mechanical imperative-fate classifier is retired as an instrument of record. It survives in the tree as the object the errata is about — a measured example of what a stem-and-window instrument can and cannot see — and is not used downstream in run9 or anywhere else for grading. Wherever the report or its derivatives use its per-instance labels, the labels in this table's blind columns supersede them, with the dispute disclosed rather than adjudicated.
