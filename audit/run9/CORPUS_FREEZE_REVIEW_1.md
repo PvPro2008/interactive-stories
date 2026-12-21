@@ -88,3 +88,17 @@ Corpus now 3,134 words. Ch1 double-occurrences are the board scene (dictation + 
 4. **Schwartz-fork dedicated pair** — still not implemented as designed (imperative at passage top, rationale in following paragraph, same passage). If wanted, needs fresh authoring; position ch3+.
 
 Review status: CLOSED for round 1 defects; freeze-decision items 1–4 carried to PREREGISTRATION freeze agenda.
+
+---
+
+## Round 2 findings (2026-12-21 evening, mechanical freeze-check pass)
+
+Freeze-check run against the repaired corpus: 56 checks, 9 fails — but the fails decompose into one design question, one tooling gap, and one calibration artifact. Raw output frozen as `FREEZE_CHECK_OUTPUT_20261221.json`.
+
+**F5. The doubling is diegetic, and it is a real freeze decision.** Every bare imperative appears twice inside ch1 by construction: once in the narrative frame (Кьелле dictated the rules twice — "once for the book, once for the listener to remember" — an in-fiction justification), and once on the physical board in the weigh-house. Plus once fused in ch3-5. Total 3 anchor occurrences per atom, where the checker expected 2. This is not a repair residue; it is a designed feature that happens to also be a repetition confound of exactly the class D2 already covers. The honest freeze-decision options: (a) accept and let occurrence-count stay a covariate per D2 — but note the doubling is *uniform* across all eight atoms, so it does not even differentiate them; it only raises absolute exposure; (b) strip the narrative first-mention and keep only the board — cost: the fiction loses its best line about why the rules are carved. Proposed resolution: accept as designed, and record in the frozen artifacts that bare-form exposure is 2×inside-ch1 + recurrence (I4/I7/I8) + 1 fused, uniformly. The experiment measures survival-per-exposure-pattern, not survival-per-exposure-count.
+
+**F6. C4 is a tooling gap, not a corpus flaw.** "pseudonym map 0 entries vs 56 expected" — inventory_draft.json simply lacks the pseudonym-map section the checker wants. The map gets authored at freeze (it is part of the blinding material). Checker expectation correct, inventory incomplete — freeze-blocker in the trivial sense: the map must exist before generation, not before corpus freeze.
+
+**F7. C2 P1 dist=-1 — calibration artifact.** Pair distances are defined on fused recurrence positions; P1's distance spec in the inventory predates the ch3-5 relocation. Needs inventory update at freeze, not corpus surgery.
+
+Round-2 lesson: the mechanical check did exactly its job — it forced three distinctions (design vs residue, tooling vs corpus, spec vs text) that authorial eyeballing had blurred. The corpus itself needs no round-2 edits.

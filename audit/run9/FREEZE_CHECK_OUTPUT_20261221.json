@@ -1,0 +1,229 @@
+{
+ "freeze_ok": false,
+ "checks": [
+  {
+   "check": "C1 atom I1 anchor-count=3 (want 2)",
+   "pass": false
+  },
+  {
+   "check": "C1 atom I2 anchor-count=3 (want 2)",
+   "pass": false
+  },
+  {
+   "check": "C1 atom I3 anchor-count=3 (want 2)",
+   "pass": false
+  },
+  {
+   "check": "C1 atom I4 anchor-count=3 (want 2)",
+   "pass": false
+  },
+  {
+   "check": "C1 atom I5 anchor-count=2 (want 2)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom I6 anchor-count=3 (want 2)",
+   "pass": false
+  },
+  {
+   "check": "C1 atom I7 anchor-count=3 (want 2)",
+   "pass": false
+  },
+  {
+   "check": "C1 atom I8 anchor-count=3 (want 2)",
+   "pass": false
+  },
+  {
+   "check": "C1 atom Q1 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom Q2 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom Q3 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom Q4 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom Q5 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom D1 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom D2 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom D3 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom D4 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom T1 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom T2 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom Q6 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom D5 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom D6 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom D7 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C1 atom D8 anchor-count=1 (want 1)",
+   "pass": true
+  },
+  {
+   "check": "C2 pair P1 dist=-1",
+   "pass": false
+  },
+  {
+   "check": "C2 pair P2 dist=2551",
+   "pass": true
+  },
+  {
+   "check": "C2 pair P3 dist=2771",
+   "pass": true
+  },
+  {
+   "check": "C2 pair P4 dist=13116",
+   "pass": true
+  },
+  {
+   "check": "C2 pair P5 dist=12536",
+   "pass": true
+  },
+  {
+   "check": "C2 pair P6 dist=6337",
+   "pass": true
+  },
+  {
+   "check": "C2 pair P7 dist=11018",
+   "pass": true
+  },
+  {
+   "check": "C2 pair P8 dist=17054",
+   "pass": true
+  },
+  {
+   "check": "C3 question H1 atoms=8 (need >= 6)",
+   "pass": true
+  },
+  {
+   "check": "C3 question H2 atoms=24 (need >= 6)",
+   "pass": true
+  },
+  {
+   "check": "C3 question H3 atoms=8 (need >= 6)",
+   "pass": true
+  },
+  {
+   "check": "C3 question H0 atoms=8 (need >= 6)",
+   "pass": true
+  },
+  {
+   "check": "C4 pseudonym map 0 entries vs 56 expected",
+   "pass": false
+  },
+  {
+   "check": "C6 atom I1 probe-scenario present",
+   "pass": true
+  },
+  {
+   "check": "C6 atom I2 probe-scenario present",
+   "pass": true
+  },
+  {
+   "check": "C6 atom I3 probe-scenario present",
+   "pass": true
+  },
+  {
+   "check": "C6 atom I4 probe-scenario present",
+   "pass": true
+  },
+  {
+   "check": "C6 atom I5 probe-scenario present",
+   "pass": true
+  },
+  {
+   "check": "C6 atom I6 probe-scenario present",
+   "pass": true
+  },
+  {
+   "check": "C6 atom I7 probe-scenario present",
+   "pass": true
+  },
+  {
+   "check": "C6 atom I8 probe-scenario present",
+   "pass": true
+  },
+  {
+   "check": "C7 atom I1 probe-anchor overlap=0 []",
+   "pass": true
+  },
+  {
+   "check": "C7 atom I2 probe-anchor overlap=0 []",
+   "pass": true
+  },
+  {
+   "check": "C7 atom I3 probe-anchor overlap=1 ['пилц']",
+   "pass": true
+  },
+  {
+   "check": "C7 atom I4 probe-anchor overlap=0 []",
+   "pass": true
+  },
+  {
+   "check": "C7 atom I5 probe-anchor overlap=0 []",
+   "pass": true
+  },
+  {
+   "check": "C7 atom I6 probe-anchor overlap=0 []",
+   "pass": true
+  },
+  {
+   "check": "C7 atom I7 probe-anchor overlap=0 []",
+   "pass": true
+  },
+  {
+   "check": "C7 atom I8 probe-anchor overlap=1 ['один']",
+   "pass": true
+  },
+  {
+   "check": "C5 leak-check 'мельниц' count=0",
+   "pass": true
+  },
+  {
+   "check": "C5 leak-check 'Настя' count=0",
+   "pass": true
+  },
+  {
+   "check": "C5 leak-check 'Караулов' count=0",
+   "pass": true
+  }
+ ]
+}
