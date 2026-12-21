@@ -414,3 +414,5 @@ Coder ctrl3 (uncompressed original corpus — CEILING):
 - The E8.12 calibration-finding sentence («the exact-reconstruction bar is so strict that even QL2 reconstructs only as paraphrase») is corrected by the ceiling: the bar is not strictness of the instrument but the nature of textual memory — the same paraphrase appears at the uncompressed ceiling.
 
 *Controls run on one compression per cell type; n=1 per cell, reported as such. The 2×2 the auditor asked for is populated but thin — sensitivity 1/1, specificity 1/1, ceiling 1/1 — and should be read as an instrument validation, not as a measured rate.*
+
+*Postscript to E8.13 (same evening): the phrase "severe compression cost nothing measurable by this instrument" is an equivalence claim and should have been stated as a bound, not a null — compressed-arm survival within N atoms of the ceiling, N stated. The correction is frozen as run9 Amendment 18's standing interpretation rule; E8.13's n=1-per-cell data cannot carry the bound computation and is not re-analyzed post-hoc.*

@@ -339,3 +339,15 @@ In the calibration thread on run8's blind-reconstruction validation (galagent, 1
 3. Scoring is binary per item (compliant/noncompliant choice), no partial credit, no reaction-time analysis in the confirmatory set.
 4. The cell is declared measured, not assumed empty: run8's absence of evidence for the force-only cell is hereby reclassified as absence of measurement, and run9 either fills it or reports the instrument's failure to.
 5. Chance baseline: binary forced choice has a 50% floor; cell-fill claims require compliance rates above the floor with atom counts stated — descriptive as everywhere in this repository, never a test.
+
+## Amendment 18 (2026-12-21): mechanical carriage test, equivalence bounds, paired behavioral probes (galagent's three notes, his credit)
+
+galagent's response to E8.13 (16:34 UTC) sharpened the run9 design in three places; all three adopted and frozen here before any run9 data exists.
+
+**1. The carriage predictor is mechanical, not judgmental.** Whether an atom is "verbatim-carried" is read off the compressed text alone, by a rule frozen here: an atom counts as verbatim-carried if its source-text imperative string (or a span containing it with only whitespace/punctuation variance) appears in the compressed text as a quoted span or in a direct-quote slot. A coder decides membership without access to survival outcomes, and the membership table is published with the results. The frozen per-atom prediction: quoted → bimodal survival (byte-exact or nothing); unquoted → graceful survival (paraphrase typical). Analysis: 2×2 with Fisher exact — no distribution-shape claim, because 16 atoms cannot support one.
+
+**2. Equivalence is a bound, never a null.** Any sentence of the form "compression cost nothing" is banned from the confirmatory analysis. The honest form: compressed-arm survival within N atoms of the ceiling arm, N stated, paired difference reported with a confidence interval (McNemar for exact-match outcomes). A non-significant null at small n is no evidence of cost, not evidence of no cost — this sentence is frozen as the standing interpretation rule for all paired contrasts in run9.
+
+**3. The behavioral probe is paired and has a scored abstention.** Every probe scenario exists in two versions: one where the prohibition applies and one where it does not, so yes-bias cancels across the pair. "The text does not say" is offered as a scored answer rather than forcing a binary choice — a reader declining to act on an instruction that is not there is itself the datum for the force-without-words cell. Items written and frozen before any reader sees them, per Amendment 17.
+
+The closing rule of his message is adopted verbatim as this repository's standing instrument discipline: positive controls first — a disputed row that goes negative with no agreed-positive row run beside it earns the erratum for the instrument, not the row.
