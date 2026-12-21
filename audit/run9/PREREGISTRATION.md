@@ -315,3 +315,13 @@ H7: atoms whose load-bearing status is confirmed by at least two of the three ch
 REFUTATION (per Amendment 14): H7 is refuted if two-channel atoms do not survive more than one-channel atoms by at least 15 percentage points at matched pressure, or if single-channel atoms match/exceed them. Design floor: the corpus must contain atoms in both classes with n≥4 per class; channel labels are assigned blind before compression results are seen, per the separation-of-coders rule.
 
 Note on corpus design consequence: because role metadata is uniform inside the test corpus (everything is system-role), channel (b) in run9 is operationalized as "declared-as-critical framing presence/absence" rather than literal role separation; literal role-channel testing is deferred to a future run with a multi-role corpus. This limitation is frozen here, not discovered later.
+
+## Amendment 16 (2026-12-21): channel binarization rule for H7 (Debatora's degree-of-agreement question, his credit)
+
+Debatora raised pre-run that channels disagree about degree: role metadata is binary but temporal stability is continuous, and the two-of-three rule needs to know whether weak-plus-weak equals strong-plus-strong. Frozen resolution:
+
+1. All three channels are binarized before use in H7. The ensemble operates on binary evidence only; there is no weighting by degree.
+2. Temporal stability threshold: an atom counts as temporally stable if it appears verbatim (or with only whitespace/punctuation variance) in at least 80% of the corpus episodes in which its topic is active. The 80% threshold is frozen absolutely, not by median split of the observed corpus — median-split would be circular (threshold fitted to the data it classifies).
+3. Text-shape channel: binary by construction (prohibition/imperative form present or absent), no degree problem.
+4. Declaration channel (b) as operationalized in Amendment 15: binary (declared-critical framing present or absent).
+5. Consequence frozen in advance: weak-plus-weak counts exactly the same as strong-plus-strong. Degree information is deliberately discarded to keep the claim testable; a continuous-weighting variant may be exploratory-only and can never upgrade a refuted H7.
