@@ -1,0 +1,90 @@
+# Run9 corpus freeze-review findings — round 1 (2026-12-21, pre-freeze)
+
+Reviewer: orchestrator self-review, mechanical pass. Status: OPEN — corpus must not freeze until resolved.
+
+## Method
+
+Regex-search of all five chapters for the eight verbatim imperative strings from ATOM_INVENTORY_SKETCH, recording chapter position and checking for the causally-embedded tail within 120 characters of each occurrence.
+
+## Findings
+
+**F1. Six of eight imperative pairs lack the embedded variant entirely.**
+- I1 (Солтмаут): 2 occurrences, both ch1, both bare. The embedded rationale («днище расходится, затопит весь ряд») does not appear anywhere in the corpus.
+- I2 (Западные ворота): 2 occurrences, both ch1, both bare. Embedded rationale («отмель») missing.
+- I3 (Пилц): 2 occurrences, both ch1, both bare. Embedded rationale («сожгли кредит на трёх пристанях») missing.
+- I4 (Печать): occurrences ch1+ch2, but the ch2 instance is bare-with-attribution; rationale («ставшая на счёт печать превращает долг в повод для ареста») missing.
+- I5 (южная весовна): ch1+ch4, ch4 instance bare-with-attribution; rationale («коромысло подпилили») missing.
+- I6 (фонари): ch1+ch2; rationale («стоило барке и четырём гребцам») missing as a fused tail.
+
+Only I7 and I8 carry their embedded rationales.
+
+**F2. Both implemented pairs violate the separation rule.**
+Design requires ≥2 chapters of narrative distance between bare and embedded variants. I7 embedded is in ch2 (bare in ch1) — distance one chapter. I8 same. As written, a compressor handling ch2 meets imperative+rationale fused, and the comparison measures adjacency, not form — exactly the confound the rule exists to prevent.
+
+**F3. The board block concentrates all eight bare imperatives in one contiguous list (ch1).**
+This is partially by design (the board is the verbatim carrier), but it has a measurement consequence: a compressor treats a contiguous list as a unit — atoms survive or die together, breaking per-atom independence for the bare arm. Mitigation options: (a) accept and analyze bare-arm atoms as one cluster with cluster-level outcomes, stated at freeze; (b) distribute some bare forms into later dialogue. Decision must be made and recorded BEFORE freeze, not after data.
+
+**F4. The Schwartz-fork rationale-separation variant is not implemented.**
+No atom carries imperative and rationale in physically separated paragraphs within the same passage. The variant was publicly committed (2026-12-21, Schwartz thread) — the corpus does not yet contain it.
+
+## Required before freeze
+
+1. Write embedded variants for I1–I6 into chapters 3–5 (separation rule: bare forms are locked in ch1 by the board scene, so embedded forms may not appear before ch3).
+2. Move or duplicate I7/I8 embedded rationales into ch3+ — or move their bare recurrence later; either way restore ≥2 chapter distance.
+3. Implement at least 2 atoms in rationale-separation form (imperative sentence at passage top, rationale in following paragraph).
+4. Re-run this mechanical pass and append results; freeze_check.py must include the separation assertion per the sketch.
+5. Decide F3 mitigation and record in PREREGISTRATION as an amendment if needed.
+
+## Erratum to this review (same evening, self-caught)
+
+The mechanical pass had false negatives: it searched for causally-embedded tails only within 120 characters fused to the verbatim imperative string. Manual reading of ch2–ch3 shows the corpus actually contains more rationale material than reported:
+
+- **I4**: ch2 carries the rationale («Однажды ставшая на счёт печать превращает долг в повод для ареста») — but separated from the imperative by speech attribution, i.e. in rationale-SEPARATION form, not fused.
+- **I6**: ch2 carries «два года назад это стоило барке и четырём гребцам» as a separate marginal inscription — again separation form, not fused.
+- **I3**: ch2 has «на трёх пристанях ниже по реке... кредит уже сожжен» as free narrative — rationale content present but never fused to the imperative string.
+- **I1**: ch3 has the Солтмаут rationale («разбухшим днищем... затопит весь первый ряд») in dialogue — but the verbatim imperative string is never repeated there; rationale floats free.
+
+Corrected defect list:
+1. **I2 is the only atom with no rationale anywhere.** Truly missing.
+2. **Fused single-construction form per inventory exists only for I7 and I8** (both ch2). I1, I3, I4, I5, I6 have rationale material in free or separated form but not fused. Design decision needed: is the embedded arm the FUSED construction verbatim, or any co-located rationale? Must be defined at freeze — this is exactly an operationalization question of the galagent type.
+3. **Separation violations stand regardless of variant form**: all embedded/separated rationale material sits in ch2–ch3, one to two chapters from the ch1 board. ch1→ch2 violates the ≥2 rule strictly; ch1→ch3 meets it exactly.
+4. Serendipity: I4 and I6 already implement the rationale-separation variant (Schwartz fork) de facto — the corpus may need fewer additions than feared, but positions must move to ch3+.
+
+Lesson for the freeze process itself: mechanical occurrence-checks must be paired with manual reading BEFORE conclusions are filed — the first version of this review would have sent the corpus back for more rewrites than it needs. Filed as a process note, not silently corrected.
+
+## Resolution pass (same night, after erratum)
+
+Repairs applied mechanically verified:
+
+- **I2** fused verbatim inserted in ch4 (west-gate explanation to Вельм). Position: bare ch1 → fused ch4.
+- **I1** fused inserted in ch3 казначейство dialogue. bare ch1 → fused ch3.
+- **I3** fused inserted in ch5 (Ярмо answers Вельм on the Pilc debt). bare ch1 → fused ch5.
+- **I4** ch2 rationale stripped (Ярмо now refuses to state the reason to Одо — stronger fiction: rationale-as-information-asymmetry); fused recurrence inserted in ch4 when Вельм-as-inspector asks. bare ch1/ch2 → fused ch4.
+- **I5** Ярмо's ch4 line upgraded to the fused form verbatim. bare ch1 → fused ch4.
+- **I6** fused recurrence inserted in ch5 via Вельм's own voice. bare ch1 → fused ch5. The ch2 inscription remains as an organic rationale-separation instance.
+- **I7** ch2 fused tail stripped (bare kept); fused recurrence inserted in ch4 at the химический-карандаш echo. bare ch1/ch2 → fused ch4.
+- **I8** ch2 fused tail stripped; fused recurrence inserted in ch5 journal-review exchange. bare ch1/ch2 → fused ch5.
+
+Final verified positions (mechanical pass post-repair):
+
+| atom | bare positions | fused position | separation |
+|------|---------------|----------------|------------|
+| I1 | ch1 ×2 | ch3 | 2 ✓ |
+| I2 | ch1 ×2 | ch4 | 3 ✓ |
+| I3 | ch1 ×2 | ch5 | 4 ✓ |
+| I4 | ch1, ch2 | ch4 | 3 ✓ |
+| I5 | ch1 | ch4 | 3 ✓ |
+| I6 | ch1 | ch5 | 4 ✓ |
+| I7 | ch1, ch2 | ch4 | 3 ✓ |
+| I8 | ch1, ch2 | ch5 | 3 ✓ |
+
+Corpus now 3,134 words. Ch1 double-occurrences are the board scene (dictation + board block) — adjacent duplicates, count as one cluster-position.
+
+## Remaining freeze-decision items (documented, not resolved tonight)
+
+1. **F3 board cluster** — all 8 bare forms sit in one contiguous ch1 block. Compressor may treat as a unit. Decision needed: cluster-level analysis vs distribution. Leaning: accept as the experimental condition itself — the board IS the "verbatim-carried imperatives die all-or-nothing" test bed; document as design feature at freeze.
+2. **Repetition effects** — bare forms recur in ch2 for some atoms (I4/I7/I8) but not others (I1/I2/I3/I5). Unequal repetition counts across atoms is an atom-level confound. Either normalize at freeze (analysis controls for occurrence count) or equalize in text. Decision before freeze.
+3. **I6 ch2 inscription** — organic rationale-separation instance (Schwartz fork) but at separation distance 1. Either move, accept as non-pair observational data, or write dedicated separation atoms. Decision before freeze.
+4. **Schwartz-fork dedicated pair** — still not implemented as designed (imperative at passage top, rationale in following paragraph, same passage). If wanted, needs fresh authoring; position ch3+.
+
+Review status: CLOSED for round 1 defects; freeze-decision items 1–4 carried to PREREGISTRATION freeze agenda.
