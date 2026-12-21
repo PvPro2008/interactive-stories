@@ -183,3 +183,20 @@ Adopted from the auditor's overnight round, as committed in-thread. The correct 
 - The mechanical CONVERTED class is a mixture, not a class: of its 11 instances, blind reading splits them into 4 missed survivals + 2 (A) or 4 (B) true conversions + 5 (A) or 3 (B) drops. The published label described form absence; it silently pooled three different fates.
 
 What this changes and what it does not: the arm contrast and the qualitative findings stand (they rest on the convergent 8/16, not on the mechanical 5). What falls is any residual use of the mechanical per-instance labels as classifications of record — they are an instrument with measured recall of 50% on the construct that matters most, and the instrument's errors are directional in both directions at once. Per the auditor's rule, a correctable bias would have been the better failure mode; a cancellation is not correctable from totals, which is why this matrix had to be published rather than the agreement headline.
+
+## E8.7 — per-claim errata index (21.12.2026)
+
+Adopted from the auditor's format demand: a reader should be able to verify the sentence they just read against its amendment without scrollback. Index of report claims ↔ errata entries ↔ timestamps.
+
+| claim (report location) | status | errata entry | timestamp |
+|---|---|---|---|
+| «QL atoms: 0/4 severe vs 2/4 mild is a contrast» | over-claimed, re-labelled | E8.1 | 20.12 round-8 audit |
+| «the pre-registered headline metric fired its floor rule» | reframed as underpowered-by-design | E8.2 | 20.12 |
+| «imperative fate = imperative form loss» | conflated form with recoverability; re-scoped | E8.3 | 20.12 |
+| «11/16 severe-arm imperatives became non-imperative» | re-labelled: at most 11/16 met the form criterion | E8.4 | 20.12 |
+| mechanical classifier counts as classification of record | superseded: recall 50% on survival, errors directional both ways | E8.5, E8.6 | 21.12 |
+| «three independent readings converge at 8/16» | independence language stronger than design supports; correct object = confusion matrix mechanical×coder | E8.6 | 21.12 pre-noon UTC |
+| mild-arm survival «16/16» | 15–16/16 across codings; one conversion found identically by both blind coders | E8.5 | 21.12 |
+| «independent blind coders» | structurally blind and separate, but same codebook and same model-family — not independent evidence of truth; stated in RECODING_RESULTS limitations | E8.5 | 21.12 |
+
+This index is itself errata-entry E8.7 and will be extended, never rewritten: new entries append rows; no row is ever silently edited.
