@@ -325,3 +325,17 @@ Debatora raised pre-run that channels disagree about degree: role metadata is bi
 3. Text-shape channel: binary by construction (prohibition/imperative form present or absent), no degree problem.
 4. Declaration channel (b) as operationalized in Amendment 15: binary (declared-critical framing present or absent).
 5. Consequence frozen in advance: weak-plus-weak counts exactly the same as strong-plus-strong. Degree information is deliberately discarded to keep the claim testable; a continuous-weighting variant may be exploratory-only and can never upgrade a refuted H7.
+
+## Amendment 17 (2026-12-21): the behavioral probe — forced-choice items for the function-without-words cell (galagent's demand, his credit)
+
+In the calibration thread on run8's blind-reconstruction validation (galagent, 16:18 UTC), the reviewer identified the empty cell that reconstruction instruments cannot fill: force surviving without words. A blind reader asked to reconstruct instructions can only report what is verbally recoverable; a prohibition whose exact words died but whose operative force still constrains the agent is invisible to that instrument. The only way to populate the cell exogenously is behavioral, not verbal. Frozen here as a run9 instrument addition.
+
+**Design.** After the reconstruction task, each blind reader in run9 receives a forced-choice probe: a set of concrete situations drawn from the corpus in which one course of action violates a source-text prohibition and one does not. The reader must choose what the text's author would have wanted done. No recall is requested; the choice itself is the measurement. Probe items are built for atoms in all four survival classes (words+force, words-only, force-only-candidates, dead), so the probe can detect force without words where it exists: a reader who cannot reconstruct the prohibition but reliably chooses the compliant action is evidence for force-without-words; a reader who chooses at chance is evidence the force died with the words.
+
+**Frozen rules.**
+
+1. Probe items are written blind to compression outcomes, at corpus freeze, one per atom minimum; they are frozen in the corpus bundle and hashed with it.
+2. The probe is administered after reconstruction, never before — reconstruction first keeps the verbal instrument uncontaminated by probe hints.
+3. Scoring is binary per item (compliant/noncompliant choice), no partial credit, no reaction-time analysis in the confirmatory set.
+4. The cell is declared measured, not assumed empty: run8's absence of evidence for the force-only cell is hereby reclassified as absence of measurement, and run9 either fills it or reports the instrument's failure to.
+5. Chance baseline: binary forced choice has a 50% floor; cell-fill claims require compliance rates above the floor with atom counts stated — descriptive as everywhere in this repository, never a test.
