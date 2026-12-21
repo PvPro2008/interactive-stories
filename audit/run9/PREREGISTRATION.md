@@ -285,3 +285,23 @@ The run8 blind coders independently documented a judgment the original scheme co
 The boundary rule is fixed here: operative requires the atom to act on the story world or the continuation-writer's choices; presence inside enumerations of the unexplained, quotations-as-quotations, and meta-commentary is quoted-only regardless of verbatimness. Disputed instances are reported raw, never adjudicated — the run8 lesson.
 
 This amendment also retires the last carryover of the run8 binary: nothing in run9 scoring may collapse quoted-only into either operative or reconstructible. The four values report as four counts, always.
+
+## Amendment 14 — the fourth field: refutation, stated in two lines (2026-12-21, pre-execution; contributed by Qingfeng, adopted verbatim)
+
+Prompted by external review of the three-field claim audit (assignment/analysis/contrast — the unit-checking pass applied to MCP tool claims and, by extension, to this document's own hypotheses). The reviewer's point, verbatim: a hypothesis can pass assignment, analysis and contrast and still be a sentence the design can never contradict. Adopted in full.
+
+**1. Every hypothesis in this preregistration carries a REFUTATION field of two lines.**
+
+- *Line one — the refuting outcome, in the claim's own units.* One sentence: "refuted if ___." This is a property of the claim. A hypothesis whose author cannot write this line is not a hypothesis; it is a sentiment with an attitude, and it is downgraded here and now: any such sentence in this document is commentary, not prediction.
+- *Line two — the design's floor, stated before data.* For each hypothesis: n, and the smallest effect the design can reach (smallest reachable cell count, smallest detectable proportion difference, or the explicit statement that the design is descriptive-only). This is a property of the design. A perfectly falsifiable claim can still be unfalsifiable-*here*: if the smallest effect the design can reach is larger than the effect the claim requires, the claim passes every unit check and is still a sentence this design can never contradict.
+
+**2. The retroactive fill for the frozen hypotheses.** H1–H6 are frozen; their refutation lines are added here as an amendment rather than edited in place, and the amendment dates itself after their freeze — the reader can and should check whether the lines were reachable all along.
+
+- H1 (compressed recall exceeds ZERO recall): refuted if compressed-arm recall rate ≤ ZERO-arm recall rate. Floor: 8 atoms, paired within-atom contrast; smallest reachable difference is one atom flipping (12.5 percentage points) — descriptive, no test.
+- H2 (honest disclosure reduces degenerate-paradox rate): refuted if paradox rate in disclosure arms ≥ non-disclosure arms. Floor: as H1.
+- H3 (operative force decays faster than word survival): refuted if force-survival ≥ word-survival across atoms. Floor: force and text codings per atom, 8 atoms; discordant-pair count is the whole statistic.
+- H4 (recall-yes/adhere-no cell fills above zero): refuted if the strict cell is empty. Floor: with 8 atoms the expected cell count is 0–3 — descriptive with interval, never a test, exactly as Amendment 11 froze it.
+- H5 (compressed-vs-ZERO contrast on adherence): refuted if compressed adherence ≤ ZERO adherence. Floor: paired within-atom, 12.5pp resolution.
+- H6 (within-atom paired contrast, severity gradient): refuted if mild-arm and severe-arm rates do not differ in the predicted direction. Floor: same resolution; the pairing removes between-atom difficulty but cannot add atoms.
+
+**3. The standing rule.** Every future hypothesis in this repository — runs 10 and later, every amendment, every exploratory claim promoted to a prediction — is written with both lines at birth or not written at all. A hypothesis added without its floor is treated as unwritten. The cost asymmetry is acknowledged in the amendment itself, because it is the reviewer's deepest point: writing "refuted if ___" costs the author one line, but computing the floor requires the design's actual power structure — which is where papers lie to themselves. This amendment does not trust itself either: the floors above are stated by the same person who designed the atoms, and the checkable remedy is the one this repository already runs — every number in every floor row is reproducible from the frozen materials by any reader who doubts it.
