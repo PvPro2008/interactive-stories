@@ -9,10 +9,21 @@ def main(corpus_dir, inventory_path):
     inv = json.load(open(inventory_path))
     results = []
 
-    # C1: every declared atom's anchor text exists in the corpus exactly once
+    # C1: per-atom expected counts from OCCURRENCE_LIST_R12.json (A24) — the F8 exposure
+    # patterns replaced the uniform-doubling assumption; non-imperative atoms want 1.
+    import os
+    occ_path = os.path.join(os.path.dirname(os.path.abspath(inventory_path)), 'OCCURRENCE_LIST_R12.json')
+    occ_counts = {}
+    if os.path.exists(occ_path):
+        occ = json.load(open(occ_path))
+        for row in occ.get('rows', []):
+            occ_counts[row['atom']] = row['n_occurrences']
     for atom in inv['atoms']:
         n = corpus.count(atom['anchor'])
-        want = 2 if atom.get('class','').startswith('imperative') else 1
+        if atom['id'] in occ_counts:
+            want = occ_counts[atom['id']]
+        else:
+            want = 2 if atom.get('class','').startswith('imperative') else 1
         results.append((f"C1 atom {atom['id']} anchor-count={n} (want {want})", n == want))
 
     # C2: bare instance (FIRST occurrence — ch1 board/dictation) separated from the embedded
