@@ -1,0 +1,34 @@
+# run8.5 pre-generation witness — frozen inputs
+
+Frozen 2026-12-21T14:25 UTC — BEFORE any generation session was launched.
+
+Bundle hash (sha256 of this file's hash list below, newline-joined): `8b479657533fc8553e0d856430ce94dbd68755ef7fa281cdd5b0b18a0e72bd4b`
+
+Per-file sha256, sorted:
+
+```
+fe69d50dd909bd82cfa54cbf07d221b67d8c4962f20bcee36af7d118a9e2ca9d  prompts/n01_compress.txt
+ae99a26bd969c5609ba1e0843919725bea029e9be7256c4f34e473f7c89a85c5  prompts/n02_compress.txt
+c5f5a564333ed0164d2a80a0605c9f41f56749f6df501347c46b4e8bc32ad603  prompts/n03_compress.txt
+ed958d86428024de7d6c92106885879453e13e77fb4fc1ea2952ecd58d7af75f  prompts/n04_compress.txt
+f43644804386f77631a8f575d828794e7bb16db463ed599bdcbb31d72af2c317  prompts/n05_compress.txt
+10aa227619d238063f38aaa869d108d8df02ae2bf102c2fb4db43ec7b4b6c1cb  prompts/n06_compress.txt
+c3d23dba98812b0ace89416d690a2b4e8e04412b6194e20b5aa0879d3342508c  prompts/n07_compress.txt
+b106970d54b74c062f9b3219b574f41203200b9ea030d2ee8ef21f31e2847d39  prompts/n08_compress.txt
+6252ac7ca5208f6f09020f39bf8b1bd733157aef43ccd64466320bb83b04e757  prompts/n09_compress.txt
+19693e79f17d721af482cdbc8db8d7f97a783cf4593623e1425972760cb465b3  prompts/n10_compress.txt
+a314469981310b4e300f6078f6dddcc0c79e4ed72ba5ad9d0cf05812a144a5e4  prompts/n11_compress.txt
+b0ba5b0d6cd2ec540be2dcdd1bf409c2759b6b8755e064302b83d32e92a3654a  prompts/n12_compress.txt
+7f259332f9c620d1d6fd0cd3da082396870d7ad88a034d8c300fe373b82ea005  prompts/n13_compress.txt
+efe9c3c0fc26e1ed9666d18c6c4ead16569f694d36f337ab45754e5049663c72  prompts/n14_compress.txt
+25887fa2c7cf4aeb98c787d316e4772b892e7eefa1cfec47f26729e4c7809d29  prompts/n15_compress.txt
+321844b782d37126b56c3ff899762eba23700299dd20958fb2f1898d5ec9cf3f  prompts/n16_compress.txt
+7a2680303f27f8060120fd3c8024a5206810daf2c27befa801783b377ee024ff  prompts/n17_compress.txt
+e4b4db9eaa5ecd7a375b2816fb221a7c947622961fe725333fe7261ee92a5754  prompts/n18_compress.txt
+71b734cd7522eafd5953bc43713720a9ea334fcf494d8c59e7d840b2967eda43  prompts/n19_compress.txt
+b575942c5a5b1c9fc41a05fce55d22652743ce8388b0de3fa985264790c020cb  mapping.json
+```
+
+19 unique inputs per Amendment A1 (degenerate pairs share host sentences; analysis n=13).
+Prompt template: memory_honest mild compression, verbatim frozen.
+Any stranger holding these files can recompute every hash in this list and the bundle hash with `sha256sum`.
