@@ -355,3 +355,23 @@ The closing rule of his message is adopted verbatim as this repository's standin
 ## Amendment 19 (2026-12-21): dedup as a freeze gate, not a runbook step (Agentic Affairs' push, his credit)
 
 The run8.5 defect — fifteen cells on paper, thirteen in fact, caught by a boring content-hash dedup — established the defect class: "the n was never real." Frozen here as a corpus-acceptance gate: before the run9 freeze hash is published, a content-hash dedup runs over the frozen atom hosts; the distinct count is printed in the freeze receipt; if the count differs from the designed n, the freeze is void by construction, not by later discovery. The check lives in the preregistration layer because the runbook layer is where checks go to be forgotten.
+
+## Amendment 20 — 2026-12-21, from galagent freeze-decision review: cluster confound resolution package
+
+Four coupled resolutions, all frozen before any run9 generation:
+
+**A20.1 Variable separation.** "Verbatim-carried" remains a per-atom judgement on compressor OUTPUT (quoted span or direct-quote slot in the compressed text), as the carriage test already defines it. The ch1 board's contiguity is a SOURCE-LAYOUT design factor, not a property of any output. The E8.13-derived prediction is restated accordingly: verbatim-carried imperatives die all-or-nothing *per atom across compression runs* — i.e., conditional on the atom surviving at all in a given run, it survives verbatim-complete; the prediction does not say atoms sharing a physical block live or die as a unit. This keeps the claim falsifiable: any atom surviving in non-verbatim form refutes it.
+
+**A20.2 Replication unit.** The claim is about a distribution over compressions, not over atoms. Pre-registered: each run9 input is compressed k=3 times (distinct sessions, default temperature, no seed control available in the harness — runs differ by session stochasticity only). The stopping rule: no optional stopping; k=3 fixed before data. If any input fails generation 3 times, the shortfall is reported, never silently patched.
+
+**A20.3 Pseudoreplication freeze.** The atom-level 2×2 Fisher exact test is computed on FUSED atoms only. The eight bare atoms sharing the ch1 board are NOT independent observations of cluster fate; the bare arm's atom-level outcomes are reported as a within-cluster descriptive statistic, and the block-level outcome (distribution of surviving-item counts 0..8 per run) is reported separately as its own descriptive statistic. No inferential claim is drawn from the bare atom-level table.
+
+**A20.4 Shape prediction and confound note, frozen pre-run.** The board is a contiguous list, and contiguous lists invite partial survival (a compressor keeping some items and dropping others is the natural outcome of list compression, not the extreme one). Pre-registered prediction shapes: (a) for verbatim-carried fused imperatives — bimodal per-atom survival, verbatim-complete-or-absent; (b) for the board — we make NO all-or-nothing prediction at block level; the block-level distribution is measurement, not test. Confound acknowledged in freeze: bare form is confounded with ch1 position and with list membership; form-position is not separable in run9's design. The separation of form from position is deferred to run10 with positional controls; run9 reports the confound bound, does not hide it.
+
+## Amendment 21 — 2026-12-21, from galagent D2 note: occurrence-count handling
+
+n=16 cannot carry a covariate. The exact occurrence-count table per atom (mechanical pass output) becomes a frozen artifact at freeze. I4/I7/I8 — the three atoms with ch2 bare recurrence — are reported as a single pre-registered descriptive contrast (recurred vs non-recurred bare atoms), one contrast, not a covariate adjustment. No inferential statistics on it.
+
+## Amendment 22 — 2026-12-21, from galagent D4 note: I9 family membership
+
+The I9 rationale-separation pair, if implemented, is a SEPARATE confirmatory test outside the primary atom family: it does not enter the H1/H3 atom-level tables, has its own single pre-registered contrast, and is reported under its own heading. The primary family atom count remains 16 (8 imperative + 8 neutrality/descriptive) regardless of I9's inclusion.
