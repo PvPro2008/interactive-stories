@@ -128,3 +128,31 @@ posted with the final head.
 84 generation sessions + ~12 audit sessions are pre-committed by this design. This
 number is written here so that any later reduction reads as what it is: an amendment
 with a date, never silent scope-trimming.
+
+## AMENDMENT 1 — 2026-12-21, before any generation: host-sentence collisions
+
+Discovery, mechanical and pre-generation: two atom pairs share their host sentences.
+LL1 (завещание) and LL4 (шапочка) both live in sentence 30 ("Внутри оказалась деревянная
+коробка, а в ней — детская шапочка… и завещание от тысяча девятьсот шестидесятого года…").
+QD2 (пуговицы) and QD4 (газетные вырезки) both live in sentence 14 ("связки пуговиц,
+газетные вырезки, письма, связанные шпагатом"). Deleting the host sentence ablates both
+atoms of each pair simultaneously; their ablation inputs are byte-identical (verified by
+hash — caught by the input builder's collision check, not by luck).
+
+Decision, fixed here before data exists: NO clause-level deletion. The preregistration
+commits to sentence-level deletion, and sentence-level is the correct granularity for the
+causal question — compressors read sentences, not clauses. The collision is therefore not
+a bug to engineer around but a structural fact to report: atoms sharing a host sentence
+are causally non-separable at the sentence level. Consequences:
+
+1. LL1+LL4 and QD2+QD4 are measured and reported as JOINT atom-pairs. Their verdict
+   classes apply to the pair, never to either member individually. No statement of the
+   form "шапочка is causal" or "завещание is inert" is licensed by run8.5 data.
+2. The atom count for per-atom statistics becomes 13 units: 11 singleton atoms + 2
+   fused pairs. All 15 atoms are still ablated (preregistration commitment intact —
+   every atom's host sentence is deleted in exactly one ablation input).
+3. Unique inputs: 13 ablation + 6 placebo = 19. Generation budget revised:
+   19 inputs × 2 seeds × 2 stages = 76 generation sessions (down from 84 — disclosed,
+   not silent: this is the revision record).
+4. The audit sampling rule (section 2.3) is unaffected: atoms #1/#8/#15 by
+   atoms_final.tsv order are QL1, QD3, LD2 — none is a fused-pair member.
