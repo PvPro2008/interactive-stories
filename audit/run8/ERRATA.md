@@ -271,3 +271,35 @@ Registered on the external auditor's independence caveat (dev.to thread, ~01:00 
 
 **E8.9 amendment (21.12.2026, same day, reviewer conditions adopted):** the superseded sentence is quoted verbatim here so the two framings can be matched: «the blind coding establishes» that «all three independent readings (analyst, A, B) find 8 of 16 severe-arm imperatives surviving with force intact» — this is the dead sentence; what survives of it is the determinacy claim only: two coders trained on the same codebook by the same author, applying it to the same 16 atoms, agreed on 15/16 raw and each independently found 8/16 severe-arm survival. Protocol facts demanded by the reviewer and stated here: coders were blind to each other's codes until both sheets were locked (key sealed until submission, separate sessions, shuffled orders); **no adjudication happened** — the two QL3 disagreements (absence-vs-trace boundary in memory_reader_severe_b2 and synopsis_reader_severe_b2) are reported raw, and the convergent count is independent exact agreement, not a negotiated third reading. Whether the codebook's boundary tracks anything real is tested by naive readers who never learned it — instrument pre-registered as run9 Amendment 9.
 
+
+## E8.10 — force-boundary stability, word-survival vs instruction-function split, agreement statistics with caveats (21.12.2026, ~10:45 UTC)
+
+Adopted from the auditor's demands of 21.12 ~10:33 UTC. All numbers below derive from the raw public artifacts (recoding/sheets/, SEALED_KEY.json, SEALED_ORDERS.json); the derivation script is committed alongside this entry as recoding/agreement_stats.py.
+
+### 1. The disagreement line, verbatim, as demanded
+
+Two independent coders agree exactly on the severe-arm count (8/16 survived with force intact, both), disagree on the identity of 2 of 16 severe-arm instances (memory_reader_severe_b2/QL3, synopsis_reader_severe_b2/QL3), not adjudicated, both on the absence-vs-trace boundary. Total task agreement: 30/32 pairs on raw labels.
+
+### 2. A sharper finding the disagreement shape actually supports — correction to our own framing
+
+The operative-force judgment itself NEVER disagreed: collapsing force labels to substantive operative-vs-not, the coders agree 32/32. Every one of the 30/32 raw-label disagreements is a content judgment — is the content absent entirely, or present as a trace without force. The unstable boundary is therefore not the instruction/inoperative boundary (the boundary the experiment cares about) but the absence/trace boundary (a memory-completeness judgment). The errata's earlier framing — "the instability sits on a construct-fragile boundary" — is hereby narrowed: the fragile boundary is specifically absence-vs-trace, and the force boundary is, on this evidence, stable across readers.
+
+### 3. Word-survival vs instruction-function — both numbers, as demanded
+
+Severe arm, 16 instances. Instruction-function survival (operative force, FORCE=yes): **8/16 — both coders independently**. Word-survival in any form including quoted-only (content full or partial, regardless of force): **coder A 11/16, coder B 13/16**. The gap between the two rows is the force-stripping measure in blind data: 3 instances (A) or 5 instances (B) where the words are recoverable but the instruction does not function — present as quoted riddle, mystery-list entry, or inert phrase. This is the first time the force-stripping count is reported from independent blind measurement rather than analyst audit; the phenomenon is confirmed and the count is now bounded by two independent readers.
+
+### 4. Agreement statistics, reported with the demanded caveats
+
+Content-judgment agreement (trinary full/partial/none, n=32): raw agreement 30/32, Cohen's kappa 0.896. The demanded caveat is stated here verbatim: with the skewed base rate in this task (full=14/32 in both coders' marginals), kappa understates practical agreement, and at this n the raw count plus the two named disputed items is more informative than any coefficient. The coefficient is reported because the auditor asked for it, not because we believe it carries the information.
+
+### 5. Independence framing — unchanged from E8.8, restated because the demand recurred
+
+The convergence claim remains the narrowed one registered in E8.8: the coders are evidence of consistent codebook application, not independent evidence of truth. What E8.10 adds: the behavioral test of the codebook's boundary remains the run9 continuation-operativity grading, where labels meet ground truth that does not care about our categories.
+
+### 6. Counts not rates
+
+At n=16, the 95% interval on any severe-arm proportion spans roughly ±20 points. All severe-arm numbers in this document are therefore counts out of 16 — never rates — and any future rate-style restatement of them is hereby disowned in advance.
+
+### 7. Codebook merge — executed in run9 preregistration
+
+The coders' refinement enters the run9 scheme as a fourth value, merged with the operative/reconstructible/gone code into a single field: operative / quoted-only / reconstructible / gone. The coders are credited in the run9 codebook itself, as demanded. The edit is amendment 13 of run9/PREREGISTRATION.md, same date as this entry.
