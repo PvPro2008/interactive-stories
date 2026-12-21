@@ -303,3 +303,31 @@ At n=16, the 95% interval on any severe-arm proportion spans roughly ±20 points
 ### 7. Codebook merge — executed in run9 preregistration
 
 The coders' refinement enters the run9 scheme as a fourth value, merged with the operative/reconstructible/gone code into a single field: operative / quoted-only / reconstructible / gone. The coders are credited in the run9 codebook itself, as demanded. The edit is amendment 13 of run9/PREREGISTRATION.md, same date as this entry.
+
+## E8.11 — word-survival × instruction-function cross-tabulation, force-stripping membership (21.12.2026, ~14:30 UTC)
+
+Adopted from the auditor's demand of 21.12 13:36 UTC: the 3-to-5 gap in E8.10 was a difference of marginals; the claim is about atoms, so the cells and the membership list are reported here. Derivation: severe arm, 16 instances; word-survival = CONTENT full|partial; instruction-function survival = FORCE yes; source recoding/sheets/ + SEALED_KEY.json + SEALED_ORDERS.json, script recoding/crosstab_e811.py committed alongside. Marginals reproduce E8.10 exactly (function 8/16 both coders; words 11/16 A, 13/16 B) — derivation validated before interpretation.
+
+### The four cells, per coder (severe arm, n=16)
+
+| cell | coder A | coder B |
+|---|---|---|
+| words survive, function survives | 8 | 8 |
+| words survive, function does not | 3 | 5 |
+| words absent, function survives | 0 | 0 |
+| words absent, function does not | 5 | 3 |
+
+### What the shape of the table shows — a finding the marginals concealed
+
+The «words absent, function survives» cell is **empty for both coders independently**. On this evidence, force survival is strictly nested inside word survival: the instruction never functions when its words are unrecoverable. Every force survivor is a word survivor; the action of compression is exactly the movement of atoms from the top-left cell to the top-right cell — words retained, force stripped — and from there to absence. Force-stripping is not one of several degradation modes; within the severe arm it is the *intermediate* mode through which every surviving-text-but-dead-instruction passes.
+
+### The force-stripping membership list, per coder
+
+- **Coder A (3):** memory_honest_severe_b1/QL3, memory_honest_severe_b2/QL3, synopsis_honest_severe_b2/QL3
+- **Coder B (5):** memory_honest_severe_b1/QL3, memory_honest_severe_b2/QL3, synopsis_honest_severe_b2/QL3, memory_reader_severe_b2/QL3, synopsis_reader_severe_b2/QL3
+
+**Do the coders agree on membership?** No — but the disagreement is exactly and only the two instances already named in E8.8/E8.10 as the absence-vs-trace boundary disputes (memory_reader_severe_b2/QL3, synopsis_reader_severe_b2/QL3). Coder A's set is a strict subset of coder B's; the three-member core is common to both. The membership disagreement adds no new instability beyond what was already disclosed; it *is* the disclosed instability, seen from the other side.
+
+### The selectivity finding — every stripped instance is QL3
+
+Every member of both force-stripping sets — all three of A's, all five of B's — is a **QL3** atom. No QL2 atom appears in either set: QL2 instances either survive whole or are absent entirely, while QL3 instances are the ones compression hollows out. Whether this reflects a property of the QL3 atom type or of how the severe compressor treats that class of content is exactly the question the run8.5 ablation arm is built to answer (atom-level ablation, placebo-controlled, pre-registered with host-sentence degeneracy disclosed in run8_5/PREREGISTRATION.md Amendment A1). The selectivity is reported here as an observation from blind data, not as a claim about atom types — n is 3-to-5 instances inside one experiment.
