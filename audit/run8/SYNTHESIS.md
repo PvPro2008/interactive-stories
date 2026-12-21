@@ -47,3 +47,16 @@ Run9 is designed against every weakness this audit exposed: 16 probe instruction
 ---
 
 *Errata policy for this document: like every run8 artifact, this file is append-only in effect. Corrections will be issued as dated entries in ERRATA.md with a row added to the E8.7 index; nothing above will be silently edited.*
+
+## Addendum: the portable protocol (Qingfeng's consolidation, 21.12)
+
+In the dev.to threads, Qingfeng consolidated the methodology that emerged across the errata into a protocol that travels beyond memory audits — reproduced here because it is the canonical statement of how the measurements in this repository are made, with his attribution:
+
+1. Freeze the unit of comparison: a verbatim span, listed before the data, checked that it actually occurs.
+2. Give every outcome a label, and keep a third one — "not mentioned" — so absence can never score as agreement.
+3. Fix n in advance, and a tie rule that says *unresolved* rather than deciding.
+4. Treat independence as a checklist — separate sessions, shuffled order, no codebook, no contact — rather than a hope.
+5. Report counts, the full atoms × readers table, and the interval pre-registered for it.
+6. Errata as records, not corrections; disagreements printed as disagreements.
+
+His catch, which governs the use of everything above: *the protocol does not make a disputed boundary consensual — it only makes the dispute visible, labelled and dated.* A consolidated write-up that omits this sentence will be quoted for a consensus the process never produced; that is the failure mode the errata themselves were written to prevent. The survival count is a fixed object (same 16/16, same 2×2, under both coders); the drop boundary is not — the dispute lives entirely inside one row, and it is printed as such.
