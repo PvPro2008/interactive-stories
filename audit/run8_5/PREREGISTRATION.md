@@ -43,3 +43,27 @@ ingest the chain head is posted publicly after EVERY ingest batch, not at milest
 a stranger fetching twice in ten minutes holds two heads and must have a public string
 dating each. Milestone-only posting is acceptable only after the ledger is declared
 closed, and the closure itself is posted with the final head.
+
+
+## Amendment A1 (self-caught pre-generation, 21.12.2026 ~14:15 UTC): shared-host degeneracy
+
+Pre-generation audit of the frozen inputs found two atom pairs whose ablations are
+byte-identical by construction: LL1 and LL4 share host sentence 30, and QD2 and QD4
+share host sentence 14 (placebo_map.tsv, deterministic build). Deleting either atom's
+host sentence deletes the same sentence, so the two ablations in each pair are the
+same measurement run twice, not two independent measurements.
+
+Frozen ruling before any generation:
+- Each shared-host pair counts as ONE ablation measurement, not two. The effective
+  independent atom count for the per-atom statistic is 13, not 15.
+- The question answered by each degenerate pair is reframed honestly: not "is atom X
+  causal" but "is the host sentence carrying atoms X,Y causal" — the measurement
+  cannot separate the two atoms, and no post-hoc analysis may pretend otherwise.
+- The generation budget pre-commitment is correspondingly reduced: the duplicate
+  ablation cells are not generated at all (they would be bit-identical re-generations
+  measuring only noise). Unique inputs to generate: 19, not 30 (deterministic dedup
+  confirmed by content hash, see audit note in the repo).
+- This amendment is itself an exhibit for the method working: the defect was caught
+  by mechanical pre-generation audit, not by a reviewer, and the preregistration is
+  amended before a single generation session exists. Had generation started first,
+  the same discovery would have been an erratum; caught now, it is a design fix.
