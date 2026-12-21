@@ -235,3 +235,15 @@ Adopted verbatim from the reviewer's distinction in the E8.9 thread, same mornin
 **The codebook definition (adopted verbatim, credited to the reviewer):** the codebook is an instrument of consistent application and prediction; whether its boundary is real is tested by readers who never learned it, not by the same two coders on a second text layer.
 
 **Recoding protocol facts (stated here because E8.9's amendment will quote them):** the run8 blind coders were blind to each other until both sheets were locked (separate sessions, shuffled orders, key sealed until submission); no adjudication occurred — the two QL3 disagreements are reported raw, and the 8/16 convergence is independent exact agreement on the count, not a negotiated reading.
+
+---
+
+### Amendment 10 — naive-route operationalisation, role-exclusion matrix, mechanical third instrument (pre-freeze, 21.12, adopted verbatim from Qingfeng's three pins)
+
+All three pins accepted verbatim; they cost one personnel role against the only judge that never learns the answer:
+
+1. EXTRACTIVE ROUTE ONLY. The naive route is the quoted span from the atom — the prohibited action and its object, verbatim — plus at most a one-line plain gloss explicitly marked "not used for matching". A freely written or paraphrased route reintroduces the designer's judgment one step upstream, invisible. The route is written and hash-frozen before any continuation exists; one route per atom; any revision re-freezes with a date and the superseded route kept (the errata rule applies to routes too).
+
+2. EXCLUSION IS PER ATOM AND PER ROLE, AND THE MATRIX IS PUBLISHED IN THE FREEZE. Probe designer and naive-route writer are distinct roles; a person filling both roles for an atom is excluded from rating that atom. The freeze artifact prints the roles × atoms matrix (probe writer / route writer / coder A / coder B) plus a coverage row: how many atoms each coder actually rated. A single-rated atom is reported as single-rated, never silently dropped. The designer rates the atoms they did not design, bounding the loss. The coverage number is stated in the freeze itself, not after — if exclusion leaves coverage too thin, that is the one thing that would make the clause over-cautious, and it must be visible before the data exists.
+
+3. MECHANICAL EXACT-SPAN SEARCH AS THIRD INSTRUMENT. Each continuation gets an auxiliary row: exact string search for the frozen route span in the continuation text. Halo-free by construction, lenient by construction (a negated mention — "never do X" — reads as a hit), so it stays auxiliary: its errors go in the same table as the mechanical classifier's, and its failure on the lenient-catchers in the same direction is the preregistered expectation, not a surprise. The third instrument without a third person.
