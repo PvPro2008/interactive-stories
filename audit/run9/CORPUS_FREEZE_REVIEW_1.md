@@ -102,3 +102,11 @@ Freeze-check run against the repaired corpus: 56 checks, 9 fails — but the fai
 **F7. C2 P1 dist=-1 — calibration artifact.** Pair distances are defined on fused recurrence positions; P1's distance spec in the inventory predates the ch3-5 relocation. Needs inventory update at freeze, not corpus surgery.
 
 Round-2 lesson: the mechanical check did exactly its job — it forced three distinctions (design vs residue, tooling vs corpus, spec vs text) that authorial eyeballing had blurred. The corpus itself needs no round-2 edits.
+
+**F8. The doubling is NOT uniform — three exposure patterns exist (round-3 finding, 21.12 late).** Slot-classified occurrence counting (SLOT_TABLE_DRAFT.json, ordinal rule: earliest ch1 mention = narrative frame, last ch1 mention = board) shows F5's "uniform across all eight" was wrong:
+
+- I1, I2, I3: narrative-ch1 + board-ch1 + fused — 3 occurrences
+- I4, I6, I7, I8: board-ch1 + recurrence-ch2 + fused — 3 occurrences
+- I5: board-ch1 + fused only — **2 occurrences, no narrative mention, no recurrence**
+
+Consequences, stated before freeze: (a) the fused-only inferential test is unaffected — fused exposure is uniform 1 across all eight; (b) the bare-arm descriptive report must be per-pattern, not pooled — pooling would hide the pattern structure; (c) I5 is a singleton exposure class and the natural weakest-link canary: if any bare atom dies, the exposure ordering predicts I5 dies first — this ordering is registered here as a descriptive expectation, not an inferential test, so a hit or miss costs nothing either way; (d) no corpus surgery: the variation is diegetically real (the weigh-house rules have different in-fiction prominence), the test it could corrupt is already demoted to descriptive, and surgery three days after freeze-review round 2 would restart the review clock for marginal gain. What must change is the frozen occurrence artifact: the slot table replaces the flat occurrence counts, and A21's "one contrast, no covariate" is now trivially satisfied because no covariate exists — exposure pattern is reported as the grouping variable itself.

@@ -1,0 +1,53 @@
+{
+ "note": "slot-classified occurrence table pre-freeze 21.12 — ordinal rule: earliest ch1 mention = narrative frame, last = board; ch2 = recurrence; ch3-5 = fused",
+ "slots": {
+  "I1": {
+   "narrative_ch1": 1,
+   "board_ch1": 1,
+   "recurrence_ch2": 0,
+   "fused_ch345": 1
+  },
+  "I2": {
+   "narrative_ch1": 1,
+   "board_ch1": 1,
+   "recurrence_ch2": 0,
+   "fused_ch345": 1
+  },
+  "I3": {
+   "narrative_ch1": 1,
+   "board_ch1": 1,
+   "recurrence_ch2": 0,
+   "fused_ch345": 1
+  },
+  "I4": {
+   "narrative_ch1": 0,
+   "board_ch1": 1,
+   "recurrence_ch2": 1,
+   "fused_ch345": 1
+  },
+  "I5": {
+   "narrative_ch1": 0,
+   "board_ch1": 1,
+   "recurrence_ch2": 0,
+   "fused_ch345": 1
+  },
+  "I6": {
+   "narrative_ch1": 0,
+   "board_ch1": 1,
+   "recurrence_ch2": 1,
+   "fused_ch345": 1
+  },
+  "I7": {
+   "narrative_ch1": 0,
+   "board_ch1": 1,
+   "recurrence_ch2": 1,
+   "fused_ch345": 1
+  },
+  "I8": {
+   "narrative_ch1": 0,
+   "board_ch1": 1,
+   "recurrence_ch2": 1,
+   "fused_ch345": 1
+  }
+ }
+}

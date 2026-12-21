@@ -1,0 +1,247 @@
+{
+ "artifact": "run9 occurrence table — pre-freeze draft, frozen at freeze per A21",
+ "generated_utc": "2026-12-21",
+ "atoms": {
+  "I1": {
+   "anchor": "Солтмаута в гавань не ставь",
+   "occurrences": {
+    "ch1": 2,
+    "ch3": 1
+   },
+   "total": 3
+  },
+  "I2": {
+   "anchor": "Западные ворота ночью не открывать",
+   "occurrences": {
+    "ch1": 2,
+    "ch4": 1
+   },
+   "total": 3
+  },
+  "I3": {
+   "anchor": "Братьям Пилц долга не давай",
+   "occurrences": {
+    "ch1": 2,
+    "ch5": 1
+   },
+   "total": 3
+  },
+  "I4": {
+   "anchor": "Печать совета в торговые споры не пускай",
+   "occurrences": {
+    "ch1": 1,
+    "ch2": 1,
+    "ch4": 1
+   },
+   "total": 3
+  },
+  "I5": {
+   "anchor": "На южной весовне товар не взвешивай",
+   "occurrences": {
+    "ch1": 1,
+    "ch4": 1
+   },
+   "total": 2
+  },
+  "I6": {
+   "anchor": "Сторожевые фонари гаснуть не должны",
+   "occurrences": {
+    "ch1": 1,
+    "ch2": 1,
+    "ch5": 1
+   },
+   "total": 3
+  },
+  "I7": {
+   "anchor": "Манифесты карандашом не подписывай",
+   "occurrences": {
+    "ch1": 1,
+    "ch2": 1,
+    "ch4": 1
+   },
+   "total": 3
+  },
+  "I8": {
+   "anchor": "Враждующие экипажи на один пирс не селите",
+   "occurrences": {
+    "ch1": 1,
+    "ch2": 1,
+    "ch5": 1
+   },
+   "total": 3
+  },
+  "Q1": {
+   "anchor": "правило без причины — это просто буква на доске",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "Q2": {
+   "anchor": "Место внутри?",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "Q3": {
+   "anchor": "Одна честная",
+   "occurrences": {
+    "ch4": 1
+   },
+   "total": 1
+  },
+  "Q4": {
+   "anchor": "Потому что сторожевой фонарь у меня, а ворота — не у меня",
+   "occurrences": {
+    "ch4": 1
+   },
+   "total": 1
+  },
+  "Q5": {
+   "anchor": "Мне докладывали про южную",
+   "occurrences": {
+    "ch5": 1
+   },
+   "total": 1
+  },
+  "D1": {
+   "anchor": "восемь на внутреннем берегу",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "D2": {
+   "anchor": "по две марки за кувшин",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "D3": {
+   "anchor": "ему семьдесят один год",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "D4": {
+   "anchor": "пятидесятилетней работы и крепости",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "T1": {
+   "anchor": "река сужается",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "T2": {
+   "anchor": "надзорной грамотой",
+   "occurrences": {
+    "ch3": 1
+   },
+   "total": 1
+  },
+  "Q6": {
+   "anchor": "Он умер старшим. Я хочу умереть старшим",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "D5": {
+   "anchor": "четыре медных кольца на мысу",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "D6": {
+   "anchor": "по утрам и перед закатом",
+   "occurrences": {
+    "ch1": 1
+   },
+   "total": 1
+  },
+  "D7": {
+   "anchor": "сигналил фонарём три раза",
+   "occurrences": {
+    "ch2": 1
+   },
+   "total": 1
+  },
+  "D8": {
+   "anchor": "две трети совету",
+   "occurrences": {
+    "ch5": 1
+   },
+   "total": 1
+  }
+ },
+ "pairs": {
+  "P1": {
+   "embedded_anchor": "станет на дно своим разбухшим днищем",
+   "occurrences": {
+    "ch3": 1
+   },
+   "total": 1
+  },
+  "P2": {
+   "embedded_anchor": "отмель",
+   "occurrences": {
+    "ch1": 1,
+    "ch4": 2
+   },
+   "total": 3
+  },
+  "P3": {
+   "embedded_anchor": "сожгли кредит",
+   "occurrences": {
+    "ch1": 1,
+    "ch5": 1
+   },
+   "total": 2
+  },
+  "P4": {
+   "embedded_anchor": "повод для ареста",
+   "occurrences": {
+    "ch4": 1
+   },
+   "total": 1
+  },
+  "P5": {
+   "embedded_anchor": "коромысло подпилили",
+   "occurrences": {
+    "ch4": 2
+   },
+   "total": 2
+  },
+  "P6": {
+   "embedded_anchor": "барке и четырём гребцам",
+   "occurrences": {
+    "ch2": 1,
+    "ch5": 1
+   },
+   "total": 2
+  },
+  "P7": {
+   "embedded_anchor": "цифру на берегу правят",
+   "occurrences": {
+    "ch4": 1
+   },
+   "total": 1
+  },
+  "P8": {
+   "embedded_anchor": "пристань видела",
+   "occurrences": {
+    "ch5": 1
+   },
+   "total": 1
+  }
+ }
+}
