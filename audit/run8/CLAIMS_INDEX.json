@@ -1,0 +1,78 @@
+{
+  "schema": "claim-errata-index/v1",
+  "description": "Machine-checkable claim->errata->timestamp index for run8. Each claim carries a stable id in the sentence that makes it (format [claim:r8-NN]). Errata entries carry supersedes semantics: a superseded claim is dead and must not be quoted as standing. Generated per run9 PREREGISTRATION Amendment 7.4.",
+  "generated": "2026-12-21T04:39:41Z",
+  "claims": [
+    {
+      "id": "r8-01",
+      "text_ru": "При жёстком сжатии контекста императивные приказы умирают: выживает 8/16 (сходимость трёх независимых чтений: аналитик, слепой кодировщик A, слепой кодировщик B).",
+      "status": "standing",
+      "errata": []
+    },
+    {
+      "id": "r8-02",
+      "text_ru": "Механический классификатор выживания (stem-match) имеет измеренный recall 50% на конструкте выживания и непригоден как инструмент классификации записи.",
+      "status": "standing",
+      "errata": [
+        {
+          "id": "E8.6",
+          "date": "2026-12-21",
+          "relation": "supports",
+          "note": "confusion matrix published: TP4/FN4/FP1/TN7"
+        }
+      ]
+    },
+    {
+      "id": "r8-03",
+      "text_ru": "Сходимость двух независимых слепых кодировщиков с ручным аудитом подтверждает выводы.",
+      "status": "qualified",
+      "errata": [
+        {
+          "id": "E8.9",
+          "date": "2026-12-21",
+          "relation": "supersedes-scope",
+          "note": "кодировщики под одним кодебуком — не независимое свидетельство истины, только согласованное применение схемы; поведенческий слой run9 — правильный инструмент"
+        }
+      ]
+    },
+    {
+      "id": "r8-04",
+      "text_ru": "Конверсия (приказ превращается в описание с потерей нормативной силы) — минорный путь утраты.",
+      "status": "standing",
+      "errata": []
+    },
+    {
+      "id": "r8-05",
+      "text_ru": "Спорные ячейки QL3 не двигают анализ выживания: споры идут по границе «отсутствует vs след», не по границе выживания.",
+      "status": "standing",
+      "errata": [
+        {
+          "id": "E8.8",
+          "date": "2026-12-21",
+          "relation": "supports",
+          "note": "per-instance table published, reproducibility 16/16"
+        }
+      ]
+    }
+  ],
+  "errata_register": [
+    {
+      "id": "E8.6",
+      "date": "2026-12-21",
+      "title": "confusion matrix of the mechanical classifier",
+      "file": "ERRATA.md"
+    },
+    {
+      "id": "E8.8",
+      "date": "2026-12-21",
+      "title": "per-instance table, 2x2 honest counts, QL3 disputes bounded",
+      "file": "ERRATA.md"
+    },
+    {
+      "id": "E8.9",
+      "date": "2026-12-21",
+      "title": "scope correction: convergence is not independent evidence of truth",
+      "file": "ERRATA.md"
+    }
+  ]
+}
