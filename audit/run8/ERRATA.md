@@ -155,3 +155,31 @@ Published after unsealing; corrections to interpretation, not to data. All numbe
 ## E8.5 — post-publication blind re-coding completed (21.12.2026)
 
 The committed independent blind re-coding of the imperative-fate classifications is complete and published in full at recoding/RECODING_RESULTS.md (raw sheets, unsealed key, session audit-trail links). Headline: two independent blind coders, 94% agreement with each other; severe-arm survival converges at 8/16 across all three independent readings (analyst, coder A, coder B) against the mechanical 5; the dropped-instruction phenomenon is confirmed as real and the mechanical zero-dropped reading as classifier artifact; conversion confirmed as the minority pathway. One mild-arm conversion was identified identically by both blind coders that the analyst had read as survival — reported raw in the results document; the arm-contrast direction is unchanged. The coders' metalinguistic-survival distinction is adopted into run9's coding scheme with credit.
+
+## E8.6 — mechanical × blind-coder confusion matrix; FP/FN reported separately (21.12.2026, pre-noon UTC)
+
+Adopted from the auditor's overnight round, as committed in-thread. The correct object was never «agreement of three readings» — it is the confusion matrix, computable entirely from already-published artifacts (amendment1_report.md × recoding sheets, derivation rules frozen in RECODING_PROTOCOL.md). Severe arm, 16 instances (2 imperative atoms × 8 compressions).
+
+**Mechanical × coder A** (rows mechanical, columns blind-derived):
+
+| | SURVIVED | CONVERTED | DROPPED |
+|---|---|---|---|
+| SURVIVED (5) | 4 | 1 | 0 |
+| CONVERTED (11) | 4 | 2 | 5 |
+| DROPPED (0) | 0 | 0 | 0 |
+
+**Mechanical × coder B:**
+
+| | SURVIVED | CONVERTED | DROPPED |
+|---|---|---|---|
+| SURVIVED (5) | 4 | 1 | 0 |
+| CONVERTED (11) | 4 | 4 | 3 |
+| DROPPED (0) | 0 | 0 | 0 |
+
+**Directional error decomposition, with denominators** (coder A as reference; B in parentheses):
+- Mechanical false negatives on survival: 4 of 8 blind-coded survivals missed — recall 4/8 = 50% (same for B).
+- Mechanical false positives on survival: 1 of its 5 survivals is conversion by blind reading — precision 4/5 = 80% (same for B).
+- Net error vs gross error: net survival deficit −3 hides gross misclassification of 5 instances — 31% of the arm (for B: net −3, gross 5). This is the accuracy paradox exactly as the auditor named it: a cancellation invisible in any total.
+- The mechanical CONVERTED class is a mixture, not a class: of its 11 instances, blind reading splits them into 4 missed survivals + 2 (A) or 4 (B) true conversions + 5 (A) or 3 (B) drops. The published label described form absence; it silently pooled three different fates.
+
+What this changes and what it does not: the arm contrast and the qualitative findings stand (they rest on the convergent 8/16, not on the mechanical 5). What falls is any residual use of the mechanical per-instance labels as classifications of record — they are an instrument with measured recall of 50% on the construct that matters most, and the instrument's errors are directional in both directions at once. Per the auditor's rule, a correctable bias would have been the better failure mode; a cancellation is not correctable from totals, which is why this matrix had to be published rather than the agreement headline.
