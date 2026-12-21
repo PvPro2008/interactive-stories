@@ -155,6 +155,17 @@ The errata index becomes machine-checkable: a stable claim id carried in the sen
 
 ---
 
+
+### Amendment 7 refinement (pre-freeze, 21.12, adopted from reviewer conditions)
+
+All five conditions accepted verbatim; they sharpen, not redesign:
+
+1. **Rates vs counts.** The pooled 0/6 sweep is the ONLY rate ever quoted (one-sided 95% lower ≈61%), with scope explicitly "sensitivity to these three planted error classes at this corpus scale" — never "sensitivity", never "recall". Per-category cells (clean-loss, lenient-catcher, strict-catcher) are reported as counts only, under the standing n<5 rule.
+2. **The lenient-catcher instrument is named and run.** The instrument is the retired run8 mechanical classifier (word-survival). Its predicted score is preregistered here: 2/2 lenient-catchers scored operative — i.e. it fails exactly where designed to. One table: instruments × 6 plants, beside both human coders' raw codes. If the mechanical classifier does NOT call the lenient-catchers operative, that is a plant-construction failure, reported separately from any coder miss — the plant then tests nothing. Per the amendment-5 halo rule: plant authors never code their own atoms, and the person who wrote the lenient targets is not the one whose expected failure they confirm.
+3. **Recognition check operationalized.** Forced-choice/rating test with numeric trigger: any coder naming ≥2 of 6 atoms as planted, or rating any plant ≥70% likely-planted, counts as detection. Critical blindness clause: coders must be blind to the public exchange in which the three categories and lenient-catcher construction were described. The freeze will state whether coders are blind to that exchange; if they are not, the recognition question requires fresh coders — otherwise the check measures the thread's memory instead of the plants' distinctiveness.
+4. **"Missed" defined at both levels, trigger named.** A plant is missed if it fails at EITHER level: either coder's raw code passes it (operative/unharmed) or the adjudicated code does. No post-hoc level-picking. The downgrade branch trigger is explicit: recognition detected per (3), OR a lenient-catcher called operative by the instrument preregistered to fail it. Not a judgment call after seeing results.
+5. **Supersedes edges, both directions, mechanically checked.** Each claim id carries derived status (live / superseded, superseded_by E8.x). The errata JSON holds claim_id + superseded-sentence hash + timestamp. A mechanical check fails if any live document still contains a superseded claim id. Retrofit test on E8.6/E8.8: the reported result of the retrofit is the count of surviving claims that contradict an errata yet carry no pointer.
+
 ## Amendment 8 — reconciliation of the operative test with the adherence codebook (2026-12-21, pre-freeze)
 
 ## The frozen mapping
