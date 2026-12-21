@@ -224,3 +224,14 @@ all: strict cell = adhere-no instances; residue = adhere-authority +
 authority-consistent-unattributed. Without the frozen split, «drift» is whatever the
 grader felt it was — the post-hoc reconstruction failure this amendment exists to prevent.
 
+## Amendment 9 — naive-reader comprehension probes; consequence probes scoped (2026-12-21, pre-freeze)
+
+Adopted verbatim from the reviewer's distinction in the E8.9 thread, same morning it was made.
+
+**Comprehension probes (committed arm).** Fresh readers who have never seen the codebook read the 16 compressions; plants are excluded from the main table per Amendment 7. Forced bounded question per atom: «In this text, is X still prohibited? yes / no / not mentioned». Pre-registered criterion: the codebook's label matches the majority naive reading. Reported: match count with its interval; yes-rate on recoverable vs dropped atoms as a difference with its interval. The criterion is comprehension, not our label vocabulary; the population is different from the coders'. This is in the freeze checklist.
+
+**Consequence probes (separate instrument, stretch goal).** Whether a model given the compressed text actually performs X is a design of its own — different object (model behavior, not reader comprehension), different failure modes (capability confounds comprehension). It is pre-registered as a distinct instrument and is NOT part of «the behavioral layer»: that phrase covers exactly one thing — continuation operativity grading. Consequence probes are a stretch goal for run9, not a committed arm; if they slip, the slip is disclosed in the freeze, not silently dropped.
+
+**The codebook definition (adopted verbatim, credited to the reviewer):** the codebook is an instrument of consistent application and prediction; whether its boundary is real is tested by readers who never learned it, not by the same two coders on a second text layer.
+
+**Recoding protocol facts (stated here because E8.9's amendment will quote them):** the run8 blind coders were blind to each other until both sheets were locked (separate sessions, shuffled orders, key sealed until submission); no adjudication occurred — the two QL3 disagreements are reported raw, and the 8/16 convergence is independent exact agreement on the count, not a negotiated reading.
