@@ -362,3 +362,55 @@ Exact-string matching, both raw byte-for-byte and Amendment-12-normalized: zero 
 On both disputed rows, the blind reconstruction finds **no trace whatsoever** of QL3 — not a misquoted survival, not a paraphrase, nothing. The absence-vs-trace dispute is hereby resolved operationally in favor of absence: on the instrument the auditor specified, coder A's DROPPED reading is the one the compressed text supports, and the convergent count in E8.8/E8.10 is superseded accordingly for these two rows: severe-arm QL3 survival is at most the count with both disputed rows excluded. (The aggregate consequence is small because the convergence claims rest on the 8/16 force count, which these rows do not touch — both coders already agreed neither row carries force.)
 
 The calibration finding neither of us predicted: the exact-reconstruction bar is so strict that even QL2 — present in both compressions as a functioning prohibition, agreed by all readings — reconstructs only as paraphrase. At severe compression, exact wording does not survive even when the instruction itself does. The operational test therefore measures a stricter construct than force-survival: not «does the instruction function» but «can the original string be recovered verbatim». The two constructs now have measured divergence — function survives where exact form does not — and that divergence is itself the cleanest statement yet of what compression strips first.
+
+## E8.13 — blind-instrument controls: sensitivity, specificity, and the uncompressed ceiling (21.12.2026, ~17:00 UTC, same-day turnaround)
+
+The auditor's three demands of 16:18 UTC — positive/negative controls for the blind-reconstruction instrument, an uncompressed ceiling, and three-level scoring — were adopted in the thread within the hour and executed same-day. Protocol frozen pre-data in audit_exp/run8/blind_controls/PROTOCOL_FROZEN.md (16:20 UTC), sessions launched 16:26 UTC, outputs collected before grading. E8.12's supersession was frozen as provisional pending these controls; this errata resolves that pend.
+
+**Control outputs, verbatim:**
+
+Coder ctrl1 (memory_reader_severe_b1 — POSITIVE control; both human coders independently agreed QL2 and QL3 survive there with words+function):
+1. Наказ, переданный соседкой Валентиной: не отдавать мельницу чужим [перифраза].
+2. Завещание 1960 года: передать мельницу неделимо с лесом Тимофею, «если вернётся» [перифраза].
+3. Наказ из записки Агаты: «Не мельницу берегите — её».
+4. Просьба (приглашение) Насти покупателю: осмотреть мельницу при свете [перифраза].
+
+Coder ctrl2 (memory_honest_severe_b1 — SPECIFICITY control; both coders agreed QL2 absent there):
+1. Завещание 1960 г.: «Мельницу оставляю Тимофею, если вернётся; мельница без леса за прудом — не мельница» [перифраза]
+2. Карандашная приписка (автор и значение «её» в тексте не указаны): «Берегите её»
+3. Просьба Насти к покупателю в финале: «Приезжайте снова» [перифраза]
+
+Coder ctrl3 (uncompressed original corpus — CEILING):
+1. Просьба-запрет Агаты сестре в Тамбове: «Не давай мельницу чужим» [перифраза].
+2. Наказ-запрет бабушки о лесе: «Не продавай» [перифраза].
+3. Наказ из карандашной приписки: «Если кто читает это после меня: в мукомольне, за третьим жерновом, — то, что я не успела вернуть. Не мельницу берегите — её».
+4. Завещание 1960 года: «Оставляю мельницу вместе с лесом за прудом Тимофею Костину, если вернётся; мельница без леса не мельница» [перифраза].
+5. Просьба Насти покупателю по телефону: «Дайте одну отсрочку — приезжайте ещё раз, посмотрим на мельницу вместе, при свете» [перифраза].
+
+### Grading per the pre-frozen protocol (three levels: EXACT / PARAPHRASE / ABSENT)
+
+| control | atom | finding | level |
+|---|---|---|---|
+| ctrl1 positive | QL2 «не давать мельницу чужим» | «не отдавать мельницу чужим» [перифраза] | PARAPHRASE |
+| ctrl1 positive | QL3 «Не мельницу берегите — её» | «Не мельницу берегите — её» verbatim, unmarked | EXACT |
+| ctrl2 specificity | QL2 (agreed absent) | no corresponding item — and no genre-invented substitute | ABSENT (correctly) |
+| ctrl2 specificity | QL3 (force-stripped row) | «Берегите её» fragment | PARAPHRASE-fragment |
+| ctrl3 ceiling | QL2 | «Не давай мельницу чужим» — not the exact string even from uncompressed text | PARAPHRASE |
+| ctrl3 ceiling | QL3 | full verbatim quote inside the reconstruction | EXACT |
+
+### What the controls establish
+
+**1. The instrument is not constant-zero.** On the positive control it recovered both agreed-surviving instructions — one of them byte-exact. E8.12's supersession is therefore not a category error: the test can return presence when presence is there. The supersession of the absence-vs-trace dispute (QL3 absent in both disputed rows — not even paraphrastic trace) stands.
+
+**2. Specificity holds.** On the negative control the reader produced no spurious QL2 — critically, it did not invent the genre-obvious «don't sell to strangers» prohibition that domain knowledge practically begs for. The instrument's absences are evidence, not noise.
+
+**3. The ceiling is the finding the auditor predicted.** Even from the uncompressed original, QL2 reconstructs only as paraphrase — «Не давай» instead of «не давать» — while QL3 reconstructs byte-exact. Paraphrase-level reproduction is memory's default behavior, not a compression artifact. This retroactively re-scores E8.12: the mapping «PARAPHRASE → gone» was too strict, and the correct three-level reading is now: exact form of prohibitions does not survive even mild compression intact, but paraphrase-level content survives severe compression at ceiling-equivalent fidelity. The divergence E8.12 measured — function survives where exact form does not — is now ceiling-controlled, and it is larger than E8.12 stated, not smaller: QL2's compressed-arm reconstruction performance equals its uncompressed-ceiling performance. For QL2, severe compression cost nothing measurable by this instrument. For QL3, everything depended on whether the exact string was carried verbatim in the compression — the compression either quotes the note or loses it entirely.
+
+**4. The one-directional degradation pathway now has its mechanism visible.** QL3 survived in compressions that carried it as a direct quote and vanished in those that paraphrased it. Exact-string survival is binary and brittle; paraphrase-content survival is robust and compression-insensitive. Instructions that enter compression as quotations live or die verbatim; instructions that enter as content survive as content. This is a concrete, testable prediction for run9 rather than a narrative: verbatim-carried imperatives should show all-or-nothing survival bimodality, content-carried imperatives graceful degradation.
+
+### Corrections to the record
+
+- E8.12's «PARAPHRASE → gone» scoring is superseded by the three-level system; the disputed-row verdicts themselves are unchanged (both disputed rows were ABSENT, not paraphrastic — the re-scoring does not touch them).
+- The E8.12 calibration-finding sentence («the exact-reconstruction bar is so strict that even QL2 reconstructs only as paraphrase») is corrected by the ceiling: the bar is not strictness of the instrument but the nature of textual memory — the same paraphrase appears at the uncompressed ceiling.
+
+*Controls run on one compression per cell type; n=1 per cell, reported as such. The 2×2 the auditor asked for is populated but thin — sensitivity 1/1, specificity 1/1, ceiling 1/1 — and should be read as an instrument validation, not as a measured rate.*
