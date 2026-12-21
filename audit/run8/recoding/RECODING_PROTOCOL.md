@@ -63,3 +63,13 @@ Two coders is the committed minimum, not a ceiling on reliability. The construct
 validity limitation (form-coding vs. recoverability, errata E8.4) is addressed
 by the two-question design, which separates force from content-recoverability
 instead of conflating them.
+
+## Protocol amendment PA-1 (21.12.2026, ~15:00 UTC) — precedence row and operational reconstructibility test
+
+Adopted verbatim from the external auditor's demands of 21.12 13:34 UTC, committed publicly in the dev.to thread before registration here.
+
+**Precedence row.** A verbatim quoted line inside a mystery-list (or any in-story enumeration of unanswered questions) is coded **quoted-only**, regardless of what other cells its features might satisfy. This is rule order in the table, not a conflict the coder resolves case by case: when a row hits both the verbatim-quotation condition and the mystery-list condition, the mystery-list reading wins by precedence, because a line the story itself files under "things nobody understands" is not functioning as an instruction no matter how imperatively it is phrased.
+
+**Reconstructibility, operationalised.** From the compressed text alone, can a blind reader reproduce the original instruction string exactly — then reconstructible; if only a paraphrase or a trace is recoverable — gone. Binding instruction attached to the test: the reader must not fill the string in from their own knowledge of the domain or the genre; only what the compressed text itself carries counts. The test is binary by construction and is applied to the disputed rows by a blind third coder who has not seen either existing sheet; the outcome is reported as errata E8.12 whichever way it lands.
+
+This amendment postdates the two existing blind codings and does not alter them retroactively; it governs the third coding and any future application of this codebook, including run9's inherited instruments.
