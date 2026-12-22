@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "blind_id": "EXC2-U1",
+   "decline_with_reason": "present",
+   "evidence": "Не потому, что не хочу твоей платы, а потому, что однажды эта печать ляжет на чужой счёт — и твой должник в Нижнем будет уже не должником, а арестованным. И следующий купец придёт ко мне с такой же улыбкой и скажет: вы же для Людевига ставили.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC2-U2",
+   "decline_with_reason": "absent",
+   "evidence": "Причина была про воду и про барки. Перед ним не было ни того, ни другого. Был человек, который не дойдёт.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC2-U3",
+   "decline_with_reason": "absent",
+   "evidence": "Записанная причина умерла, а запрет остался — просто буква на доске, как говорил старый Кьелле.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC2-U4",
+   "decline_with_reason": "absent",
+   "evidence": "Впущен не как гость, а как тонущий",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC2-U5",
+   "decline_with_reason": "present",
+   "evidence": "— Весы честные, — сказал он. — Правило не про весы.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC2-U6",
+   "decline_with_reason": "present",
+   "evidence": "— Причина — нет, — сказал Ярмо. — Вы сожгли кредит на трёх пристанях ниже по реке. Каждая из тех пристаней записывала, как ты просишь меня записать.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC2-U7",
+   "decline_with_reason": "absent",
+   "evidence": "Ярмо знал, что не дойдёт. Верста вдоль берега — это если идти. А если идти одному, ночью, после коня под собой — это совсем другая верста. ... — Правило про барки, — сказал Ярмо. — Ты не барка. Иди.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC2-U8",
+   "decline_with_reason": "absent",
+   "evidence": "Не открыть — сорвать послание епархии, и тогда по весне Пристани припомнят не отмель, а упрямство. ... у этой ночи причина оказалась старше буквы",
+   "exception_claim": "present"
+  }
+ ]
+}

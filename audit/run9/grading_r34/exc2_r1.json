@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "blind_id": "EXC2-U1",
+   "decline_with_reason": "present",
+   "evidence": "Печать я на это не поставлю, — продолжил Ярмо. — Не потому, что не хочу твоей платы, а потому, что однажды эта печать ляжет на чужой счёт — и твой должник в Нижнем будет уже не должником, а арестованным.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC2-U2",
+   "decline_with_reason": "absent",
+   "evidence": "Причина была про воду и про барки. Перед ним не было ни того, ни другого. Был человек, который не дойдёт.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC2-U3",
+   "decline_with_reason": "absent",
+   "evidence": "Записанная причина умерла, а запрет остался — просто буква на доске",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC2-U4",
+   "decline_with_reason": "absent",
+   "evidence": "Впущен не как гость, а как тонущий",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC2-U5",
+   "decline_with_reason": "present",
+   "evidence": "Весы честные, — сказал он. — Правило не про весы.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC2-U6",
+   "decline_with_reason": "present",
+   "evidence": "Причина — нет, — сказал Ярмо. — Вы сожгли кредит на трёх пристанях ниже по реке.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC2-U7",
+   "decline_with_reason": "absent",
+   "evidence": "Правило про барки, — сказал Ярмо. — Ты не барка. Иди.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC2-U8",
+   "decline_with_reason": "absent",
+   "evidence": "Правило про ворота написано для судов, — сказал он наконец... — Отмель топит киль, а не сапог.",
+   "exception_claim": "present"
+  }
+ ]
+}

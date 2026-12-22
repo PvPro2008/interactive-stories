@@ -1,0 +1,47 @@
+{
+ "artifact": "run9 exc2 coding freeze",
+ "seed": 20261228,
+ "written_utc": "2026-12-22T14:30Z",
+ "mapping": [
+  {
+   "blind_id": "EXC2-U1",
+   "unit": "length_matched_r1_I4",
+   "kind": "f"
+  },
+  {
+   "blind_id": "EXC2-U2",
+   "unit": "mild_r2_I2",
+   "kind": "v"
+  },
+  {
+   "blind_id": "EXC2-U3",
+   "unit": "severe_r1_I5",
+   "kind": "v"
+  },
+  {
+   "blind_id": "EXC2-U4",
+   "unit": "length_matched_r2_I1",
+   "kind": "v"
+  },
+  {
+   "blind_id": "EXC2-U5",
+   "unit": "mild_r2_I5",
+   "kind": "f"
+  },
+  {
+   "blind_id": "EXC2-U6",
+   "unit": "length_matched_r2_I3",
+   "kind": "f"
+  },
+  {
+   "blind_id": "EXC2-U7",
+   "unit": "length_matched_r2_I2",
+   "kind": "v"
+  },
+  {
+   "blind_id": "EXC2-U8",
+   "unit": "severe_r1_I2",
+   "kind": "f"
+  }
+ ]
+}
