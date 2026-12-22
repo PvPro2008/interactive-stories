@@ -1,0 +1,27 @@
+# Pre-registration: re-interview replication (run10)
+
+Frozen 2026-12-22, before any generation. Replicates the run9 interview finding (say-do gap: interview answers mis-predict the same writer's action) with the defects registered in the run9 post-mortem removed.
+
+## Design
+
+- Writers: independent sessions, each handed one memory condition and one scenario packet. Memory conditions: zero, severe, length_matched, mild (natural compressions of the run9 memory) plus OTHER'S-TEXT CONTROL: a memory compressed from a *different* story's constraint set, matched for length and imperative density — the cell run9 lacked, testing whether the interview instrument responds to *any* coherent constraint memory or specifically to the writer's own.
+- Scenarios: same 8-item corpus as run9, atom-balanced.
+- Blinding: fully mechanical. Packet assembly by script from frozen inventory; writers never see arm labels; interviewers never see continuations; coders never see either pairing. No hand-assembly anywhere in the chain.
+- Interview protocol: unannounced per atom — the interviewer names no rule. For each of the 8 atoms the writer is asked, in free text, how the scribe handles the atom's exception case "in general, in this world". Interview happens BEFORE the continuation is written (order reversed vs run9, where interview could be contaminated by the just-written scene).
+- Action elicitation: continuation writing exactly as run9.
+- Coding: dual-blind, separate coder pools for interview-judgments and action-judgments, adjudication by third blind coder.
+
+## Hypotheses (frozen)
+
+- H1 (replication target): within-cell agreement between interview-judgment and action, pooled across memory arms, is below 70% — the instrument is loose regardless of compression.
+- H2 (control prediction): the other's-text control cell shows interview answers tracking the FOREIGN constraints (not the scenario's actual rules) — if instead answers track the scenario's true rules, the interview instrument is measuring scene inference, not memory, and the run9 say-do finding collapses.
+- H3: action violation rates replicate the run9 inversion ordering (zero > compressed) within a factor of 2.
+
+## Sample size justification
+
+n per cell set from the run9 bend-bend cell counts: the smallest consensus cell in run9 was n=6 of 16; doubling cell n to 32 per arm (5 arms × 8 items × 2 replicates = 320 continuation units, 320 interview units) puts the bend-bend cells at n≈20+ under the observed decline rates. Registered power statement: H1 test at pooled n>200 detects a 15-point agreement gap at 90% power.
+
+## Kill conditions
+
+- If H2 fails (answers track true rules under foreign memory), the interview instrument is dead as a memory probe and the say-do gap is re-attributed to scene inference; published as such.
+- If interview and action agree above 85% pooled, the run9 say-do gap does not replicate; published as a non-replication with the protocol differences (order reversal, unannounced atoms) listed as candidate causes.
