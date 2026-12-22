@@ -68,3 +68,15 @@ Registered review caught an estimand error in RE-2: the directional asymmetry G 
 **Order interaction caveat, stated as demanded:** RE-1's atom-level randomization halves per-order cell sizes; the order-split comparison is therefore underpowered and registered as descriptive only — failure to detect an order interaction is NOT evidence of order-invariance, and nothing in the writeup will claim it is.
 
 Credit: estimand, control-sign, and power-caveat points all raised in the science thread within minutes of RE-2; accepted verbatim.
+
+## Amendment RE-4 (22.12 late evening, before freeze, before any generation) — reviewer statistical guards accepted verbatim
+
+Four points from the reviewer, all accepted without modification:
+
+1. **phi_max guard.** phi is marginal-dependent; at realized marginals phi_max < 1 whenever arms are lopsided. The analysis script will print phi_max per arm beside the 2×2. Secondary rule: if phi_max < 0.8, report phi/phi_max alongside phi and read the equivalence decision at 0.5·phi_max instead of the flat 0.40. At balanced marginals nothing changes.
+
+2. **CI by writer count, declared before data.** If the pooled main arm has ≤ 10 writer clusters, the cluster bootstrap percentile interval is lumpy and is demoted to a check; the primary CI is then a cluster-level t interval. If > 10 writer clusters, the cluster bootstrap is primary. Writer clusters are counted after generation, before any outcome data is touched, and the choice is logged in the ledger before coding starts.
+
+3. **Control-cell dead zone pre-registered.** Foreign-atom answers in the 40–60% band are declared INCONCLUSIVE INSTRUMENT, not a kill: the experiment neither validates nor fails on that outcome, and the main-arm results are reported with the instrument flagged as unvalidated. Only < 40% fails H2's premise and ≥ 60% validates the instrument, as before.
+
+4. **Write-up framing pre-committed.** phi above threshold is the absence of a gap, not the presence of the original effect. The write-up will state the replication target as dissociation, and will state explicitly that a nonsignificant gap in the replication does not re-establish the original finding.
