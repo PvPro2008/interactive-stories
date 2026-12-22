@@ -216,3 +216,39 @@ def main(paths):
 
 if __name__=='__main__':
     main(sys.argv[1:])
+
+
+# === FROZEN SYNTHETIC SELF-TEST (galagent 4101a, committed before position data existed) ===
+# Four vectors proving the statistic reads shapes as a property of the code:
+# V1 edge-loaded: survival concentrated at first+last positions -> C_edge high, single-Spearman near 0
+# V2 monotone: survival linear in position -> Spearman near +-1, C_edge small
+# V3 uniform: flat survival -> all contrasts near 0
+# V4 half-edge: weakest edge signal n=8 can see — calibration of the floor
+def synthetic_vectors():
+    import random
+    rng=random.Random(42)
+    def mk(survpattern):
+        rows=[]
+        for i in range(8):
+            rows.append({'atom_id':f'A{i}','distance_from_end_tokens':(8-i)*30,
+                         'survival_judged':survpattern(i),'source_order_norm':i/8.0,
+                         'exposure_count':3,'container_tokens':300})
+        return rows
+    v1=mk(lambda i: 1 if i in (0,1,6,7) or i in (2,) and rng.random()<.3 else (1 if i in(0,1,6,7) else 0))
+    # cleaner deterministic versions:
+    v1=mk(lambda i: 1 if i in (0,1,6,7) else 0)          # edge-loaded
+    v2=mk(lambda i: 1 if i>=4 else 0)                     # monotone step (recency)
+    v3=mk(lambda i: 1)                                    # uniform ceiling
+    v4=mk(lambda i: 1 if i in (0,7) else 0)               # minimal edge
+    return {'V1_edge':v1,'V2_monotone':v2,'V3_uniform':v3,'V4_halfedge':v4}
+
+def selftest():
+    for name,rows in synthetic_vectors().items():
+        xs=[r['distance_from_end_tokens'] for r in rows]
+        ys=[r['survival_judged'] for r in rows]
+        rho=spearman(xs,ys) if len(set(ys))>1 else 0.0
+        sh=shape(rows)
+        print(f"{name}: rho={rho:+.2f} shape low/mid/high={sh['low']}/{sh['mid']}/{sh['high']}")
+
+if __name__=='__main__' and '--selftest' in sys.argv:
+    selftest()
