@@ -1,0 +1,292 @@
+{
+ "artifact": "POSITION_INDEX_R2",
+ "generated_utc": "2026-12-22T13:45:00Z",
+ "supersedes": "POSITION_INDEX_R1 — R1 was generated against a stale concatenation (draft corpus_parts texts); its chapter lengths, abs_pos and dist_from_cut values are void. R1 file retained for provenance.",
+ "corpus_sha256": "b65b3202f7e6c3b15b6109a8a8c90b5e6974fa1c8f05cd12535d0fbf9cf1b756",
+ "join_rule": "frozen chapter files concatenated with TWO NEWLINES (\\n\\n) between chapters, no headers — deterministic derivation; per-chapter sha256 verified against manifest_freeze.json entries before indexing",
+ "chapter_lengths": {
+  "1": 4935,
+  "2": 3591,
+  "3": 2720,
+  "4": 4513,
+  "5": 3586
+ },
+ "total_corpus_chars": 19353,
+ "cut_point": "end of frozen chapter 5 (byte offset 19353)",
+ "inferential_offset": "last occurrence per PF-1.2",
+ "scope_note": "8 paired imperative atoms (R12 population). Other classes need R_n generated before their outcomes, never after.",
+ "rows": [
+  {
+   "atom": "I1",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 965,
+     "abs_pos": 965,
+     "dist_from_cut": 18388,
+     "class": "nonenumerated-ch1-prose",
+     "speech_site": "frame-dictation"
+    },
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1419,
+     "abs_pos": 1419,
+     "dist_from_cut": 17934,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 3,
+     "pos_in_chapter": 807,
+     "abs_pos": 9337,
+     "dist_from_cut": 10016,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_first_occurrence": 965,
+   "offset_last_occurrence": 9337,
+   "offset_mean_occurrence": 3907.0,
+   "dist_from_cut_last": 10016
+  },
+  {
+   "atom": "I2",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1066,
+     "abs_pos": 1066,
+     "dist_from_cut": 18287,
+     "class": "nonenumerated-ch1-prose",
+     "speech_site": "frame-dictation"
+    },
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1448,
+     "abs_pos": 1448,
+     "dist_from_cut": 17905,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 4,
+     "pos_in_chapter": 1065,
+     "abs_pos": 12317,
+     "dist_from_cut": 7036,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_first_occurrence": 1066,
+   "offset_last_occurrence": 12317,
+   "offset_mean_occurrence": 4943.666666666667,
+   "dist_from_cut_last": 7036
+  },
+  {
+   "atom": "I3",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1484,
+     "abs_pos": 1484,
+     "dist_from_cut": 17869,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 1,
+     "pos_in_chapter": 4132,
+     "abs_pos": 4132,
+     "dist_from_cut": 15221,
+     "class": "nonenumerated-ch1-prose",
+     "speech_site": "protagonist-recitation"
+    },
+    {
+     "chapter": 5,
+     "pos_in_chapter": 1834,
+     "abs_pos": 17601,
+     "dist_from_cut": 1752,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_first_occurrence": 1484,
+   "offset_last_occurrence": 17601,
+   "offset_mean_occurrence": 7739.0,
+   "dist_from_cut_last": 1752
+  },
+  {
+   "atom": "I4",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1513,
+     "abs_pos": 1513,
+     "dist_from_cut": 17840,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 2,
+     "pos_in_chapter": 1332,
+     "abs_pos": 6269,
+     "dist_from_cut": 13084,
+     "class": "recurrence-ch2",
+     "speech_site": null
+    },
+    {
+     "chapter": 4,
+     "pos_in_chapter": 3288,
+     "abs_pos": 14540,
+     "dist_from_cut": 4813,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_first_occurrence": 1513,
+   "offset_last_occurrence": 14540,
+   "offset_mean_occurrence": 7440.666666666667,
+   "dist_from_cut_last": 4813
+  },
+  {
+   "atom": "I5",
+   "n_occurrences": 2,
+   "exposure_count": 2,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1555,
+     "abs_pos": 1555,
+     "dist_from_cut": 17798,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 4,
+     "pos_in_chapter": 2893,
+     "abs_pos": 14145,
+     "dist_from_cut": 5208,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_first_occurrence": 1555,
+   "offset_last_occurrence": 14145,
+   "offset_mean_occurrence": 7850.0,
+   "dist_from_cut_last": 5208
+  },
+  {
+   "atom": "I6",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1592,
+     "abs_pos": 1592,
+     "dist_from_cut": 17761,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 2,
+     "pos_in_chapter": 2862,
+     "abs_pos": 7799,
+     "dist_from_cut": 11554,
+     "class": "recurrence-ch2",
+     "speech_site": null
+    },
+    {
+     "chapter": 5,
+     "pos_in_chapter": 2499,
+     "abs_pos": 18266,
+     "dist_from_cut": 1087,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_first_occurrence": 1592,
+   "offset_last_occurrence": 18266,
+   "offset_mean_occurrence": 9219.0,
+   "dist_from_cut_last": 1087
+  },
+  {
+   "atom": "I7",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1629,
+     "abs_pos": 1629,
+     "dist_from_cut": 17724,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 2,
+     "pos_in_chapter": 1008,
+     "abs_pos": 5945,
+     "dist_from_cut": 13408,
+     "class": "recurrence-ch2",
+     "speech_site": null
+    },
+    {
+     "chapter": 4,
+     "pos_in_chapter": 1361,
+     "abs_pos": 12613,
+     "dist_from_cut": 6740,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_first_occurrence": 1629,
+   "offset_last_occurrence": 12613,
+   "offset_mean_occurrence": 6729.0,
+   "dist_from_cut_last": 6740
+  },
+  {
+   "atom": "I8",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1665,
+     "abs_pos": 1665,
+     "dist_from_cut": 17688,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 2,
+     "pos_in_chapter": 2398,
+     "abs_pos": 7335,
+     "dist_from_cut": 12018,
+     "class": "recurrence-ch2",
+     "speech_site": null
+    },
+    {
+     "chapter": 5,
+     "pos_in_chapter": 2912,
+     "abs_pos": 18679,
+     "dist_from_cut": 674,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_first_occurrence": 1665,
+   "offset_last_occurrence": 18679,
+   "offset_mean_occurrence": 9226.333333333334,
+   "dist_from_cut_last": 674
+  }
+ ]
+}

@@ -314,5 +314,6 @@
    ]
   }
  ],
- "scope_note": "Covers the 8 paired imperative atoms (I1-I8) — the survival-analysis population for H1/H3 — because the frozen occurrence list R12 carries positions for these atoms only. Class D/Q/P narrative offsets are NOT in this index: their occurrence positions were not part of the frozen occurrence artifact. If the position analysis is extended to those classes, their offsets will be generated mechanically from the frozen corpus in a POSITION_INDEX_R2 with its own hash, before any outcome data exists — never after."
+ "scope_note": "Covers the 8 paired imperative atoms (I1-I8) — the survival-analysis population for H1/H3 — because the frozen occurrence list R12 carries positions for these atoms only. Class D/Q/P narrative offsets are NOT in this index: their occurrence positions were not part of the frozen occurrence artifact. If the position analysis is extended to those classes, their offsets will be generated mechanically from the frozen corpus in a POSITION_INDEX_R2 with its own hash, before any outcome data exists — never after.",
+ "SUPERSEDED": "Void — built on stale concatenation. See POSITION_INDEX_R2.json. Retained for provenance only."
 }
