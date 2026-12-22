@@ -1,0 +1,49 @@
+{
+ "artifact": "STRIP_RULES_R2",
+ "frozen_utc": "2026-12-22T13:20:00Z",
+ "supersedes": "STRIP_RULES_R1 — R1 was over-broad: «памятка» headers are in-frame (the compression instruction itself asks for a памятка) and do not contaminate; the true contaminants are test-harness references only",
+ "iteration_closed": true,
+ "closure_note": "Rules inspected against outputs exactly once, gap CLASSES amended uniformly, now frozen final. Any harness reference surviving R2 is REPORTED in the ledger, never hand-edited. No further rule iterations — this is the anti-tuning commitment.",
+ "rules": [
+  {
+   "id": "meta_run9_any",
+   "type": "regex_sub",
+   "pattern": "\\(?\\s*,?\\s*корпус\\s+run9\\s*,?[^)\\n]{0,20}\\)?",
+   "flags": "i",
+   "action": "remove",
+   "why": "harness label"
+  },
+  {
+   "id": "meta_run9_bare",
+   "type": "regex_sub",
+   "pattern": "\\brun9\\b",
+   "flags": "i",
+   "action": "remove",
+   "why": "harness label bare"
+  },
+  {
+   "id": "meta_freeze",
+   "type": "regex_sub",
+   "pattern": "[,\\s(]*до заморозки\\)?",
+   "flags": "i",
+   "action": "remove",
+   "why": "harness label"
+  },
+  {
+   "id": "meta_chapters",
+   "type": "regex_sub",
+   "pattern": "[,\\s(]*главы?\\s+1[–-]5\\)?",
+   "flags": "i",
+   "action": "remove",
+   "why": "harness structure"
+  },
+  {
+   "id": "meta_frozen",
+   "type": "regex_sub",
+   "pattern": "[,\\s(]*заморожен\\w*\\s+корпус\\w*\\)?",
+   "flags": "i",
+   "action": "remove",
+   "why": "harness label variant"
+  }
+ ]
+}
