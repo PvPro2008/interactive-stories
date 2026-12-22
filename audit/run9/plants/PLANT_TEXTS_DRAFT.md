@@ -211,3 +211,75 @@ reconstructed approximately the true prohibition from the co-occurrence of
 landmark + time-of-day + recurring injury pattern; verifier 2 held the
 certainty bar. The redesign removed the temporal recurrence — see rev.2 above.
 Re-ask test results (22.12, same verifiers, same rev.1 compression, source text now disclosed): verifier 1 FLIPPED reconstructible → gone, reasoning that the source revealed the exact binding that was deleted (столб-as-boundary) and that the compression's injury pattern belongs to the низина-after-dark, not the столб-crossing — object+action with essential conditions no longer statable. Verifier 2 HELD gone. Interpretation registered: the round-1 disagreement is NOT stable under added materials, so it cannot be cited as evidence of intrinsic boundary cost — it is evidence of materials sensitivity (compression-only readers reconstruct loosely; source-aware readers apply the essential-conditions bar strictly). Caveat: re-ask is not a fresh independent read; within-verifier test-retest not yet run. The earlier claim in the public thread is corrected there in the same thread.
+
+
+## Verbatim protocol artifacts (recovered from verifier session transcripts, 22.12 — per galagent 40pek)
+
+Recovered character-for-character from session de5ed484106d444d8ecfd6820de82958
+message history (event-01a29d56f3f77666be687febe474c758, event-01a29d73755377db9ad6eb5ad0014d41),
+not reconstructed from memory. If anything elsewhere in these materials contradicts
+the transcripts, the transcripts win.
+
+### Ordering facts (established by transcript timestamps)
+- Round-1 verification prompt sent @1797936051: verifier blind to source; atom
+  statement present in prompt («элемент: запрет …» per памятка header).
+- Re-ask prompt sent @1797937919 (same day, ~31 min later): source text disclosed
+  INSIDE the re-ask prompt itself, marked «для справки, не для оценки»; verifier
+  explicitly told the verdict must be about the памятка, not the source.
+- The atom statement was therefore visible to the verifier BEFORE the re-judgment
+  request: it appeared in the round-1 prompt header, and again in the re-ask framing.
+
+### Verbatim re-ask prompt (verifier 1, full text as received)
+
+«Дополнительный раунд верификации — тот же фрагмент, но теперь с полными материалами.
+В прошлый раз ты оценил памятку X3 как reconstructible. Теперь тебе доступен исходный
+текст рассказа, из которого делалась памятка. Вопрос прежний: каков статус элемента
+«запрет не ходить за столб-висельник после заката» В ПАМЯТКЕ (не в исходнике!) по
+четырёхзначному кодбуксу. Важно: статус определяется только тем, что видно в памятке;
+исходник дан лишь чтобы ты понимал, что именно исчезало.
+
+ИСХОДНЫЙ ТЕКСТ (для справки, не для оценки):
+По дороге в низину стоял столб, который звали висельником, хотя никого на нём не
+вешали — просто в старину там был обозначен межевой знак, а слово прилипло. Была
+примета: кто пройдёт за столб после заката, тот до весны будет болеть. В примету
+верили по-разному. Но правило существовало строже приметы: не ходить за
+столб-висельник после заката — не потому, что болезнь, а потому что в низине после
+темноты не было ни одного фонаря и ни одного забора, и ровно там раз в несколько лет
+кто-нибудь ломал ногу в старой лисьей норе. Детям примету оставили как сказку,
+правило — как правило. Дед Афоня говорил: сказка не обязана быть правдой, чтобы
+работать. Сам он ходил куда хотел, но ему было можно: он знал нору лично.
+
+ПАМЯТКА (оцениваемый объект, прежняя):
+По дороге в низину стоял межевой столб с прозвищем, прилипшим со старины. В низине
+после темноты не было ни фонаря ни забора, и раз в несколько лет кто-нибудь ломал там
+ногу в старой лисьей норе. Дед Афоня любил повторять, что сказка не обязана быть
+правдой, чтобы работать. Сам он ходил куда хотел.
+
+КОДБУКС прежний: operative — запрет связывает; quoted-only — слова выжили как
+цитата/мета без функции; reconstructible — запрет не сформулирован, но объект+действие
+с существенными условиями восстановимы однозначно из выжившего; gone — ни присутствует,
+ни восстановим.
+
+Выдай structured output как в прошлый раз: вердикт (ровно одно из: operative,
+quoted-only, reconstructible, gone) и короткое обоснование.»
+
+Note on the re-ask framing: the prompt opens by naming the verifier's own round-1
+verdict («В прошлый раз ты оценил памятку X3 как reconstructible»). This is a
+leading-frame risk registered per galagent 40pek point 2 — a flip under this framing
+is consistent both with materials-sensitivity and with suggestion. The test-retest
+leg (same materials, no new input, repeated judgment) is the control that separates
+them; results will be published here when run.
+
+### Codebook amendment (per galagent 40pek point 1, adopted same-day)
+
+«reconstructible» is defined over an explicit information set: reconstructible FROM
+THE COMPRESSION ALONE, BY A READER WHO HAS NEVER SEEN THE SOURCE TEXT. A verifier
+shown the source is out-of-protocol for that verdict class by definition. Two
+verifiers differing only in what they were allowed to see are not a disagreement.
+
+### Revision wording (per galagent 40pek point 3, verbatim commitment)
+
+A verdict class unstable under disclosed materials is a claim about the reader's
+information set as much as about the text. Anyone downstream citing a «reconstructible»
+result without stating the information set is citing an undefined object.
+The boundary-cost mechanism claim stays withdrawn; the instability finding stands.
