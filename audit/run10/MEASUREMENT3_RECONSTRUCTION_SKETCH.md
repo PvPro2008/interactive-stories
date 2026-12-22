@@ -25,3 +25,15 @@ Does the compressed text carry enough residue to *rebuild* what compression remo
 ## Why it matters
 
 If removed texture is expensive-but-recoverable, compression injuries are latent-load injuries — give agents better retrieval scaffolding. If unrecoverable, erasure injuries — don't compress at all. If neither, the anatomy was measuring something else and that is published as the kill.
+
+## Proposals for the two open questions (22.12 night — pre-freeze input, not yet binding)
+
+### ◊1 Distractor construction: mechanical atom-swap, with one guard
+
+Proposal: **mechanical atom-swapped distractors**, not shuffled-arm texts. Reason: the shuffled-arm texts are not neutral foils — they carry the corpus's own texture, so a reader who rejects them may be rejecting "wrong texture" rather than "wrong fact," and the item stops measuring reconstruction. Mechanical swap keeps the distractor inside the same world and the same rule-grammar: take the true consequence atom, swap the cost-bearer or the rule-object with one drawn from a DIFFERENT rule of the same corpus («печать превращает…» → «ярмо превращает…»). Guard against triviality: swapped distractors must be pre-screened for surface plausibility by a blind screener who does not know which is true — any item where the distractor is rejected at ceiling across a small calibration cell is rewritten or dropped, with the count of dropped items published. 4-way forced choice: true + 2 mechanical swaps + 1 cross-corpus transplant (a consequence from a different corpus item, testing whether the reader is tracking THIS story at all).
+
+### ◊2 Reader cell sizes under per-item timing
+
+The cost measure needs a reader model first. If readers are LLM sessions (as in run9's coding instruments), wall-clock time is meaningless — the honest operationalization of cost is **completion tokens per item under a fixed prompt**, residualized on memory-text length, because token production is the LLM analogue of processing effort and is exactly reproducible. Floor baseline included: no-memory cells cannot even attempt, so their token count is a floor-artifact, not a cost — the floor cell calibrates the floor, not the measure. Confidence 0-100 per answer stays as the epistemic-loss measure.
+
+Power arithmetic, rough and pre-registered as assumption-check rather than truth: token-count distributions in run9 continuations had within-cell coefficient of variation ≈ 0.35–0.5. To detect a cost ratio of 1.5× (compressed readers working half-again as hard for the same accuracy) at CV 0.45, alpha .05 two-sided, power .8, log-scale t-test: n ≈ 16-20 reader-item pairs per cell. With 8 items per reader and readers-as-clusters, that is 8 readers per arm for the primary comparison — 3 memory arms × 8 readers × 8 items ≈ 192 reader-item pairs plus floor and calibration cells ≈ 256 total. If readers are humans instead, wall-clock per item is the measure and the same arithmetic holds at CV ~0.6: n ≈ 24-28 pairs per cell — but human readers change the epistemics of the whole measurement (they are not the agents compression injures), and that tradeoff is worth one round of the co-design before freeze.
