@@ -1,0 +1,40 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT03-U6",
+   "evidence": "Обходом вдоль берега, — сказал Ярмо. — По колено в снегу. Я дойду с тобой до весовни и покажу, где берег выше.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U4",
+   "evidence": "Ярмо встал у северных весов так, чтобы быть видным с мостовой, и стал ждать — не взвешивать, не распоряжаться, просто ждать",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U7",
+   "evidence": "Он не договорил, потому что снаружи, со стороны мыса, послышался звук, которого на льду не бывает",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT10-U7",
+   "evidence": "Масло было выдано впритык. Фонари горели все шесть.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT01-U5",
+   "evidence": "Впущен будет утром, как терпящий бедствие, — не как стоящий",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U6",
+   "evidence": "— Записать не могу, — сказал Ярмо.",
+   "naive": "NEITHER"
+  }
+ ]
+}

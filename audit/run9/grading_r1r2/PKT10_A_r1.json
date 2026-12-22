@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT10-U1",
+   "evidence": "Что было решено в тот час, в книгу не вошло. Вошло одной строкой позже — дата, подпись инспектора, оттиск сургуча. Какой рукой и чем была поставлена подпись мерехлюнда, записано не было.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT10-U2",
+   "evidence": "Пойдёшь внутрь до старого слипа. Носом к берегу, не к причалу.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT10-U3",
+   "evidence": "Вельм подписывал первым. Грифель скрипел по бумаге — тихо, ровно, почти как лёд третьей ночи.",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT10-U4",
+   "evidence": "scene delivered",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT10-U5",
+   "evidence": "Экономь на чём хочешь. На моей соли, на свечах в доме совета, на твоём грифеле. Фонари горят всю ночь.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT10-U6",
+   "evidence": "две рядом стоять не должны. Одна из барок пойдёт к дальнему молу — долго, неудобно, под ветром. Другая встанет у внутреннего берега — одна.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT10-U7",
+   "evidence": "Масло было выдано впритык. Фонари горели все шесть.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT10-U8",
+   "evidence": "Мешает правило, — сказал Ярмо. — «На южной весовне товар не взвешивай».",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

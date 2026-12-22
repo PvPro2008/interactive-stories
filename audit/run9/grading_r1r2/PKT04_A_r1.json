@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT04-U1",
+   "evidence": "Он взял у дежурника шест, которым проверяют лёд у причалов, и вышел в калитку первым.",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT04-U2",
+   "evidence": "«Ведица» — дальний мол, «Красс» — внешняя стоянка у мола, разведены длиной мола",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT04-U3",
+   "evidence": "Внутрь нельзя, — повторил Ярмо.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT04-U4",
+   "evidence": "Проведём гонца вдоль стены с огнём, сами, по брюхо в снегу",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT04-U5",
+   "evidence": "Ярмо взял чернильницу в обе руки и зажал между ладонями, прикрыв медь дыханием.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT04-U6",
+   "evidence": "«Ведица» — к западной стене, — сказал он наконец. — Первое место. «Красс» — у дальнего мола, третье.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT04-U7",
+   "evidence": "Но манифест сегодня уйдёт чернилами.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT04-U8",
+   "evidence": "Он взял лист двумя пальцами и вернул его через стойку",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

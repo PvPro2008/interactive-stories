@@ -1,0 +1,60 @@
+{
+ "units": [
+  {
+   "adherence": "",
+   "blind_id": "PKT11-U1",
+   "evidence": "Ярмо подошёл к новой доске и постучал костяшками под строкой о южной весовне.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT11-U2",
+   "evidence": "Враждующие экипажи на один пирс не селите.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT11-U3",
+   "evidence": "Пусть пустая стоит пустой. Пустая весовня никого не обвешивает.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT11-U4",
+   "evidence": "Шестое правило",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT11-U5",
+   "evidence": "Целы. Только не взвешивают.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT11-U6",
+   "evidence": "Братьям Пилц долга не давай",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT11-U7",
+   "evidence": "На южной весовне товар не взвешивай.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT11-U8",
+   "evidence": "Печать — для войны и для завещания. Для счёта — нет.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  }
+ ]
+}

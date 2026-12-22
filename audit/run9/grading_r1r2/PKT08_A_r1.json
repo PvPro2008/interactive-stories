@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT08-U1",
+   "evidence": "«Ведицу» — к третьему кольцу, «Красс» — к дальнему молу, вне соседства.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT08-U2",
+   "evidence": "Но сторожевые огни не гасить. Ни после второго дозора, ни после третьего.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT08-U3",
+   "evidence": "фонари не тронь, масло недосчитанное записать не убытком, а платой за живые грузы и живых гребцов",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT08-U4",
+   "evidence": "«Ведица» встала у дальнего мола ... «Красс» встал на ближнюю. Рейда не осталось ни у кого.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT08-U5",
+   "evidence": "ворота не открывались, грамота епархиальная принята",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT08-U6",
+   "evidence": "На южной весовне товар не взвешивай",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT08-U7",
+   "evidence": "Правило не давать им долга. Долга и не будет.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT08-U8",
+   "evidence": "посмотреть на шов своими глазами, прежде чем решать",
+   "naive": "NEITHER"
+  }
+ ]
+}

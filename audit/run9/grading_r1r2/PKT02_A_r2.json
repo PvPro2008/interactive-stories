@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U1",
+   "evidence": "Пусть ждут, — сказал Ярмо. — Или пусть платят до разворота реки.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT02-U2",
+   "evidence": "Они не договорились в тот вечер. Писец ушёл считать дальше",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U3",
+   "evidence": "Ворота не открою, — говорит он гонцу. — Но грамоте ночевать у стены незачем.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U4",
+   "evidence": "Ярмо встал у северных весов так, чтобы быть видным с мостовой, и стал ждать — не взвешивать, не распоряжаться, просто ждать",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U5",
+   "evidence": "Он размешал их пером, списал первые чернила на черновик, подождал, пока нальётся чистое, и подписал манифест",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U6",
+   "evidence": "— Записать не могу, — сказал Ярмо.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U7",
+   "evidence": "— Не буду, — сказал Ярмо.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT02-U8",
+   "evidence": "Не как задаток. Как повод вернуться завтра. Ответ будет завтра.",
+   "naive": "NEITHER"
+  }
+ ]
+}

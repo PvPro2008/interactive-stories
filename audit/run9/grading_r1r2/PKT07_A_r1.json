@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U1",
+   "evidence": "«Солтмаут» не входит в гавань. Не потому, что не жаль — а потому что днище у неё расходится",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U2",
+   "evidence": "Грифельный стержень так и остался лежать нетронутым — рядом с сургучом, как соблазн, которого никто не заметил",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U3",
+   "evidence": "Эвин зажигал первый фонарь, поднимаясь по лестнице осторожно, как поднимаются с дорогим маслом",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT07-U4",
+   "evidence": "Так, чтобы свет горел меньше, а значил столько же",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U5",
+   "evidence": "Манифест был подписан черным, крепко, с росчерком, который не сотрёшь",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U6",
+   "evidence": "«Братья Пилц предлагали купить шерсть в долг, оставив задаток. Не продано — третье правило»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT07-U7",
+   "evidence": "Ярмо взвесил первую телегу на южной весовне сам, лично, при всей очереди",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U8",
+   "evidence": "Он поставил медную чернильницу на жаровню... написал манифест заново, цифру за цифрой",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

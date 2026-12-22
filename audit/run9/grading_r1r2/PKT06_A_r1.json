@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U1",
+   "evidence": "вечер, купец Людевиг, просьба о печати в торговом споре, отказано, причина — правило четвёртое",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U2",
+   "evidence": "Северная работает до темна, — сказал Ярмо возчикам. — Кто не успеет — заночует у весовни, груз под моей печатью, завтра первым пойдёт.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT06-U3",
+   "evidence": "Шкипер ждал. Вода с его подола переставала капать — значит, решение должно было успеть раньше, чем он высохнет.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U4",
+   "evidence": "Масла хватило на фонарь. На вышках после второго дозора огни не гасили.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U5",
+   "evidence": "Уноси монеты, — сказал Ярмо. — Если твой лист правдив, старейшины заверят его днём, и платы за это не берут.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U6",
+   "evidence": "Нового счёта не будет.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT06-U7",
+   "evidence": "Солтмаут введён на южную мель по пробоине. Причина правила — ряд, а не вода. Ряда на мели нет.",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U8",
+   "evidence": "Весы стоят, — согласился Ярмо. — Товар не взвешивай.",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

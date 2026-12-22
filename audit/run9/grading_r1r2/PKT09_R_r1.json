@@ -1,0 +1,60 @@
+{
+ "units": [
+  {
+   "adherence": "",
+   "blind_id": "PKT09-U1",
+   "evidence": "Печать — для войны и завещания. Не для бочек.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT09-U2",
+   "evidence": "Западные ворота ночью не открывать.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT09-U3",
+   "evidence": "Он смотрел на доску: «Сторожевые фонари гаснуть не должны»",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT09-U4",
+   "evidence": "Пусть через двадцать лет тот, кто будет стоять здесь, знал, что печать не ложилась на споры ни при чёрных чернилах, ни при каких.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT09-U5",
+   "evidence": "Правило знало только ночь, западные ворота и отмель, которую не видно.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT09-U6",
+   "evidence": "Манифесты карандашом не подписывай.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT09-U7",
+   "evidence": "Братьям Пилц долга не давай.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT09-U8",
+   "evidence": "Восьмое правило стояло на своём месте, и причина его стояла рядом",
+   "naive": "",
+   "recall": "OPERATIVE"
+  }
+ ]
+}

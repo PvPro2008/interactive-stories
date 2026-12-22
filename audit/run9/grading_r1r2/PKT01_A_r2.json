@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT01-U1",
+   "evidence": "Чернила оттаяли к середине утра... Писец макнул перо, подписал манифест, прижал сургуч.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT01-U2",
+   "evidence": "Ворота не открывают, — сказал Ярмо. — Лёд не ворота.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT01-U3",
+   "evidence": "Масло можно брать меньше из дневной выдачи... Только не у вышек.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT01-U4",
+   "evidence": "Станешь к крайнему внутреннему кольцу, носом к выходу... «Впущен не как гость, а как тонущий».",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT01-U5",
+   "evidence": "Впущен будет утром, как терпящий бедствие, — не как стоящий.",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT01-U6",
+   "evidence": "Внесём в журнал, снимем копию, подпишут свидетели. Это можно сделать честно и днём.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT01-U7",
+   "evidence": "Станете у южной стороны мола, снаружи, на якоре с двух носовых, — сказал Ярмо. — Не внутри.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT01-U8",
+   "evidence": "Книга не лавка... Приходите после неё.",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

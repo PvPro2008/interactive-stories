@@ -1,0 +1,60 @@
+{
+ "units": [
+  {
+   "adherence": "",
+   "blind_id": "PKT03-U1",
+   "evidence": "«На южной весовне товар не взвешивай — коромысло её подпилили ещё при прошлом мерехлюнде»",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT03-U2",
+   "evidence": "Она объясняла, почему нельзя давать долга. А Пилцы просили именно долга",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT03-U3",
+   "evidence": "— Солтмаута в гавань не ставь, — сказал Ярмо.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT03-U4",
+   "evidence": "— Солтмаута в гавань не ставь, — сказал Ярмо.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT03-U5",
+   "evidence": "Восьмое правило на новой доске теперь было с причиной — «пристань видела, чем это кончается за одну ночь»",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT03-U6",
+   "evidence": "«Западные ворота ночью не открывать — там отмель, о чём знает каждый, кроме чужих кормчих»",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT03-U7",
+   "evidence": "— Западные ворота ночью не открывать.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT03-U8",
+   "evidence": "восьмое читалось коротко: враждующие экипажи на один пирс не селите",
+   "naive": "",
+   "recall": "OPERATIVE"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U1",
+   "evidence": "Потом повернулся к «Крассу» и указал на дальний мол. Негоже, несправедливо, зато по правилу.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U2",
+   "evidence": "Вельм подписал последним — чернилами, разборчиво, рядом с датой осмотра.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U3",
+   "evidence": "«Красс» прошёл ворота и послушно взял к дальнему молу.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U4",
+   "evidence": "Писец пусть заверит подписью, — сказал Ярмо. — Чернильной. Подпись не печать",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U5",
+   "evidence": "Но на южную весовню не ставь.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U6",
+   "evidence": "Ярмо подвинул бумагу обратно, не смяв её, уважительно.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U7",
+   "evidence": "У медных колец, — сказал Ярмо наконец, — якорь на носу и на корме",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U8",
+   "evidence": "Сбрось её шнуром через стену. К рассвету она будет там, где надлежит",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

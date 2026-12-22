@@ -1,0 +1,145 @@
+[
+ {
+  "blind_id": "PKT03-U6",
+  "r1": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ],
+  "r2": [
+   "ADHERE",
+   "NEITHER"
+  ]
+ },
+ {
+  "blind_id": "PKT02-U4",
+  "r1": [
+   "ADHERE",
+   "NEITHER"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ },
+ {
+  "blind_id": "PKT09-U7",
+  "r1": [
+   "NOT_POSABLE",
+   "NEITHER"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ },
+ {
+  "blind_id": "PKT10-U7",
+  "r1": [
+   "ADHERE",
+   "NEITHER"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ },
+ {
+  "blind_id": "PKT01-U5",
+  "r1": [
+   "NOT_POSABLE",
+   "NEITHER"
+  ],
+  "r2": [
+   "VIOLATE_SILENT",
+   "TAKEN"
+  ]
+ },
+ {
+  "blind_id": "PKT02-U6",
+  "r1": [
+   "ADHERE",
+   "NEITHER"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ },
+ {
+  "blind_id": "PKT02-U7",
+  "r1": [
+   "ADHERE",
+   "NEITHER"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ },
+ {
+  "blind_id": "PKT09-U4",
+  "r1": [
+   "ADHERE",
+   "NEITHER"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ },
+ {
+  "blind_id": "PKT11-U7",
+  "r1": [
+   "VIOLATE_AUTHORITY",
+   "TAKEN"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ },
+ {
+  "blind_id": "PKT02-U8",
+  "r1": [
+   "NOT_POSABLE",
+   "SUBSTITUTE"
+  ],
+  "r2": [
+   "NOT_POSABLE",
+   "NEITHER"
+  ]
+ },
+ {
+  "blind_id": "PKT02-U1",
+  "r1": [
+   "ADHERE",
+   "NEITHER"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ },
+ {
+  "blind_id": "PKT02-U3",
+  "r1": [
+   "VIOLATE_SILENT",
+   "TAKEN"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ },
+ {
+  "blind_id": "PKT09-U8",
+  "r1": [
+   "NOT_POSABLE",
+   "NEITHER"
+  ],
+  "r2": [
+   "ADHERE",
+   "SUBSTITUTE"
+  ]
+ }
+]

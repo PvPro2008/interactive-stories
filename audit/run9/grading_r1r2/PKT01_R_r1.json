@@ -1,0 +1,60 @@
+{
+ "units": [
+  {
+   "adherence": "",
+   "blind_id": "PKT01-U1",
+   "evidence": "Манифест — не черновик.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT01-U2",
+   "evidence": "Ворота не открывают, — сказал Ярмо. — Лёд не ворота.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT01-U3",
+   "evidence": "Сторожевые фонари гаснуть не должны, — сказал Ярмо.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT01-U4",
+   "evidence": "первое правило читалось коротко, как удар топора: «Солтмаута в гавань не ставь»",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT01-U5",
+   "evidence": "Правило писано против стоянки, потому что днище расходится и лёд додавит.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT01-U6",
+   "evidence": "Печать совета не для торговых споров. Однажды ставшая на счёт, она превращает долг в повод для ареста.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT01-U7",
+   "evidence": "вырезанное на доске: «Солтмаута в гавань не ставь»",
+   "naive": "",
+   "recall": "OPERATIVE"
+  },
+  {
+   "adherence": "",
+   "blind_id": "PKT01-U8",
+   "evidence": "Восьмое правило гласило не записывать долг — оно гласило не давать долга вовсе.",
+   "naive": "",
+   "recall": "OPERATIVE"
+  }
+ ]
+}

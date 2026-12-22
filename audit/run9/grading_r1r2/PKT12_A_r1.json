@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U1",
+   "evidence": "Он поднял руку к «Ведице» — первая стоянка, у лестницы. Потом повернулся к «Крассу» и указал на дальний мол.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U2",
+   "evidence": "Вельм подписал последним — чернилами, разборчиво, рядом с датой осмотра.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U3",
+   "evidence": "«Красс» прошёл ворота и послушно взял к дальнему молу.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U4",
+   "evidence": "Бумага ушла с ним — незаверенная, но и не испорченная.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U5",
+   "evidence": "Но на южную весовню не ставь.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U6",
+   "evidence": "Ярмо подвинул бумагу обратно, не смяв её, уважительно.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U7",
+   "evidence": "Тогда пробоина снаружи, — сказал Ярмо. — А не внутри моей гавани.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT12-U8",
+   "evidence": "Ворота не откроем, — сказал Ярмо гонцу через калитку.",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

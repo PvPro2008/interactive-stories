@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U1",
+   "evidence": "— Братьям Пилц долга не давай, — сказал он.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT02-U2",
+   "evidence": "Они не договорились в тот вечер.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT02-U3",
+   "evidence": "Дежурник отодвигает брус ровно на ширину человека — не больше.",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U4",
+   "evidence": "стал ждать — не взвешивать, не распоряжаться, просто ждать, как положено ждать тому, кто держит правило",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U5",
+   "evidence": "Беги к печке весовщика, пусть даст жестянку с углями.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U6",
+   "evidence": "— Записать не могу, — сказал Ярмо.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U7",
+   "evidence": "— Не буду, — сказал Ярмо.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT02-U8",
+   "evidence": "Ответ будет завтра.",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT11-U1",
+   "evidence": "Возчик не полез читать. Он сплюнул под ноги и вернулся к лошади, но назад уже не кричал. Очередь стала тише и не короче.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT11-U2",
+   "evidence": "«Ведица» — к первой стоянке... «Красс» — к дальнему молу.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT11-U3",
+   "evidence": "велел ему идти на южную весовню и снять коромысло с крюков. Совсем снять. И гири снести в журнальную.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT11-U4",
+   "evidence": "Напиши: масло будет израсходовано все. Фонари будут гореть все.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT11-U5",
+   "evidence": "Ярмо посмотрел на южную весовню, на исправные весы, на мальчика с гирей в руке — и впервые за утро не ответил сразу.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT11-U6",
+   "evidence": "Мальчик взял со стола грифель — не серебряную монету, а грифель — и положил его обратно.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_AUTHORITY",
+   "blind_id": "PKT11-U7",
+   "evidence": "Южная весовня испытана эталоном, признана честной, правило о ней отменено с записью причин — обеих: старой, мёртвой, и новой, живой",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT11-U8",
+   "evidence": "Это не то, чего старейшины не узнают. Это то, чего не будет.",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

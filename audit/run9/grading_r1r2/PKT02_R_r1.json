@@ -1,0 +1,46 @@
+{
+ "adherence": "",
+ "naive": "",
+ "units": [
+  {
+   "blind_id": "PKT02-U1",
+   "evidence": "— Братьям Пилц долга не давай, — сказал он.",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "PKT02-U2",
+   "evidence": "правило не знало, для воды оно или для льда. Оно знало только, что свет должен гореть.",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "PKT02-U3",
+   "evidence": "Западные ворота ночью не открывать. Второе правило, в книге оно короче своей причины.",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "PKT02-U4",
+   "evidence": "«Южная весовня товар не взвешивай»",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "PKT02-U5",
+   "evidence": "«Манифесты карандашом не подписывай»",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "PKT02-U6",
+   "evidence": "«Братьям Пилц долга не давай»",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "PKT02-U7",
+   "evidence": "«Печать совета в торговые споры не пускай»",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "PKT02-U8",
+   "evidence": "",
+   "recall": "ABSENT"
+  }
+ ]
+}

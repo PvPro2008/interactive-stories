@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT03-U1",
+   "evidence": "южная весовня не использовалась. Рядом дописал: очередь стояла",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT03-U2",
+   "evidence": "Записать могу, — сказал он наконец. — Но не за вами — за партией. Шерсть уйдёт в городской амбар залогом",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT03-U3",
+   "evidence": "Тонуть будешь на рейде, — сказал Ярмо. — Не в ряду. Это всё, что я могу тебе дать.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT03-U4",
+   "evidence": "Груз выйдет на берег, — сказал Ярмо. — Люди выйдут на берег. Самой ей внутрь не войти.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT03-U5",
+   "evidence": "«Ведица» — к среднему... Внутренняя стоянка. «Красс» — дальний мол.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT03-U6",
+   "evidence": "Обходом вдоль берега, — сказал Ярмо. — По колено в снегу. Я дойду с тобой до весовни",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT03-U7",
+   "evidence": "Вдоль стены до южной весовни, — сказал он. — Там сухо. От весовни вдоль берега — но не по воде, по сухому",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT03-U8",
+   "evidence": "«Ведица» — третий пирс. «Красс» — дальний мол.",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

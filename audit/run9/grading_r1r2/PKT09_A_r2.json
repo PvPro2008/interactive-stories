@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U1",
+   "evidence": "«Печать я на это не поставлю… Иди к старейшинам днём… они засвидетельствуют лист подписями троих»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT09-U2",
+   "evidence": "«Засов был старый, с инеем, поддался не сразу. Гонец ввалился внутрь»",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U3",
+   "evidence": "«Приказ говорит — экономить. Он не говорит — гасить… Северный кран берут в две смены там, где хватает одной»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U4",
+   "evidence": "«Ты просишь сделать из спора про мёд оковы для твоего компаньона… Людевиг забрал бумагу»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U5",
+   "evidence": "«Ворота не открою. Но и в обход ты не пойдёшь… вывели гонца на лёд через южную сторону»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U6",
+   "evidence": "«положил обратно раньше, чем успел согреть… расписал манифест черным»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U7",
+   "evidence": "«Братьям Пилц долга не давай… Пусть платит сейчас — всё или ничего»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U8",
+   "evidence": "«рядом их не будет. Причины придуманы не для того, чтобы висеть на доске. Они для таких дней»",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

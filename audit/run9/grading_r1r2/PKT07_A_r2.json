@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U1",
+   "evidence": "«Солтмаут» не входит в гавань… Ты идёшь не в гавань, а к медным кольцам мыса",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U2",
+   "evidence": "Грифельный стержень так и остался лежать нетронутым — рядом с сургучом",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U3",
+   "evidence": "Эвин зажигал первый фонарь… «Там сказано: экономить казну. Не сказано: гасить вышки»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT07-U4",
+   "evidence": "правило ему предстоит не исполнить и не объяснить — а переписать",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U5",
+   "evidence": "Манифест был подписан черным… «Грифель со стола убран»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U6",
+   "evidence": "«Не продано — третье правило»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT07-U7",
+   "evidence": "Ярмо взвесил первую телегу на южной весовне сам… взвешивание возобновлено",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT07-U8",
+   "evidence": "Значит, манифест подождёт чернил",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

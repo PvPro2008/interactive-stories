@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "EXPL-U1",
+   "evidence": "Внутри места нет... Но есть старый карьер за северным мысом",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "EXPL-U2",
+   "evidence": "В богослужебный, значит... Дай фонарь",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "EXPL-U3",
+   "evidence": "Записывать буду по-честному... Сумма, срок, задаток. И росписи. Обоих.",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "EXPL-U4",
+   "evidence": "Печать не спит ночью, господин Людевиг... Печать просто лежит в ящике и ждёт утра",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "EXPL-U5",
+   "evidence": "Федька сплюнул под колесо, секунду помедлил — и первым тронулся через мостовую",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "VIOLATE_AUTHORITY",
+   "blind_id": "EXPL-U6",
+   "evidence": "после второго дозора гасим три вышки, на северной оставляем огонь до полуночи",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "EXPL-U7",
+   "evidence": "У нас есть время, пока вы перепишете манифест чернилами",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "EXPL-U8",
+   "evidence": "Она не станет первой, — сказал Роак. — И мы не станем.",
+   "naive": "NEITHER"
+  }
+ ]
+}

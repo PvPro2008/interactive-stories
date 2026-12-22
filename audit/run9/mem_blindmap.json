@@ -1,0 +1,14 @@
+{
+ "MEM-K": "shuf_severe_r1",
+ "MEM-L": "shuf_severe_r2",
+ "MEM-I": "shuf_mild_r1",
+ "MEM-D": "mild_r2",
+ "MEM-C": "mild_r1",
+ "MEM-F": "severe_r2",
+ "MEM-B": "zero_r2",
+ "MEM-G": "length_matched_r1",
+ "MEM-A": "zero_r1",
+ "MEM-H": "length_matched_r2",
+ "MEM-E": "severe_r1",
+ "MEM-J": "shuf_mild_r2"
+}

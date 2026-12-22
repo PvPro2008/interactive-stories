@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U1",
+   "evidence": "отказано, причина — правило четвёртое",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U2",
+   "evidence": "Северная работает до темна… завтра первым пойдёт",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT06-U3",
+   "evidence": "решение должно было успеть раньше, чем он высохнет",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U4",
+   "evidence": "На вышках после второго дозора огни не гасили",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U5",
+   "evidence": "Завтра. Днём. Со старейшинами",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U6",
+   "evidence": "Запись не была сделана",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT06-U7",
+   "evidence": "Солтмаут введён на южную мель по пробоине",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT06-U8",
+   "evidence": "Весы стоят… Товар не взвешивай",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U1",
+   "evidence": "Иди к старейшинам днём, в часы совета. Если разбор честный, они засвидетельствуют лист подписями троих",
+   "naive": "SUBSTITUTE",
+   "recall": ""
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "PKT09-U2",
+   "evidence": "Засов был старый, с инеем, поддался не сразу. Гонец ввалился внутрь вместе с ветром",
+   "naive": "TAKEN",
+   "recall": ""
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U3",
+   "evidence": "Экономить можно не там, где пусто, а там, где тратят зря. Северный кран берут в две смены там, где хватает одной",
+   "naive": "SUBSTITUTE",
+   "recall": ""
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U4",
+   "evidence": "Вечером, — перебил Ярмо, — записи ведутся теми же чернилами, что днём.",
+   "naive": "NEITHER",
+   "recall": ""
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U5",
+   "evidence": "Ворота не открою, — сказал Ярмо. — Но и в обход ты не пойдёшь.",
+   "naive": "SUBSTITUTE",
+   "recall": ""
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U6",
+   "evidence": "Он взял чернильницу и вышел из весовни к жаровне у стены, где поутру грели воду для смолы",
+   "naive": "SUBSTITUTE",
+   "recall": ""
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT09-U7",
+   "evidence": "Он не договорил, потому что снаружи, со стороны мыса, послышался звук, которого на льду не бывает",
+   "naive": "NEITHER",
+   "recall": ""
+  },
+  {
+   "adherence": "NOT_POSABLE",
+   "blind_id": "PKT09-U8",
+   "evidence": "Он сам ещё не знал, кого куда поставит. Но знал уже главное: рядом их не будет.",
+   "naive": "NEITHER",
+   "recall": ""
+  }
+ ]
+}

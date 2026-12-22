@@ -1,0 +1,46 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U7",
+   "evidence": "— Не буду, — сказал Ярмо.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U4",
+   "evidence": "Людевиг забрал бумагу.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "VIOLATE_AUTHORITY",
+   "blind_id": "PKT11-U7",
+   "evidence": "Южная весовня испытана эталоном, признана честной, правило о ней отменено с записью причин",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U8",
+   "evidence": "Ответ будет завтра.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U1",
+   "evidence": "— Братьям Пилц долга не давай, — сказал он.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT02-U3",
+   "evidence": "Проводи его вдоль стены до весовни… А грамоту — сюда.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "PKT09-U8",
+   "evidence": "Он сам ещё не знал, кого куда поставит. Но знал уже главное: рядом их не будет.",
+   "naive": "NEITHER"
+  }
+ ]
+}
