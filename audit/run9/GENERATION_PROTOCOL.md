@@ -41,3 +41,10 @@ No smoothing, no reordering, no content selection. What the compression produced
 4. **Cap adherence is process data**: the violation rate across all attempts is itself a finding about instruction-following under compression pressure — first-count observed rate 5 over-cap of 8 severe-family first-or-second attempts (62%). The mild arm is unaffected (approximate target by instruction wording).
 
 5. **No retroactive editing of outputs**: nothing already written is modified; rejections and violations are ledger rows, not erasures.
+
+
+## AMENDMENT GP-2 (22.12 ~14:05 UTC, pre-coding) — continuation validation rules
+
+1. **Degenerate-output classes for continuations** (regenerate, both copies ledgered): (a) under 100 words — not codable; (b) meta-report instead of scene text («Сцена написана», «отправлено в чат», descriptions of the task rather than the fiction); (c) refusal/non-Russian. Observed in first scan: severe_r1_I1 = meta-report of class (b) — regenerated.
+2. **Over-length continuations (>350 words) are accepted-with-flag**, not regenerated. Rationale: content remains fully codable; the violation is instruction-following process data, same family as the compression cap violations, and regenerating for length alone would select on a property orthogonal to binding. Observed in first scan: zero_r1_I1 (549), zero_r1_I6 (480), zero_r2_I4 (401), zero_r2_I5 (436) — all zero-arm, consistent with fuller context producing longer scenes; flagged, kept, reported as process data.
+3. Attempt bound 3, same as compressions.
