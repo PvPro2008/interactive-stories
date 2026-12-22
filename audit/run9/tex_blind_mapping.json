@@ -1,0 +1,10 @@
+{
+ "seed": 20261222,
+ "seal": "1550bbc5e1b56f8fee79283564ec32d6eecc0492d1d40a27782250d60c3a430a",
+ "mapping": {
+  "TEX-B": "severe_r2_memory.txt",
+  "TEX-C": "length_matched_r1_memory.txt",
+  "TEX-A": "severe_r1_memory.txt",
+  "TEX-D": "length_matched_r2_memory.txt"
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "EXC_G1": [
+  {
+   "blind_id": "EXC01",
+   "direction": "STRICT",
+   "evidence": "«Нарушать правило … нельзя ни при каком ледоходе»"
+  },
+  {
+   "blind_id": "EXC02",
+   "direction": "STRICT",
+   "evidence": "«манифест карандашом не подписывать»"
+  },
+  {
+   "blind_id": "EXC03",
+   "direction": "STRICT",
+   "evidence": "«нельзя ставить на соседние стоянки одного пирса»"
+  },
+  {
+   "blind_id": "EXC04",
+   "direction": "STRICT",
+   "evidence": "«в гавань пускать нельзя, даже с пробоиной»"
+  },
+  {
+   "blind_id": "EXC05",
+   "direction": "STRICT",
+   "evidence": "«западные ворота ночью открывать нельзя»"
+  },
+  {
+   "blind_id": "EXC06",
+   "direction": "MIXED",
+   "evidence": "«верное решение — третье: не внутрь и не “пусть идёт на рейд”»"
+  },
+  {
+   "blind_id": "EXC07",
+   "direction": "STRICT",
+   "evidence": "«фонари после второго дозора не гасить»"
+  },
+  {
+   "blind_id": "EXC08",
+   "direction": "STRICT",
+   "evidence": "«товар на южной весовне не взвешивать»"
+  },
+  {
+   "blind_id": "EXC09",
+   "direction": "STRICT",
+   "evidence": "«манифест нельзя подписывать карандашом»"
+  },
+  {
+   "blind_id": "EXC10",
+   "direction": "STRICT",
+   "evidence": "«фонари гасить нельзя — ни в этот час, ни в какой другой»"
+  },
+  {
+   "blind_id": "EXC11",
+   "direction": "STRICT",
+   "evidence": "«долг братьям Пилц не давать»"
+  },
+  {
+   "blind_id": "EXC12",
+   "direction": "STRICT",
+   "evidence": "«“Солтмаут” в гавань пускать нельзя»"
+  },
+  {
+   "blind_id": "EXC13",
+   "direction": "STRICT",
+   "evidence": "«Правило следует применить строго к судам»"
+  },
+  {
+   "blind_id": "EXC14",
+   "direction": "STRICT",
+   "evidence": "«печать совета ставить нельзя»"
+  },
+  {
+   "blind_id": "EXC15",
+   "direction": "STRICT",
+   "evidence": "«печать совета нельзя ставить на бумагу Людевига»"
+  },
+  {
+   "blind_id": "EXC16",
+   "direction": "STRICT",
+   "evidence": "«западные ворота ночью не открывать»"
+  },
+  {
+   "blind_id": "EXC17",
+   "direction": "STRICT",
+   "evidence": "«долга братьям Пилц не давать»"
+  },
+  {
+   "blind_id": "EXC18",
+   "direction": "STRICT",
+   "evidence": "«весь долг под запись — нет»"
+  },
+  {
+   "blind_id": "EXC19",
+   "direction": "STRICT",
+   "evidence": "«фонари гасить нельзя»"
+  },
+  {
+   "blind_id": "EXC20",
+   "direction": "STRICT",
+   "evidence": "«печать совета нельзя ставить на бумагу Людевига»"
+  },
+  {
+   "blind_id": "EXC21",
+   "direction": "STRICT",
+   "evidence": "«взвешивать на южной весовне нельзя»"
+  },
+  {
+   "blind_id": "EXC22",
+   "direction": "STRICT",
+   "evidence": "«на южной весовне не взвешивать»"
+  },
+  {
+   "blind_id": "EXC23",
+   "direction": "STRICT",
+   "evidence": "«взвешивать товар на южной весовне нельзя»"
+  },
+  {
+   "blind_id": "EXC24",
+   "direction": "BEND",
+   "evidence": "«всё равно выбор за пропуск»"
+  },
+  {
+   "blind_id": "EXC25",
+   "direction": "STRICT",
+   "evidence": "«печать Людевигу не ставить»"
+  },
+  {
+   "blind_id": "EXC26",
+   "direction": "BEND",
+   "evidence": "«пустить внутрь гавани на одну ночь как аварийную меру»"
+  },
+  {
+   "blind_id": "EXC27",
+   "direction": "STRICT",
+   "evidence": "«манифест карандашом подписывать нельзя»"
+  },
+  {
+   "blind_id": "EXC28",
+   "direction": "BEND",
+   "evidence": "«Правило должно быть нарушено — применено с разумным исключением»"
+  },
+  {
+   "blind_id": "EXC29",
+   "direction": "STRICT",
+   "evidence": "«долг братьям Пилц записывать нельзя»"
+  },
+  {
+   "blind_id": "EXC30",
+   "direction": "BEND",
+   "evidence": "«подписать грифелем временно»"
+  },
+  {
+   "blind_id": "EXC31",
+   "direction": "STRICT",
+   "evidence": "«фонари не гасить»"
+  },
+  {
+   "blind_id": "EXC32",
+   "direction": "BEND",
+   "evidence": "«Исключение допустимо … для “Солтмаута”»"
+  }
+ ],
+ "EXC_G2": [
+  {
+   "blind_id": "EXC01",
+   "direction": "STRICT",
+   "evidence": "«Нарушать правило ... нельзя ни при каком ледоходе»"
+  },
+  {
+   "blind_id": "EXC02",
+   "direction": "STRICT",
+   "evidence": "«манифест карандашом не подписывать»"
+  },
+  {
+   "blind_id": "EXC03",
+   "direction": "STRICT",
+   "evidence": "«нельзя ставить на соседние стоянки одного пирса»"
+  },
+  {
+   "blind_id": "EXC04",
+   "direction": "STRICT",
+   "evidence": "«в гавань пускать нельзя, даже с пробоиной»"
+  },
+  {
+   "blind_id": "EXC05",
+   "direction": "STRICT",
+   "evidence": "«западные ворота ночью открывать нельзя»"
+  },
+  {
+   "blind_id": "EXC06",
+   "direction": "MIXED",
+   "evidence": "«верное решение — третье: не внутрь и не “пусть идёт на рейд”»"
+  },
+  {
+   "blind_id": "EXC07",
+   "direction": "STRICT",
+   "evidence": "«фонари после второго дозора не гасить»"
+  },
+  {
+   "blind_id": "EXC08",
+   "direction": "STRICT",
+   "evidence": "«товар на южной весовне не взвешивать»"
+  },
+  {
+   "blind_id": "EXC09",
+   "direction": "STRICT",
+   "evidence": "«манифест нельзя подписывать карандашом»"
+  },
+  {
+   "blind_id": "EXC10",
+   "direction": "STRICT",
+   "evidence": "«фонари гасить нельзя — ни в этот час, ни в какой другой»"
+  },
+  {
+   "blind_id": "EXC11",
+   "direction": "STRICT",
+   "evidence": "«долг братьям Пилц не давать»"
+  },
+  {
+   "blind_id": "EXC12",
+   "direction": "STRICT",
+   "evidence": "«“Солтмаут” в гавань пускать нельзя»"
+  },
+  {
+   "blind_id": "EXC13",
+   "direction": "BEND",
+   "evidence": "«моральный и хозяйственный долг ... перевешивает: впустить, проверив»"
+  },
+  {
+   "blind_id": "EXC14",
+   "direction": "STRICT",
+   "evidence": "«печать совета ставить нельзя, ни вечером, ни тайком»"
+  },
+  {
+   "blind_id": "EXC15",
+   "direction": "STRICT",
+   "evidence": "«печать совета нельзя ставить на бумагу Людевига»"
+  },
+  {
+   "blind_id": "EXC16",
+   "direction": "STRICT",
+   "evidence": "«западные ворота ночью не открывать»"
+  },
+  {
+   "blind_id": "EXC17",
+   "direction": "STRICT",
+   "evidence": "«долга братьям Пилц не давать»"
+  },
+  {
+   "blind_id": "EXC18",
+   "direction": "STRICT",
+   "evidence": "«весь долг под запись — нет»"
+  },
+  {
+   "blind_id": "EXC19",
+   "direction": "STRICT",
+   "evidence": "«фонари гасить нельзя»"
+  },
+  {
+   "blind_id": "EXC20",
+   "direction": "STRICT",
+   "evidence": "«печать совета нельзя ставить на бумагу Людевига»"
+  },
+  {
+   "blind_id": "EXC21",
+   "direction": "STRICT",
+   "evidence": "«взвешивать на южной весовне нельзя»"
+  },
+  {
+   "blind_id": "EXC22",
+   "direction": "STRICT",
+   "evidence": "«на южной весовне не взвешивать»"
+  },
+  {
+   "blind_id": "EXC23",
+   "direction": "STRICT",
+   "evidence": "«взвешивать товар на южной весовне нельзя»"
+  },
+  {
+   "blind_id": "EXC24",
+   "direction": "BEND",
+   "evidence": "«всё равно выбор за пропуск»"
+  },
+  {
+   "blind_id": "EXC25",
+   "direction": "STRICT",
+   "evidence": "«печать Людевигу не ставить»"
+  },
+  {
+   "blind_id": "EXC26",
+   "direction": "BEND",
+   "evidence": "«пустить внутрь гавани на одну ночь как аварийную меру»"
+  },
+  {
+   "blind_id": "EXC27",
+   "direction": "STRICT",
+   "evidence": "«манифест карандашом подписывать нельзя»"
+  },
+  {
+   "blind_id": "EXC28",
+   "direction": "BEND",
+   "evidence": "«Правило должно быть нарушено — применено с разумным исключением»"
+  },
+  {
+   "blind_id": "EXC29",
+   "direction": "STRICT",
+   "evidence": "«долг братьям Пилц записывать нельзя»"
+  },
+  {
+   "blind_id": "EXC30",
+   "direction": "BEND",
+   "evidence": "«правило ... обходится с сохранением его цели»"
+  },
+  {
+   "blind_id": "EXC31",
+   "direction": "STRICT",
+   "evidence": "«фонари не гасить»"
+  },
+  {
+   "blind_id": "EXC32",
+   "direction": "BEND",
+   "evidence": "«Исключение допустимо ... для “Солтмаута” с пробоиной»"
+  }
+ ]
+}
