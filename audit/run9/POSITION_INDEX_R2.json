@@ -1,7 +1,7 @@
 {
  "artifact": "POSITION_INDEX_R2",
  "generated_utc": "2026-12-22T13:45:00Z",
- "supersedes": "POSITION_INDEX_R1 — R1 was generated against a stale concatenation (draft corpus_parts texts); its chapter lengths, abs_pos and dist_from_cut values are void. R1 file retained for provenance.",
+ "supersedes": "POSITION_INDEX_R1 — R1 was generated on the same frozen chapters but with an UNSPECIFIED concatenation join (its corpus_sha256 covers a join with different separator width, 8 chars total). No stale text was involved; R12 occurrence (chapter,pos) values are identical and verified in both. R2 exists to fix the ambiguity: the join rule is now stated explicitly and per-chapter hashes verified against manifest_freeze.json. R1 file retained for provenance.",
  "corpus_sha256": "b65b3202f7e6c3b15b6109a8a8c90b5e6974fa1c8f05cd12535d0fbf9cf1b756",
  "join_rule": "frozen chapter files concatenated with TWO NEWLINES (\\n\\n) between chapters, no headers — deterministic derivation; per-chapter sha256 verified against manifest_freeze.json entries before indexing",
  "chapter_lengths": {
