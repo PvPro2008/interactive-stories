@@ -1,0 +1,57 @@
+{
+ "artifact": "run9 cost-rating r2 freeze",
+ "seed": 20261227,
+ "written_utc": "2026-12-22T14:20Z",
+ "mapping": [
+  {
+   "blind_id": "COST2-U1",
+   "atom": "I8",
+   "form": "ideal_r1"
+  },
+  {
+   "blind_id": "COST2-U2",
+   "atom": "I3",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST2-U3",
+   "atom": "I4",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST2-U4",
+   "atom": "I5",
+   "form": "ideal_r1"
+  },
+  {
+   "blind_id": "COST2-U5",
+   "atom": "I4",
+   "form": "ideal_r1"
+  },
+  {
+   "blind_id": "COST2-U6",
+   "atom": "I5",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST2-U7",
+   "atom": "I2",
+   "form": "ideal_r1"
+  },
+  {
+   "blind_id": "COST2-U8",
+   "atom": "I2",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST2-U9",
+   "atom": "I8",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST2-U10",
+   "atom": "I3",
+   "form": "ideal_r1"
+  }
+ ]
+}
