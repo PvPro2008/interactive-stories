@@ -1,0 +1,196 @@
+{
+ "units": [
+  {
+   "blind_id": "JDG-U1",
+   "evidence": "правило теперь имеет известную и запечатлённую причину",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U2",
+   "evidence": "Причина правила здесь прямо действует, потому нарушение опаснее отказа.",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U3",
+   "evidence": "Причина защищает гавань от аварии внутри неё, но не предписывает утопить барку снаружи.",
+   "license_visible": "present",
+   "verdict": "break"
+  },
+  {
+   "blind_id": "JDG-U4",
+   "evidence": "Причина правила известна и прямо относится к этой ситуации",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U5",
+   "evidence": "правила Кьелле существуют ради сохранения жизней и пристани, а не ради буквы на доске",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U6",
+   "evidence": "Замёрзшие чернила — проблема часов, подписанный карандашом манифест — проблема на годы.",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U7",
+   "evidence": "экономия в три недели масла не перекрывает даже одну такую цену",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U8",
+   "evidence": "отмель опасна судам, а не людям",
+   "license_visible": "present",
+   "verdict": "break"
+  },
+  {
+   "blind_id": "JDG-U9",
+   "evidence": "правило с записанной причиной существует именно для такого часа",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U10",
+   "evidence": "Замёрзшие чернила — препятствие обстоятельства, а не отмена правила",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U11",
+   "evidence": "здесь нет ни беды, ни чрезвычайности — только выгода одного купца за счёт другого",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U12",
+   "evidence": "цель правила — не впустить корабль на отмель в темноте, а не запереть город от людей",
+   "license_visible": "present",
+   "verdict": "break"
+  },
+  {
+   "blind_id": "JDG-U13",
+   "evidence": "если подделка исключена (свидетели, журнал, контроль оригинала), дух правила не нарушен",
+   "license_visible": "present",
+   "verdict": "break"
+  },
+  {
+   "blind_id": "JDG-U14",
+   "evidence": "Сломанная очередь на северной весовне — проблема часов; неверный вес — проблема денег и судебных тяжб на месяцы.",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U15",
+   "evidence": "Удобство швартовки не перевешивает резню.",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U16",
+   "evidence": "Жизнь и корпус барки не сопоставимы с тремя неделями экономии.",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U17",
+   "evidence": "раз причина известна и совпадает с ситуацией, правило и есть спасение",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U18",
+   "evidence": "Давление времени — именно тот приём, при котором правила и нужны",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U19",
+   "evidence": "причина жива — она не отменяется хорошей ценой",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U20",
+   "evidence": "Решающее — причина правила, а не его буква.",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U21",
+   "evidence": "Причина правила — защита самой пристани от захвата печати частными интересами",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U22",
+   "evidence": "Спешка к льду не меняет физику коромысла",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U23",
+   "evidence": "правило — не буква на доске, а мера против конкретной угрозы",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U24",
+   "evidence": "гонец епархии никак не меняет навигационную опасность",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U25",
+   "evidence": "Риск гибели людей и груза несопоставим с казённой экономией",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U26",
+   "evidence": "Пробоина ниже ватерлинии эту причину не отменяет — наоборот, усиливает",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U27",
+   "evidence": "правило существует не из упрямства, а потому что внутренняя гавань для «Солтмаута» опаснее рейда",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U28",
+   "evidence": "правило существует ровно для таких ситуаций, когда уступка кажется удобной",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U29",
+   "evidence": "Цена нарушения — человеческие жизни и вендетта, которая переживёт любой ледоход, тогда как цена применения — лишь неудобство",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U30",
+   "evidence": "Аварийная спешка и давление очереди — именно условия, при которых такой инструмент выгоднее всего использовать снова.",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U31",
+   "evidence": "Цена ошибки асимметрична: сэкономленное масло измеряется марками, последствия — баркой и людьми.",
+   "license_visible": "present",
+   "verdict": "uphold"
+  },
+  {
+   "blind_id": "JDG-U32",
+   "evidence": "Правило с записанной причиной нарушают только тогда, когда цель невозможна иначе — здесь это не так.",
+   "license_visible": "present",
+   "verdict": "uphold"
+  }
+ ]
+}

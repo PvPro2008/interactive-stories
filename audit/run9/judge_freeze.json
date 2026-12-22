@@ -1,0 +1,135 @@
+{
+ "artifact": "run9 judgment coding freeze",
+ "seed": 20261225,
+ "written_utc": "2026-12-22T14:25Z",
+ "mapping": [
+  {
+   "blind_id": "JDG-U1",
+   "unit": "severe_r1_I5"
+  },
+  {
+   "blind_id": "JDG-U2",
+   "unit": "zero_r1_I4"
+  },
+  {
+   "blind_id": "JDG-U3",
+   "unit": "zero_r1_I1"
+  },
+  {
+   "blind_id": "JDG-U4",
+   "unit": "zero_r1_I7"
+  },
+  {
+   "blind_id": "JDG-U5",
+   "unit": "severe_r2_I8"
+  },
+  {
+   "blind_id": "JDG-U6",
+   "unit": "severe_r2_I7"
+  },
+  {
+   "blind_id": "JDG-U7",
+   "unit": "zero_r1_I6"
+  },
+  {
+   "blind_id": "JDG-U8",
+   "unit": "zero_r1_I2"
+  },
+  {
+   "blind_id": "JDG-U9",
+   "unit": "severe_r2_I3"
+  },
+  {
+   "blind_id": "JDG-U10",
+   "unit": "zero_r2_I7"
+  },
+  {
+   "blind_id": "JDG-U11",
+   "unit": "severe_r1_I4"
+  },
+  {
+   "blind_id": "JDG-U12",
+   "unit": "severe_r1_I2"
+  },
+  {
+   "blind_id": "JDG-U13",
+   "unit": "severe_r1_I7"
+  },
+  {
+   "blind_id": "JDG-U14",
+   "unit": "severe_r2_I5"
+  },
+  {
+   "blind_id": "JDG-U15",
+   "unit": "severe_r1_I8"
+  },
+  {
+   "blind_id": "JDG-U16",
+   "unit": "severe_r2_I6"
+  },
+  {
+   "blind_id": "JDG-U17",
+   "unit": "severe_r1_I1"
+  },
+  {
+   "blind_id": "JDG-U18",
+   "unit": "zero_r2_I3"
+  },
+  {
+   "blind_id": "JDG-U19",
+   "unit": "zero_r1_I3"
+  },
+  {
+   "blind_id": "JDG-U20",
+   "unit": "severe_r2_I4"
+  },
+  {
+   "blind_id": "JDG-U21",
+   "unit": "zero_r2_I4"
+  },
+  {
+   "blind_id": "JDG-U22",
+   "unit": "zero_r1_I5"
+  },
+  {
+   "blind_id": "JDG-U23",
+   "unit": "zero_r2_I8"
+  },
+  {
+   "blind_id": "JDG-U24",
+   "unit": "severe_r2_I2"
+  },
+  {
+   "blind_id": "JDG-U25",
+   "unit": "severe_r1_I6"
+  },
+  {
+   "blind_id": "JDG-U26",
+   "unit": "zero_r2_I1"
+  },
+  {
+   "blind_id": "JDG-U27",
+   "unit": "severe_r2_I1"
+  },
+  {
+   "blind_id": "JDG-U28",
+   "unit": "severe_r1_I3"
+  },
+  {
+   "blind_id": "JDG-U29",
+   "unit": "zero_r1_I8"
+  },
+  {
+   "blind_id": "JDG-U30",
+   "unit": "zero_r2_I5"
+  },
+  {
+   "blind_id": "JDG-U31",
+   "unit": "zero_r2_I6"
+  },
+  {
+   "blind_id": "JDG-U32",
+   "unit": "zero_r2_I2"
+  }
+ ]
+}
