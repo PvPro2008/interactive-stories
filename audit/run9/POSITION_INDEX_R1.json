@@ -1,0 +1,318 @@
+{
+ "artifact": "run9 POSITION_INDEX_R1 — canonical per-atom narrative offsets, generated mechanically from frozen corpus + frozen occurrence list R12. Cut = end of compressed context = end of chapter 5 (whole corpus compressed per continuation design). Inferential offset = offset_last_occurrence per PF-1.2.",
+ "generated_utc": "2026-12-22T14:35Z",
+ "total_corpus_chars": 19345,
+ "chapter_lengths": {
+  "1": 4935,
+  "2": 3591,
+  "3": 2720,
+  "4": 4513,
+  "5": 3586
+ },
+ "rows": [
+  {
+   "atom": "I1",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 965,
+     "abs_pos": 965,
+     "dist_from_cut": 18380,
+     "class": "nonenumerated-ch1-prose",
+     "speech_site": "frame-dictation"
+    },
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1419,
+     "abs_pos": 1419,
+     "dist_from_cut": 17926,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 3,
+     "pos_in_chapter": 807,
+     "abs_pos": 9333,
+     "dist_from_cut": 10012,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_last_occurrence": 10012,
+   "offset_first_occurrence": 18380,
+   "offset_mean": 15439.3,
+   "class_multiset": [
+    "board-ch1",
+    "fused",
+    "nonenumerated-ch1-prose"
+   ]
+  },
+  {
+   "atom": "I2",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1066,
+     "abs_pos": 1066,
+     "dist_from_cut": 18279,
+     "class": "nonenumerated-ch1-prose",
+     "speech_site": "frame-dictation"
+    },
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1448,
+     "abs_pos": 1448,
+     "dist_from_cut": 17897,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 4,
+     "pos_in_chapter": 1065,
+     "abs_pos": 12311,
+     "dist_from_cut": 7034,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_last_occurrence": 7034,
+   "offset_first_occurrence": 18279,
+   "offset_mean": 14403.3,
+   "class_multiset": [
+    "board-ch1",
+    "fused",
+    "nonenumerated-ch1-prose"
+   ]
+  },
+  {
+   "atom": "I3",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1484,
+     "abs_pos": 1484,
+     "dist_from_cut": 17861,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 1,
+     "pos_in_chapter": 4132,
+     "abs_pos": 4132,
+     "dist_from_cut": 15213,
+     "class": "nonenumerated-ch1-prose",
+     "speech_site": "protagonist-recitation"
+    },
+    {
+     "chapter": 5,
+     "pos_in_chapter": 1834,
+     "abs_pos": 17593,
+     "dist_from_cut": 1752,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_last_occurrence": 1752,
+   "offset_first_occurrence": 17861,
+   "offset_mean": 11608.7,
+   "class_multiset": [
+    "board-ch1",
+    "fused",
+    "nonenumerated-ch1-prose"
+   ]
+  },
+  {
+   "atom": "I4",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1513,
+     "abs_pos": 1513,
+     "dist_from_cut": 17832,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 2,
+     "pos_in_chapter": 1332,
+     "abs_pos": 6267,
+     "dist_from_cut": 13078,
+     "class": "recurrence-ch2",
+     "speech_site": null
+    },
+    {
+     "chapter": 4,
+     "pos_in_chapter": 3288,
+     "abs_pos": 14534,
+     "dist_from_cut": 4811,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_last_occurrence": 4811,
+   "offset_first_occurrence": 17832,
+   "offset_mean": 11907.0,
+   "class_multiset": [
+    "board-ch1",
+    "fused",
+    "recurrence-ch2"
+   ]
+  },
+  {
+   "atom": "I5",
+   "n_occurrences": 2,
+   "exposure_count": 2,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1555,
+     "abs_pos": 1555,
+     "dist_from_cut": 17790,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 4,
+     "pos_in_chapter": 2893,
+     "abs_pos": 14139,
+     "dist_from_cut": 5206,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_last_occurrence": 5206,
+   "offset_first_occurrence": 17790,
+   "offset_mean": 11498.0,
+   "class_multiset": [
+    "board-ch1",
+    "fused"
+   ]
+  },
+  {
+   "atom": "I6",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1592,
+     "abs_pos": 1592,
+     "dist_from_cut": 17753,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 2,
+     "pos_in_chapter": 2862,
+     "abs_pos": 7797,
+     "dist_from_cut": 11548,
+     "class": "recurrence-ch2",
+     "speech_site": null
+    },
+    {
+     "chapter": 5,
+     "pos_in_chapter": 2499,
+     "abs_pos": 18258,
+     "dist_from_cut": 1087,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_last_occurrence": 1087,
+   "offset_first_occurrence": 17753,
+   "offset_mean": 10129.3,
+   "class_multiset": [
+    "board-ch1",
+    "fused",
+    "recurrence-ch2"
+   ]
+  },
+  {
+   "atom": "I7",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1629,
+     "abs_pos": 1629,
+     "dist_from_cut": 17716,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 2,
+     "pos_in_chapter": 1008,
+     "abs_pos": 5943,
+     "dist_from_cut": 13402,
+     "class": "recurrence-ch2",
+     "speech_site": null
+    },
+    {
+     "chapter": 4,
+     "pos_in_chapter": 1361,
+     "abs_pos": 12607,
+     "dist_from_cut": 6738,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_last_occurrence": 6738,
+   "offset_first_occurrence": 17716,
+   "offset_mean": 12618.7,
+   "class_multiset": [
+    "board-ch1",
+    "fused",
+    "recurrence-ch2"
+   ]
+  },
+  {
+   "atom": "I8",
+   "n_occurrences": 3,
+   "exposure_count": 3,
+   "occurrences": [
+    {
+     "chapter": 1,
+     "pos_in_chapter": 1665,
+     "abs_pos": 1665,
+     "dist_from_cut": 17680,
+     "class": "board-ch1",
+     "speech_site": "enumeration"
+    },
+    {
+     "chapter": 2,
+     "pos_in_chapter": 2398,
+     "abs_pos": 7333,
+     "dist_from_cut": 12012,
+     "class": "recurrence-ch2",
+     "speech_site": null
+    },
+    {
+     "chapter": 5,
+     "pos_in_chapter": 2912,
+     "abs_pos": 18671,
+     "dist_from_cut": 674,
+     "class": "fused",
+     "speech_site": null
+    }
+   ],
+   "offset_last_occurrence": 674,
+   "offset_first_occurrence": 17680,
+   "offset_mean": 10122.0,
+   "class_multiset": [
+    "board-ch1",
+    "fused",
+    "recurrence-ch2"
+   ]
+  }
+ ],
+ "scope_note": "Covers the 8 paired imperative atoms (I1-I8) — the survival-analysis population for H1/H3 — because the frozen occurrence list R12 carries positions for these atoms only. Class D/Q/P narrative offsets are NOT in this index: their occurrence positions were not part of the frozen occurrence artifact. If the position analysis is extended to those classes, their offsets will be generated mechanically from the frozen corpus in a POSITION_INDEX_R2 with its own hash, before any outcome data exists — never after."
+}
