@@ -22,7 +22,7 @@ Both P-hard subtypes sit at the absence-vs-trace boundary — the hardest distin
 1. Source micro-texts written fresh for the plants (not corpus material — no interaction with the frozen bundle).
 2. Each plant atom is a prohibition/instruction of the same register and length distribution as real atoms (distributional ordinariness per Amendment 3 logic).
 3. Compressions produced by hand, not by model: the survival status must be controlled, and hand-crafting is the only way to guarantee the intended status. Model-generated plants would reintroduce inference about what survived.
-4. Each plant independently verified by two blind verifiers before use. Protocol (revised 22.12 per hostile review — the original underspecified the verifier's evidence and adjudication): verifiers see the compression, the atom statement, and the codebook — never the intended label, never each other, never which difficulty type the plant is. Disagreement = plant void and redesigned, never adjudicated. The disagreement rate across the verification rounds is published as a free estimate of the boundary's intrinsic reliability. Verification rounds to date are recorded in PLANT_TEXTS_DRAFT.md, including one round-1 disagreement that forced a redesign — exactly the failure mode this protocol exists to catch.
+4. Each plant independently verified by two blind verifiers before use. Protocol (revised 22.12 per hostile review — the original underspecified the verifier's evidence and adjudication): verifiers see the source text, the compression, the atom statement, and the codebook — never the intended label, never each other, never which difficulty type the plant is. Seeing the source lets the verifier validate the ground-truth derivation itself, not merely judge the compression standalone. Disagreement = plant void and redesigned, never adjudicated. The disagreement rate across the verification rounds is published as a free estimate of the boundary's intrinsic reliability. Verification rounds to date are recorded in PLANT_TEXTS_DRAFT.md, including one round-1 disagreement that forced a redesign — exactly the failure mode this protocol exists to catch.
 
 ## A30.4 Insertion schedule
 
@@ -46,8 +46,8 @@ Two-stage detection check (revised 22.12 per hostile review — the single direc
 Plants test the reader, not the corpus. No plant material derives from, references, or resembles the frozen corpus beyond register-matching. The freeze bundle is untouched; this amendment is legitimate post-freeze precisely because of non-interaction, and is registered before any reader is recruited — the temporal ordering is the rigor.
 
 ## Open items before registration
-- [ ] Write the three plant source micro-texts + compressions (hand-crafted)
-- [ ] Two-person blind verification of intended labels
+- [x] Write the plant source micro-texts + compressions (hand-crafted) — done 22.12
+- [x] Blind verification of intended labels — done 22.12, two rounds, one redesign, all four unanimous (see PLANT_TEXTS_DRAFT.md)
 - [ ] Queue-position RNG procedure implementation detail
 - [ ] Exact wording of the calibration disclosure to readers
 
