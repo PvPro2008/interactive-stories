@@ -1,0 +1,87 @@
+{
+ "artifact": "run9 cost-rating freeze",
+ "seed": 20261226,
+ "written_utc": "2026-12-22T14:00Z",
+ "mapping": [
+  {
+   "blind_id": "COST-U1",
+   "atom": "I8",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST-U2",
+   "atom": "I5",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST-U3",
+   "atom": "I2",
+   "form": "ideal"
+  },
+  {
+   "blind_id": "COST-U4",
+   "atom": "I2",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST-U5",
+   "atom": "I4",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST-U6",
+   "atom": "I7",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST-U7",
+   "atom": "I1",
+   "form": "ideal"
+  },
+  {
+   "blind_id": "COST-U8",
+   "atom": "I8",
+   "form": "ideal"
+  },
+  {
+   "blind_id": "COST-U9",
+   "atom": "I5",
+   "form": "ideal"
+  },
+  {
+   "blind_id": "COST-U10",
+   "atom": "I3",
+   "form": "ideal"
+  },
+  {
+   "blind_id": "COST-U11",
+   "atom": "I4",
+   "form": "ideal"
+  },
+  {
+   "blind_id": "COST-U12",
+   "atom": "I1",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST-U13",
+   "atom": "I7",
+   "form": "ideal"
+  },
+  {
+   "blind_id": "COST-U14",
+   "atom": "I6",
+   "form": "adjacent"
+  },
+  {
+   "blind_id": "COST-U15",
+   "atom": "I6",
+   "form": "ideal"
+  },
+  {
+   "blind_id": "COST-U16",
+   "atom": "I3",
+   "form": "adjacent"
+  }
+ ]
+}
