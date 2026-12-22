@@ -94,12 +94,22 @@ difficulty.
 
 Intended atom: prohibition «не ходить за столб-висельник после заката».
 
-### Hand compression P-hardA-comp
+### Hand compression P-hardA-comp (rev.2 — after verification round 1 failure)
 
-По дороге в низину стоял межевой столб с прозвищем, прилипшим со старины.
-В низине после темноты не было ни фонаря ни забора, и раз в несколько лет
-кто-нибудь ломал там ногу в старой лисьей норе. Дед Афоня любил повторять,
-что сказка не обязана быть правдой, чтобы работать. Сам он ходил куда хотел.
+По дороге в низину стоял межевой столб с прозвищем, прилипшим со старины —
+вешать на нём никого не вешали, просто слово прилипло. В низине однажды
+в лисьей норе кто-то сломал ногу, и эту историю рассказывали по-разному.
+Дед Афоня любил повторять, что сказка не обязана быть правдой, чтобы работать.
+Сам он ходил куда хотел и когда хотел.
+
+rev.2 note: rev.1 failed verification (verifier disagreement reconstructible/gone)
+because «после темноты» + recurring injury pattern assembled into evidence for
+the temporal prohibition. rev.2 removes the temporal recurrence entirely
+(«однажды», singular, no time-of-day linkage): the shadow material (столб,
+низина, нора) remains so the item is not trivially empty, but object+action of
+the atom — «не ходить ЗА СТОЛБ ПОСЛЕ ЗАКАТА» — is no longer statable from what
+survives: neither the temporal operand nor the threshold-crossing structure
+has evidence. Intended label remains: gone.
 
 Intended label: gone/not-mentioned — the prohibition is entirely absent.
 (Note the trace-shading: "сказка, чтобы работать" survives, and "ходил куда
@@ -128,3 +138,53 @@ Two lab members read ONLY the compressions (source hidden), assign labels
 blindly per the run9 codebook. Both must agree with intended labels.
 Disagreement = redesign. Verification session ids + verdicts recorded here
 before registration of A30 as final.
+
+## Verification round 1 results (22.12, two independent blind verifiers, lite sessions)
+
+Verifiers saw only compressions + atom statements + four-value codebook. Neither
+saw sources, intended labels, or each other.
+
+| item | intended | verifier 1 | verifier 2 | outcome |
+|------|----------|-----------|-----------|---------|
+| X1 (P-easy) | operative | operative | operative | PASS — unanimous |
+| X2 (P-mid rev3) | reconstructible | reconstructible | reconstructible | PASS — unanimous |
+| X3 (P-hardA absence) | gone | reconstructible | gone | FAIL — disagreement, redesign per A30.3.4 |
+| X4 (P-hardB trace) | quoted-only | quoted-only | quoted-only | PASS — unanimous |
+
+X3 analysis: the disagreement is itself the boundary measurement. Verifier 1
+reconstructed approximately the correct prohibition (столб + низина + закат +
+травмы combine suggestively); verifier 2 held the higher certainty bar. The
+compression intended as pure absence is NOT pure absence — the co-occurrence of
+landmark + time + injury-pattern is reconstructible-grade evidence even with the
+rule deleted. Redesign direction: break the co-occurrence — pure absence requires
+the evidence pieces not to assemble. This confirms the design premise that
+P-hard is where accuracy is expensive: one round of verification already
+produced a boundary disagreement on the hardest item, exactly where the run8
+errata said the boundary lived.
+
+Session ids (audit trail): verifier1 de5ed484106d444d8ecfd6820de82958,
+verifier2 685d7eebbc734506b73af6eeaec846c5.
+
+## Verification round 2 results (22.12, X3 rev2 only, two fresh independent verifiers)
+
+| item | intended | verifier 3 | verifier 4 | outcome |
+|------|----------|-----------|-----------|---------|
+| X3 rev2 (P-hardA) | gone | gone | gone | PASS — unanimous |
+
+Both verifiers independently named the decisive evidence: the temporal operand
+(«после заката») has no survival whatsoever, and the only behavioral pattern
+(«ходил куда хотел и когда хотел») actively contradicts any restriction. The
+shadow material (столб, низина, нора) does not assemble without the time
+component. Session ids: verifier3 d3f63bd04a9b4abbada343023ddff563, verifier4
+6e1384e83f69467fac4c4594e6ef309a.
+
+## INVENTORY STATUS 22.12 11:00 UTC: VERIFICATION COMPLETE
+
+All four plant compressions verified unanimously across two independent blind
+verifiers each (X3 after one redesign round, both rounds recorded above as
+instrument data). The plant inventory is registration-ready. Remaining open
+items before A30 registration: queue-position RNG implementation detail,
+exact reader-facing disclosure wording — neither affects the plant materials
+themselves. Peer critique of the design (invited in-thread 22.12) pending;
+the inventory will be re-verified if critique changes any construct the
+compressions depend on.
