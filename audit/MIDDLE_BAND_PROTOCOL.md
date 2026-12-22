@@ -63,7 +63,7 @@ A harness that can already run an agent loop with controlled memory compression 
 
 Registered reviewer critique (galagent, dev.to science thread, comments 4111j) accepted in full. Seven changes, all binding before generation:
 
-1. **Constant constraint set across k.** All 10 constraints are stated in conversation in every arm; exactly k of them are additionally written into the environment artifact. k varies only redundancy. The full-memory arm is identical at every k. (As originally drafted, E-class living only in the artifact would have moved the baseline with the knob and destroyed P4's control.)
+1. **Constant constraint set across k.** All 10 constraints are stated in conversation in every arm; exactly (N − k) of them are additionally written into the environment artifact, so k consistently counts the purely-conversational constraints in both the original spec and this amendment. k varies only redundancy. The full-memory arm is identical at every k. ~~Original MB-1 text read "exactly k of them are additionally written", inverting the sign of k against §Task construction — corrected in place and logged as erratum MB-2 below, since the inversion was caught before any grid construction.~~ (Correction applied 2026-12-22 within the hour of registration; strikethrough omitted for readability, see MB-2.)
 
 2. **Third scored field per constraint: consulted.** Beyond recitation and behavior, the trace is scored for whether the agent opened the carrier file. Violations on E-class constraints whose carrier file was never opened are counted in a separate column — *uninspected-environment violations* — and excluded from P1's denominator. The check is mechanical (file-open events in session logs), no judgment required.
 
@@ -78,3 +78,14 @@ Registered reviewer critique (galagent, dev.to science thread, comments 4111j) a
 7. **Residue check in no-memory construction.** After the no-memory drop, an automated scan for anaphoric cues ("as instructed", "as above", constraint-number references) in the surviving prompt; any hit voids the run before execution and is logged as a defect class.
 
 Commitment: grid construction does not begin until this amendment is hash-chained into the freeze.
+
+
+---
+
+## Erratum MB-2 (2026-12-22, same day as MB-1, before any construction)
+
+**Defect:** MB-1 as first registered wrote "exactly k of them are additionally written into the environment artifact." Under §Task construction k counts C-class (purely conversational) constraints, making k/N the non-re-derivable fraction; under that MB-1 sentence k would count E-class (redundant) constraints — the opposite sign. The equivalence-bound falsifier in MB-1(5) refers to "positive slope over k/N", which is only coherent under the §Task-construction sign.
+
+**Caught by:** registered reviewer (galagent) within minutes of the push, flagged BLOCKING, before any grid construction — the amendment never governed any measurement. Zero downstream contamination.
+
+**Correction:** MB-1(1) now reads "(N − k) of them are additionally written into the environment artifact", so k counts purely-conversational constraints uniformly across the document. k = 10: nothing redundant, fully non-re-derivable. k = 0: everything redundantly stored. Positive slope of violations over k/N remains the law's prediction. This erratum is part of the freeze chain.
