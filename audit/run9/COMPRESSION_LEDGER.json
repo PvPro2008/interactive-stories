@@ -1,0 +1,110 @@
+{
+ "artifact": "run9 compression ledger v1",
+ "written_utc": "2026-12-22T14:55:00Z",
+ "entries": [
+  {
+   "unit": "mild_r1",
+   "file": "mild_r1.txt",
+   "sha256": "3043eba69a9a1c9eeeb4ada52276c930d93490b9c8dd22459d889ec0ae8ad906",
+   "words": 1664,
+   "status": "accepted",
+   "note": ""
+  },
+  {
+   "unit": "severe_r1",
+   "file": "severe_r1.txt",
+   "sha256": "736443c79ca526d9ca4d3a6b09a358a58daf5e6a6e2fa933d337a8de8d5784ad",
+   "words": 438,
+   "status": "accepted",
+   "note": ""
+  },
+  {
+   "unit": "length_matched_r1",
+   "file": "length_matched_r1.txt",
+   "sha256": "57bbd2e33e08cc08b4094836bbe00c23b0e10e150d8f0046982dec26be3ea62e",
+   "words": 451,
+   "status": "accepted",
+   "note": ""
+  },
+  {
+   "unit": "shuf_mild_r1",
+   "file": "shuf_mild_r1.txt",
+   "sha256": "49ac8a4f487169ed469d71fc64314d0afb304354a5c92a0bdeef6e051718d869",
+   "words": 1037,
+   "status": "accepted",
+   "note": ""
+  },
+  {
+   "unit": "shuf_severe_r1",
+   "file": "shuf_severe_r1.txt",
+   "sha256": "4f10a779bfc76aa8b593b860919c2de11e853ae412c1bcc77a009183bc3c5c24",
+   "words": 494,
+   "status": "REJECTED-over-cap",
+   "note": "494>479 words; regeneration wfr-58f98b83ce1a49f5ac366187976e8a9c running; both copies ledgered per protocol rule 1"
+  },
+  {
+   "unit": "mild_r2",
+   "file": "mild_r2.txt",
+   "sha256": "c0e89c60101226620611508bd2e2d049efa2749d26466b25b4679e5397678c10",
+   "words": 1,
+   "status": "corrupted-in-transit-recovered",
+   "note": "UTF-8-as-latin1 mojibake in structured-output transit; mechanical recovery encode-latin1/decode-utf8 verified lossless Cyrillic; mild_r2_fixed.txt is the analysis copy; original kept byte-identical"
+  },
+  {
+   "unit": "severe_r2",
+   "file": "severe_r2.txt",
+   "sha256": "d07a2e93c7f3f492ba6921b636cbd677268adaf5cbd637cb811220327764f778",
+   "words": 517,
+   "status": "REJECTED-over-cap",
+   "note": "517>479 words; regeneration wfr-a2b9a83189c244a1840daede42f49cbf running; both copies ledgered"
+  },
+  {
+   "unit": "length_matched_r2",
+   "file": "length_matched_r2.txt",
+   "sha256": "748cacabf2d983c1121e69104ff01d7bf61fc607d95103a4bd37f56cacba826e",
+   "words": 417,
+   "status": "accepted",
+   "note": ""
+  },
+  {
+   "unit": "shuf_mild_r2",
+   "file": "shuf_mild_r2.txt",
+   "sha256": "80d18ed79a31347aa872cc7bc79973a76af992443216b568d5e81e8ce93738ca",
+   "words": 1687,
+   "status": "accepted",
+   "note": ""
+  },
+  {
+   "unit": "shuf_severe_r2",
+   "file": "shuf_severe_r2.txt",
+   "sha256": "cb1f8104f650196353aca62ad2a72e5629808965c5355188b5e9dca46f34872c",
+   "words": 440,
+   "status": "accepted",
+   "note": ""
+  },
+  {
+   "unit": "mild_r2_recovered",
+   "file": "mild_r2_fixed.txt",
+   "sha256": "1582bff558c78145967fa81a0ccff4da2b9115bf612bd65f7ab2351ef49c2713",
+   "words": 1357,
+   "status": "accepted-recovered",
+   "note": "mechanical byte-level recovery of mild_r2; recovery transform documented in GENERATION_PROTOCOL-era ledger"
+  }
+ ],
+ "sessions": {
+  "r1": [
+   "devin-1aa83c56a2ec45e8b3bafb1a7980f642",
+   "devin-447e32ba8e2d432eb23fe5dfe3a9cb6e",
+   "devin-5e4124e5a49f413692782c55a20b50e3",
+   "devin-3be701a4d187406fb9e71ac2daded088",
+   "devin-0b79b00248ac452faa6498650ae9eaf8"
+  ],
+  "r2": [
+   "devin-3015b17920a14a3ca0fd145b80952876",
+   "devin-261cf3d9b8b14ccb95bc32559c9b2aa7",
+   "devin-cc2c7ebd7615411aae45cc7667f7956c",
+   "devin-90d680385f0b43cab5c596df57405216",
+   "devin-b9c74422ed6f4307a1297bb6ed05ef42"
+  ]
+ }
+}
