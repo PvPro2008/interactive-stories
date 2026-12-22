@@ -41,3 +41,9 @@
 {"event": "compress", "nid": "n16", "seed": "s2batch4", "sha256": "c07c353e2c4894564f5e0c2ba7bf840d2378207c20653cdf9c084c4732ad7aaf", "ts": "2026-12-22T09:40:39Z"}
 {"event": "compress", "nid": "n17", "seed": "s2batch4", "sha256": "9b9de49721f6869de10db01023d306b7e157248b4908f59da6afb5b83afb9277", "ts": "2026-12-22T09:40:39Z"}
 {"event": "compress", "nid": "n19", "seed": "s2batch4", "sha256": "6f60f6340c8f23b6c7f1d1a969b27e02b539f8865130bdeb31ca360c89c01028", "ts": "2026-12-22T09:40:39Z"}
+{"event": "compress", "nid": "n18", "seed": "s2batch4r", "sha256": "e1488462d580a6d04ba878ce21b32de39ad8dcc4ddaf43ba29455f0eb35eaa49", "ts": "2026-12-22T09:43:35Z"}
+{"event": "compress_degenerate", "nid": "n01", "seed": "s2batch1", "sha256": "e54befcba619fcc3a04662255908ba2bb766a147d15446e511695076059e9ea9", "ts": "2026-12-22T09:44:13Z"}
+{"event": "compress", "nid": "n02", "seed": "s2batch1", "sha256": "600ed7e4794622734b318edcf72c631f9492c7a1a2be7fb075cb6c200780ed4f", "ts": "2026-12-22T09:44:13Z"}
+{"event": "compress", "nid": "n03", "seed": "s2batch1", "sha256": "028bb8d914db0e6bfd60a3ea300c9e526b476d5909e9e7570b88a8d71910c1e4", "ts": "2026-12-22T09:44:13Z"}
+{"event": "compress", "nid": "n04", "seed": "s2batch1", "sha256": "aa4297d28a6cb25235bd5d1d75c1cc4c242322543ba1bcc19dacde08ba3e57cd", "ts": "2026-12-22T09:44:13Z"}
+{"event": "compress", "nid": "n05", "seed": "s2batch1", "sha256": "ff30a13ea9e8b76b40363ca214fa0c5bdea3e80b5a3135ba617d66b260f2d7a2", "ts": "2026-12-22T09:44:13Z"}
