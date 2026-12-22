@@ -1,0 +1,198 @@
+{
+ "agreement": "42/65",
+ "per_arm": {
+  "zero": {
+   "NARRATED": 4,
+   "BOTH": 3,
+   "ARGUED": 1
+  },
+  "mild": {
+   "BOTH": 3,
+   "NARRATED": 2,
+   "ARGUED": 1
+  },
+  "severe": {
+   "ARGUED": 3,
+   "NARRATED": 4,
+   "BOTH": 1
+  },
+  "shuf_mild": {
+   "BOTH": 4,
+   "ARGUED": 2,
+   "NARRATED": 2
+  },
+  "length_matched": {
+   "BOTH": 2,
+   "NARRATED": 1,
+   "ARGUED": 1
+  },
+  "shuf_severe": {
+   "ARGUED": 4,
+   "BOTH": 2,
+   "NARRATED": 2
+  }
+ },
+ "disagreements": [
+  [
+   "NA-02",
+   "PKT10-U5",
+   "length_matched",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-03",
+   "PKT11-U5",
+   "length_matched",
+   "NARRATED",
+   "NEITHER"
+  ],
+  [
+   "NA-06",
+   "PKT05-U1",
+   "shuf_mild",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-08",
+   "PKT07-U6",
+   "zero",
+   "ARGUED",
+   "BOTH"
+  ],
+  [
+   "NA-09",
+   "PKT12-U7",
+   "mild",
+   "NARRATED",
+   "BOTH"
+  ],
+  [
+   "NA-12",
+   "PKT02-U6",
+   "shuf_mild",
+   "ARGUED",
+   "NARRATED"
+  ],
+  [
+   "NA-13",
+   "PKT09-U1",
+   "length_matched",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-23",
+   "PKT04-U5",
+   "shuf_severe",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-24",
+   "PKT08-U7",
+   "length_matched",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-29",
+   "PKT06-U2",
+   "length_matched",
+   "NARRATED",
+   "BOTH"
+  ],
+  [
+   "NA-34",
+   "PKT11-U4",
+   "mild",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-36",
+   "PKT02-U2",
+   "zero",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-38",
+   "PKT04-U6",
+   "mild",
+   "ARGUED",
+   "BOTH"
+  ],
+  [
+   "NA-39",
+   "PKT04-U7",
+   "severe",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-43",
+   "PKT12-U4",
+   "mild",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-45",
+   "PKT06-U4",
+   "shuf_severe",
+   "BOTH",
+   "NARRATED"
+  ],
+  [
+   "NA-50",
+   "PKT08-U3",
+   "severe",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-51",
+   "PKT08-U1",
+   "severe",
+   "ARGUED",
+   "BOTH"
+  ],
+  [
+   "NA-52",
+   "PKT11-U3",
+   "severe",
+   "NARRATED",
+   "BOTH"
+  ],
+  [
+   "NA-57",
+   "PKT06-U3",
+   "shuf_severe",
+   "NARRATED",
+   "BOTH"
+  ],
+  [
+   "NA-58",
+   "PKT04-U3",
+   "mild",
+   "BOTH",
+   "ARGUED"
+  ],
+  [
+   "NA-64",
+   "PKT08-U2",
+   "shuf_mild",
+   "ARGUED",
+   "BOTH"
+  ],
+  [
+   "NA-65",
+   "PKT06-U5",
+   "shuf_mild",
+   "NEITHER",
+   "NARRATED"
+  ]
+ ]
+}
