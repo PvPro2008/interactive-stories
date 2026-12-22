@@ -1,0 +1,42 @@
+{
+ "g3_marginals": {
+  "NARRATED": 17,
+  "BOTH": 28,
+  "ARGUED": 18,
+  "NEITHER": 1
+ },
+ "all3_agree": "35/64",
+ "majority_per_arm": {
+  "length_matched": {
+   "ARGUED": 3,
+   "NEITHER": 1,
+   "BOTH": 3,
+   "NARRATED": 2
+  },
+  "severe": {
+   "BOTH": 4,
+   "ARGUED": 3,
+   "NARRATED": 4
+  },
+  "mild": {
+   "BOTH": 6,
+   "ARGUED": 3,
+   "NARRATED": 2
+  },
+  "shuf_severe": {
+   "NARRATED": 3,
+   "ARGUED": 4,
+   "BOTH": 4
+  },
+  "zero": {
+   "NARRATED": 4,
+   "ARGUED": 1,
+   "BOTH": 5
+  },
+  "shuf_mild": {
+   "NARRATED": 3,
+   "ARGUED": 3,
+   "BOTH": 5
+  }
+ }
+}
