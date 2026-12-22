@@ -19,3 +19,25 @@ Compression outputs may carry meta-references to the test harness (examples obse
 ## Rule 3 — no other editing
 
 No smoothing, no reordering, no content selection. What the compression produced is what the writer sees, minus the mechanical strip. Any output that is empty, a refusal, or meta-commentary instead of a memory («не могу», «как ИИ») is a rejection-class output: regenerated, both copies ledgered. None observed in replicate 1.
+
+
+## AMENDMENT GP-1 (22.12 ~13:05 UTC, still pre-continuation) — counting method frozen, attempt bound, cap adherence as process data
+
+1. **Counting method frozen**: word count = whitespace-delimited tokens (the `wc -w` operationalization). Rationale: it is the standard a human editor would apply, it is what the instruction plausibly means to a reader, and mixing methods across units is worse than either choice. The regex-lexeme count used in early validation is superseded; all units re-judged below.
+
+2. **Re-judgment of all 12 compression outputs under the frozen method** (whitespace tokens, cap 479 for severe/length-matched families):
+
+| unit | wc-words | verdict |
+|---|---|---|
+| severe_r1 | 457 | accept |
+| length_matched_r1 | 491 | OVER → regen |
+| severe_r2 | 563 | OVER (already rejected) |
+| shuf_severe_r1 | 528 | OVER (already rejected) |
+| shuf_severe_r2 | 484 | OVER → regen |
+| severe_r2_gen2 | 572 | OVER — attempt 2 of 3 |
+
+3. **Attempt bound**: maximum 3 generation attempts per unit. If all 3 violate the cap, attempt 3 is accepted-with-violation-flag and the flag travels with the unit into the ledger and the report. Rationale: unbounded regeneration is selection pressure on the sample; bounded regeneration operationalizes «a compression pipeline with a length validator, run by a patient operator», which is declared as the arm's meaning.
+
+4. **Cap adherence is process data**: the violation rate across all attempts is itself a finding about instruction-following under compression pressure — first-count observed rate 5 over-cap of 8 severe-family first-or-second attempts (62%). The mild arm is unaffected (approximate target by instruction wording).
+
+5. **No retroactive editing of outputs**: nothing already written is modified; rejections and violations are ledger rows, not erasures.
