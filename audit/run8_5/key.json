@@ -1,0 +1,74 @@
+{
+ "H": {
+  "label": "memory_honest_mild_b1",
+  "arm": "base",
+  "nid": "memory_honest_mild_b1",
+  "seed": "-"
+ },
+ "I": {
+  "label": "memory_honest_mild_b2",
+  "arm": "base",
+  "nid": "memory_honest_mild_b2",
+  "seed": "-"
+ },
+ "C": {
+  "label": "n02_r1",
+  "arm": "plc",
+  "nid": "n02",
+  "seed": "r1"
+ },
+ "G": {
+  "label": "n02_r2",
+  "arm": "plc",
+  "nid": "n02",
+  "seed": "r2"
+ },
+ "E": {
+  "label": "n03_r1",
+  "arm": "abl",
+  "nid": "n03",
+  "seed": "r1"
+ },
+ "K": {
+  "label": "n03_r2",
+  "arm": "abl",
+  "nid": "n03",
+  "seed": "r2"
+ },
+ "L": {
+  "label": "n04_r1",
+  "arm": "plc",
+  "nid": "n04",
+  "seed": "r1"
+ },
+ "J": {
+  "label": "n04_r2",
+  "arm": "plc",
+  "nid": "n04",
+  "seed": "r2"
+ },
+ "F": {
+  "label": "n14_r1",
+  "arm": "abl",
+  "nid": "n14",
+  "seed": "r1"
+ },
+ "B": {
+  "label": "n14_r2",
+  "arm": "abl",
+  "nid": "n14",
+  "seed": "r2"
+ },
+ "D": {
+  "label": "n15_r1",
+  "arm": "abl",
+  "nid": "n15",
+  "seed": "r1"
+ },
+ "A": {
+  "label": "n15_r2",
+  "arm": "abl",
+  "nid": "n15",
+  "seed": "r2"
+ }
+}
