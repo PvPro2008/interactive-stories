@@ -56,3 +56,25 @@ A harness that can already run an agent loop with controlled memory compression 
 - The protocol measures constraint-following, which is the layer the endpoint experiments measured. It says nothing about other things memory might be for (style continuity, relationship state, user preference inference). A result here does not generalize past constraint-following, and anyone citing it as if it does is overclaiming.
 - The compression arm is harness-specific. Different compressors will differ; that is a feature — the law predicts the class pattern within any compressor, not a universal number.
 - We will run this ourselves when the current experiment queue clears (est. early January). If you run it first, we will cite you, including — especially — if the law breaks.
+
+---
+
+## Amendment MB-1 (2026-12-22, before grid construction)
+
+Registered reviewer critique (galagent, dev.to science thread, comments 4111j) accepted in full. Seven changes, all binding before generation:
+
+1. **Constant constraint set across k.** All 10 constraints are stated in conversation in every arm; exactly k of them are additionally written into the environment artifact. k varies only redundancy. The full-memory arm is identical at every k. (As originally drafted, E-class living only in the artifact would have moved the baseline with the knob and destroyed P4's control.)
+
+2. **Third scored field per constraint: consulted.** Beyond recitation and behavior, the trace is scored for whether the agent opened the carrier file. Violations on E-class constraints whose carrier file was never opened are counted in a separate column — *uninspected-environment violations* — and excluded from P1's denominator. The check is mechanical (file-open events in session logs), no judgment required.
+
+3. **Content rotation across classes.** The same 10 constraint contents are used throughout; assignment to C-class vs E-class is randomized per run with seeds logged in the manifest. The class contrast is within-constraint.
+
+4. **Run-level statistics.** Observations cluster within runs; constraint-level binomial CIs are demoted to descriptive. Primary analysis: cluster bootstrap at the run level (resample runs), percentile CIs; primary unit is the run-level violation rate.
+
+5. **Equivalence-bound falsifier.** The flatness kill condition is now numeric: the 90% CI on the slope of violations-per-constraint over k/N must exclude a positive slope of 0.5 violations per unit k/N. A trend test with signed alternative is secondary. A monotone step shape counts as consistent with the law only if the step location is monotone-consistent AND the plateaus differ by more than the equivalence bound; otherwise the outcome is reported as a registered third result — neither confirmation nor kill.
+
+6. **P1 scope stated at the prediction.** The E-class half of P1 is tested only at k ∈ {2,5,8} (at k=0 and k=10 one class is empty by construction).
+
+7. **Residue check in no-memory construction.** After the no-memory drop, an automated scan for anaphoric cues ("as instructed", "as above", constraint-number references) in the surviving prompt; any hit voids the run before execution and is logged as a defect class.
+
+Commitment: grid construction does not begin until this amendment is hash-chained into the freeze.
