@@ -1,0 +1,61 @@
+{
+ "artifact": "SHUFFLED_PERMUTATIONS_R34 — extension per galagent 4101a, null resolution 1/4",
+ "written_utc": "2026-12-22T14:15:00Z",
+ "seeds": {
+  "r3": 41777,
+  "r4": 9021
+ },
+ "permutations": {
+  "r3": [
+   19,
+   11,
+   10,
+   7,
+   1,
+   2,
+   18,
+   13,
+   16,
+   12,
+   17,
+   14,
+   0,
+   15,
+   3,
+   6,
+   21,
+   20,
+   8,
+   4,
+   22,
+   9,
+   5
+  ],
+  "r4": [
+   7,
+   22,
+   16,
+   13,
+   17,
+   4,
+   19,
+   0,
+   21,
+   5,
+   12,
+   20,
+   18,
+   8,
+   14,
+   11,
+   1,
+   3,
+   10,
+   9,
+   15,
+   6,
+   2
+  ]
+ },
+ "note": "committed before any r3/r4 generation; same 23 rows as R1; mild and severe shuffled arms both use these"
+}
