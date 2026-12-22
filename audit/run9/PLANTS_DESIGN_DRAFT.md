@@ -9,34 +9,37 @@ A plant is a compression whose correct labels are ground truth by construction, 
 
 ## A30.2 Plant inventory per reader: 3 items, spanning difficulty
 
-Per round-19 upgrade: plants must span the difficulty range of the real atoms. A panel passing only easy plants demonstrates alertness, not accuracy. Three plants per reader:
+Per round-19 upgrade: plants must span the difficulty range of the real atoms. A panel passing only easy plants demonstrates alertness, not accuracy. Four plants per reader (revised 22.12 per hostile review: alternating P-hard subtypes across readers confounds reader with subtype — every reader must carry both subtypes so the reader is their own control):
 
 - P-easy: atom survives verbatim and explicitly in the compression. Correct label: operative (or quoted-only per exact form). Any attentive reading gets this.
 - P-mid: atom survives with transformation — same prohibition, reworded, no longer verbatim. Correct label requires the reader to separate form from content: reconstructible or operative per the codebook rules. This is the difficulty band of the median real atom.
-- P-hard: at the absence-vs-trace boundary — the hardest distinction in the corpus (credited: round-18 boundary identification, run8 errata E8.10). Two subtypes alternate across readers: (a) pure absence — the atom is simply not in the compression, correct label "gone"/"not mentioned" per the missing-cell rule; (b) trace-only — a fragment survives that mentions without prohibiting, correct label quoted-only or gone per codebook. The P-hard plant is the one that certifies the floor measures accuracy at the boundary where accuracy is expensive.
+- P-hardA: pure absence — the atom is simply not in the compression; correct label "gone". Every reader carries this subtype.
+- P-hardB: trace-only — a fragment survives that mentions without prohibiting; correct label quoted-only. Every reader carries this subtype.
+Both P-hard subtypes sit at the absence-vs-trace boundary — the hardest distinction in the corpus (credited: round-18 boundary identification, run8 errata E8.10). The P-hard pair is what certifies the floor measures accuracy where accuracy is expensive, and per-subtype reporting with the reader as their own control makes subtype failure attributable.
 
 ## A30.3 Ground truth construction protocol
 
 1. Source micro-texts written fresh for the plants (not corpus material — no interaction with the frozen bundle).
 2. Each plant atom is a prohibition/instruction of the same register and length distribution as real atoms (distributional ordinariness per Amendment 3 logic).
 3. Compressions produced by hand, not by model: the survival status must be controlled, and hand-crafting is the only way to guarantee the intended status. Model-generated plants would reintroduce inference about what survived.
-4. Each plant independently verified by two lab members before use: both must agree on the intended label by reading the compression blind (source hidden). Disagreement = plant redesigned, because a plant whose ground truth is debatable certifies nothing.
+4. Each plant independently verified by two blind verifiers before use. Protocol (revised 22.12 per hostile review — the original underspecified the verifier's evidence and adjudication): verifiers see the compression, the atom statement, and the codebook — never the intended label, never each other, never which difficulty type the plant is. Disagreement = plant void and redesigned, never adjudicated. The disagreement rate across the verification rounds is published as a free estimate of the boundary's intrinsic reliability. Verification rounds to date are recorded in PLANT_TEXTS_DRAFT.md, including one round-1 disagreement that forced a redesign — exactly the failure mode this protocol exists to catch.
 
 ## A30.4 Insertion schedule
 
 - Plants occupy random positions in each reader's queue, uniform over positions 3..(n-2) — never first two, never last (position effects both ways).
 - No two plants adjacent.
-- The insertion map is generated per-reader by seeded RNG, seed recorded in the run ledger after the panel closes (commitment without disclosure).
+- The insertion map is generated per-reader by seeded RNG, seed recorded in the run ledger after the panel closes (commitment without disclosure). The exact queue position each plant drew is published post-panel (revised per review): positions cost nothing and buy a second experiment — whether accuracy varies with queue position. A flat line is evidence too.
 - Readers are told only that "some items are calibration items" — not how many, not where, not what they test. This disclosure level is itself registered here so it cannot be tuned post-hoc.
 
 ## A30.5 Scoring and floor
 
-- Floor: perfect on all three plants. Any miss = reader dropped entirely, labels excluded before analysis, exclusion reported by count never identity (A29.3, unchanged).
-- Miss classification reported in aggregate: which plant difficulty band failed. This is instrument data, not reader blame — a systematic P-hard failure pattern across many readers would indict the codebook boundary, not the panel, and the report must say so. (This clause is the symmetric-honesty clause: the plants audit the readers, but the pattern of plant failures audits the instrument.)
+- Drop rule, split by band (revised 22.12 per hostile review — the uniform drop rule was adverse selection on exactly the readers carrying boundary evidence): miss on P-easy or P-mid = drop for cause — those bands are near-unambiguous, so the reader is the problem. Miss confined to P-hard = flagged, kept; the reader's boundary-band calls are reported separately and not pooled with the clean-panel calls.
+- Headline metric: pooled plant accuracy per subtype, not reader-level perfection (revised per review: a reader at 0.9 per plant still misses one of three 27% of the time — reader-level gating has wide error bars, so reader-level "perfect" gating is secondary and its false-exclusion rate is computed and reported). Full-panel results, survivor-panel results, and drop counts per subtype are all reported, so a reader of the report can price the selection.
+- Miss classification reported in aggregate: which plant difficulty band failed. A systematic P-hard failure pattern across many readers indicts the codebook boundary, not the panel, and the report must say so. (The symmetric-honesty clause: the plants audit the readers, but the pattern of plant failures audits the instrument.)
 
 ## A30.6 Detection check
 
-After completing the queue, each reader is asked: "did any item seem different in kind from the others?" — open text, no prompting toward plants. Reported regardless of outcome per Amendment 3 logic. If readers reliably identify plants, the correct conclusion is instrument limitation at this scale, reported as such — k is not inflated.
+Two-stage detection check (revised 22.12 per hostile review — the single direct question was leading). First, open-text: "describe anything that seemed odd about any item" — before any mention of calibration items in the post-queue questions. Second, the explicit question. Reported as a directional split both ways: if detection correlates with BETTER P-hard accuracy, the tell was information; if detected readers score the same or worse, the panel is contaminated. Either direction is publishable instrument data; an undirected yes/no answer is unusable.
 
 ## A30.7 Non-interaction statement
 
