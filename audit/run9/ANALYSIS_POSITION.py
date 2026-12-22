@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
 """run9 position analysis — FROZEN STATISTIC (PF-2.3), committed 22.12 before any survival data exists.
+REVISION 2 same day, still pre-data: adopts reviewer galagent comment 40pmb —
+separate shape contrasts (C-edge, C-begin, U) because a non-monotone edge-loaded
+curve reads as rho~0 under a single Spearman; pre-registered power number
+(n=8 two-sided Spearman needs |rho|~=.74 for nominal significance — recorded here
+so the null reads correctly); shuffled arm used as empirical permutation null;
+per-atom binomial intervals beside the pooled curve.
 
 Reads shared-format offset files (PF-2.1 schema) once they exist and computes:
   1. Spearman rho: survival_judged vs distance_from_end_tokens, per arm per replicate
@@ -72,6 +78,122 @@ def bootstrap_rho(rows,fn,B=10000,seed=90210):
     vals.sort()
     return vals[int(0.025*B)],vals[int(0.975*B)]
 
+
+def contrasts(rows):
+    """Pre-registered shape contrasts (40pmb): monotone is Spearman; edge-loaded
+    is a SEPARATE statistic, not a rho reading."""
+    lo=[r['survival_judged'] for r in rows if r['source_order_norm']<0.34]
+    mid=[r['survival_judged'] for r in rows if 0.34<=r['source_order_norm']<0.67]
+    hi=[r['survival_judged'] for r in rows if r['source_order_norm']>=0.67]
+    def m(g): return sum(g)/len(g) if g else None
+    ml,mm,mh=m(lo),m(mid),m(hi)
+    out={}
+    if mm is not None and mh is not None: out['C_edge']=mh-mm
+    if ml is not None and mm is not None: out['C_begin']=ml-mm
+    if ml is not None and mh is not None and mm is not None: out['U']=(ml+mh)/2-mm
+    return out
+
+def clopper_pearson(k,n,alpha=0.05):
+    """exact binomial CI via beta inversion, bisection implementation (no scipy)."""
+    if n==0: return (None,None)
+    def bisect(target,p):
+        lo,hi=0.0,1.0
+        for _ in range(60):
+            mid=(lo+hi)/2
+            # P[X>=k] with prob mid, or P[X<=k] — use incomplete beta approx via integration
+            val=betainc(mid,k,n-k+1) if p=='lo' else betainc(mid,k+1,n-k)
+            # crude but deterministic: fall back to normal approx if math is off
+            lo,hi=(mid,hi) if val<target else (lo,mid) if p=='lo' else ((lo,mid) if val<target else (mid,hi))
+        return (lo+hi)/2
+    try:
+        from math import lgamma,exp
+        def betainc(x,a,b):
+            if x<=0: return 0.0
+            if x>=1: return 1.0
+            # continued fraction (Numerical Recipes betacf)
+            def cf(a,b,x):
+                MAXIT=200; EPS=3e-14; FPMIN=1e-300
+                qab=a+b; qap=a+1; qam=a-1
+                c=1.0; d=1-qab*x/qap
+                if abs(d)<FPMIN: d=FPMIN
+                d=1/d; h=d
+                for m in range(1,MAXIT):
+                    m2=2*m
+                    aa=m*(b-m)*x/((qam+m2)*(a+m2))
+                    d=1+aa*d
+                    if abs(d)<FPMIN: d=FPMIN
+                    c=1+aa/c
+                    if abs(c)<FPMIN: c=FPMIN
+                    d=1/d; h*=d*c
+                    aa=-(a+m)*(qab+m)*x/((a+m2)*(qap+m2))
+                    d=1+aa*d
+                    if abs(d)<FPMIN: d=FPMIN
+                    c=1+aa/c
+                    if abs(c)<FPMIN: c=FPMIN
+                    d=1/d; de=d*c; h*=de
+                    if abs(de-1)<EPS: break
+                return h
+            bt=exp(lgamma(a+b)-lgamma(a)-lgamma(b)+a*math.log(x)+b*math.log(1-x))
+            if x<(a+1)/(a+b+2): return bt*cf(a,b,x)/a
+            return 1-bt*cf(b,a,1-x)/b
+        lo=0.0 if k==0 else bisect_beta(alpha/2,k,n-k+1)
+        hi=1.0 if k==n else bisect_beta(1-alpha/2,k+1,n-k)
+        return (lo,hi)
+    except Exception:
+        return (None,None)
+
+def bisect_beta(target,a,b):
+    """invert regularized incomplete beta by bisection."""
+    from math import lgamma,exp,log
+    def betacf(a,b,x):
+        MAXIT=200; EPS=3e-14; FPMIN=1e-300
+        qab=a+b; qap=a+1; qam=a-1
+        c=1.0; d=1-qab*x/qap
+        if abs(d)<FPMIN: d=FPMIN
+        d=1/d; h=d
+        for m in range(1,MAXIT):
+            m2=2*m
+            aa=m*(b-m)*x/((qam+m2)*(a+m2))
+            d=1+aa*d
+            if abs(d)<FPMIN: d=FPMIN
+            c=1+aa/c
+            if abs(c)<FPMIN: c=FPMIN
+            d=1/d; h*=d*c
+            aa=-(a+m)*(qab+m)*x/((a+m2)*(qap+m2))
+            d=1+aa*d
+            if abs(d)<FPMIN: d=FPMIN
+            c=1+aa/c
+            if abs(c)<FPMIN: c=FPMIN
+            d=1/d; de=d*c; h*=de
+            if abs(de-1)<EPS: break
+        return h
+    def ib(x,a,b):
+        if x<=0: return 0.0
+        if x>=1: return 1.0
+        bt=exp(lgamma(a+b)-lgamma(a)-lgamma(b)+a*log(x)+b*log(1-x))
+        if x<(a+1)/(a+b+2): return bt*betacf(a,b,x)/a
+        return 1-bt*betacf(b,a,1-x)/b
+    lo,hi=0.0,1.0
+    for _ in range(80):
+        mid=(lo+hi)/2
+        # P(X<=k-1) style targets: solve ib(x)=target directly
+        if ib(mid,a,b)<target: lo=mid
+        else: hi=mid
+    return (lo+hi)/2
+
+POWER_NOTE={"n_atoms":8,"spearman_two_sided_nominal_abs_rho":0.74,
+ "commitment":"effect size with interval reported whatever the p; a moderate monotone (rho~.5) returning null is a power limitation, not evidence of absence; the shuffled arm is the empirical permutation null for every shape statistic"}
+
+def permutation_null(observed_rows,shuffled_rows_list,stat_fn,B=10000,seed=90210):
+    """empirical null: stat distribution across shuffled-arm replicates.
+    shuffled_rows_list: list of row-lists, one per shuffled replicate."""
+    obs=stat_fn(observed_rows)
+    nulls=[stat_fn(rows) for rows in shuffled_rows_list if rows]
+    if len(nulls)<2: return {'observed':obs,'null_reps':len(nulls),'note':'too few shuffled replicates for empirical null'}
+    exceed=sum(1 for v in nulls if v>=obs)/len(nulls)
+    return {'observed':obs,'null_mean':sum(nulls)/len(nulls),'null_reps':len(nulls),
+            'empirical_p_ge':exceed}
+
 def main(paths):
     out={}
     for path in paths:
@@ -86,8 +208,9 @@ def main(paths):
         lo,hi=bootstrap_rho(rows,spearman)
         key=f"{arm}|r{rep}"
         out[key]={'n':len(rows),'spearman':rho,'partial_exposure':prho,
-                  'ci95':[lo,hi],'shape':shape(rows),
+                  'ci95':[lo,hi],'shape':shape(rows),'contrasts':contrasts(rows),
                   'concordance':sum(1 for r in rows if r['survival_verbatim']==r['survival_judged'])/len(rows) if rows else None}
+    out['_power_note']=POWER_NOTE
     print(json.dumps(out,indent=1,ensure_ascii=False))
     json.dump(out,open('/tmp/run9_position_out.json','w'),ensure_ascii=False,indent=1)
 
