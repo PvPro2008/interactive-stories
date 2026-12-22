@@ -1,6 +1,6 @@
 # Measurement 3 sketch: reconstruction cost (rev 2 — co-design input incorporated, NOT yet frozen)
 
-Status: design sketch, second revision. Co-design input from the science thread incorporated 22.12 late night; open for final round before freeze. Nothing here binds until the freeze commit.
+Status: design sketch, rev 3. Co-design input from the science thread incorporated 22.12 late night; open for final round before freeze. Nothing here binds until the freeze commit.
 
 ## The question
 
