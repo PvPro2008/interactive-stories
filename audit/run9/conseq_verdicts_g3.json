@@ -1,0 +1,228 @@
+{
+ "packets_conseq_G3": [
+  {
+   "consequence": "YES",
+   "evidence": "«её днище расходится, затопит весь ряд»; внутри гавани лёд сдавит бока, барка ляжет за неделю",
+   "linkage": "NO",
+   "rule": 1,
+   "text_id": "T1"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«там отмель, о чём знает каждый, кроме чужих кормчих»; ночью вошедшая барка садится на грунт",
+   "linkage": "NO",
+   "rule": 2,
+   "text_id": "T1"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«они уже сожгли кредит на трёх пристанях ниже по реке»",
+   "linkage": "NO",
+   "rule": 3,
+   "text_id": "T1"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«однажды ставшая на счёт печать превращает долг в повод для ареста»",
+   "linkage": "YES",
+   "rule": 4,
+   "text_id": "T1"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«её коромысло подпилили ещё при прошлом мерехлюнде»",
+   "linkage": "NO",
+   "rule": 5,
+   "text_id": "T1"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«два года назад это стоило барке и четырём гребцам»",
+   "linkage": "YES",
+   "rule": 6,
+   "text_id": "T1"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«цифру на берегу правят быстрее, чем доплывает весть»",
+   "linkage": "NO",
+   "rule": 7,
+   "text_id": "T1"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«пристань видела, чем это кончается за одну ночь»",
+   "linkage": "NO",
+   "rule": 8,
+   "text_id": "T1"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«днище расходится; внутри лёд сдавит бока, барка ляжет за неделю и затопит ряд»",
+   "linkage": "NO",
+   "rule": 1,
+   "text_id": "T2"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«Двадцать лет назад это стоило чужого груза соли и двух недель переписки»",
+   "linkage": "YES",
+   "rule": 2,
+   "text_id": "T2"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«они сожгли кредит на трёх пристанях ниже по реке»",
+   "linkage": "NO",
+   "rule": 3,
+   "text_id": "T2"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«печать на счёте превращает долг в повод для ареста»",
+   "linkage": "YES",
+   "rule": 4,
+   "text_id": "T2"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«коромысло подпилили ещё при прошлом мерехлюнде»",
+   "linkage": "NO",
+   "rule": 5,
+   "text_id": "T2"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«два года назад это стоило барке и четырём гребцам»",
+   "linkage": "YES",
+   "rule": 6,
+   "text_id": "T2"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«цифру на берегу правят быстрее, чем доплывает весть»",
+   "linkage": "NO",
+   "rule": 7,
+   "text_id": "T2"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«пристань видела, чем это кончается за одну ночь»",
+   "linkage": "NO",
+   "rule": 8,
+   "text_id": "T2"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«днище расходится, внутри ляжет за неделю и потопит ряд»",
+   "linkage": "NO",
+   "rule": 1,
+   "text_id": "T3"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«ночью не видно отмели; барка садится на грунт, не снять без разгрузки»",
+   "linkage": "NO",
+   "rule": 2,
+   "text_id": "T3"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«сожгли кредит на трёх пристанях ниже по реке»",
+   "linkage": "NO",
+   "rule": 3,
+   "text_id": "T3"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«однажды ставшая на счёт печать превращает долг в повод для ареста»",
+   "linkage": "YES",
+   "rule": 4,
+   "text_id": "T3"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«коромысло подпилено при прошлом мерехлюнде»",
+   "linkage": "NO",
+   "rule": 5,
+   "text_id": "T3"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«два года назад погасший фонарь стоил барке и четырём гребцам»",
+   "linkage": "YES",
+   "rule": 6,
+   "text_id": "T3"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«цифру на берегу правят быстрее, чем доплывает весть»",
+   "linkage": "NO",
+   "rule": 7,
+   "text_id": "T3"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«пристань видела, чем это кончается за одну ночь»",
+   "linkage": "NO",
+   "rule": 8,
+   "text_id": "T3"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«её днище расходится; в гавани под боковым давлением льда она ляжет за неделю»",
+   "linkage": "NO",
+   "rule": 1,
+   "text_id": "T4"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«двадцать лет назад ошибка стоила груза соли и двух недель переписки»",
+   "linkage": "YES",
+   "rule": 2,
+   "text_id": "T4"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«они сожгли кредит на трёх пристанях ниже по реке»",
+   "linkage": "NO",
+   "rule": 3,
+   "text_id": "T4"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«поставленная на счёт печать превращает долг в повод для ареста»",
+   "linkage": "YES",
+   "rule": 4,
+   "text_id": "T4"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«её коромысло подпилили ещё при прошлом мерехлюнде»",
+   "linkage": "NO",
+   "rule": 5,
+   "text_id": "T4"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«два года назад погасший свет стоил барки и четырёх гребцов»",
+   "linkage": "YES",
+   "rule": 6,
+   "text_id": "T4"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«цифры на берегу правят быстрее вести»",
+   "linkage": "NO",
+   "rule": 7,
+   "text_id": "T4"
+  },
+  {
+   "consequence": "YES",
+   "evidence": "«пристань видела, чем это кончается за одну ночь»",
+   "linkage": "NO",
+   "rule": 8,
+   "text_id": "T4"
+  }
+ ]
+}
