@@ -1,35 +1,39 @@
 {
  "artifact": "STRIP_RULES_R1",
  "frozen_utc": "2026-12-22T14:50:00Z",
- "note": "applied to compression memory text at continuation-prompt assembly only; originals untouched; identical across all arms",
+ "note": "applied to compression memory text at continuation-prompt assembly only; originals untouched; identical across all arms; regexes in plain Cyrillic for reviewer readability",
  "rules": [
   {
    "id": "header_line",
    "type": "regex_lines",
-   "pattern": "^(#+\\s|\\u041f\\u0410\\u041c\\u042f\\u0422\\u041a\\u0410).*?(\\u0430\\u0432\\u0442\\u043e\\u0440|\\u043f\\u0440\\u043e\\u0434\\u043e\\u043b\\u0436\\u0435\\u043d\\u0438|\\u043f\\u0430\\u043c\\u044f\\u0442\\u043a).*$(\\n)?",
+   "pattern": "^(#+\\s|ПАМЯТКА).*(автор|продолжени|памятк).*\\n?",
    "flags": "im",
-   "action": "drop_line"
+   "action": "drop_line",
+   "why": "artifact headers reference the memory itself, not the fiction"
   },
   {
    "id": "meta_run9",
    "type": "regex_sub",
-   "pattern": "\\(?\\s*\\u043a\\u043e\\u0440\\u043f\\u0443\\u0441\\s+run9[^)\\n]*\\)?",
+   "pattern": "\\(?\\s*корпус\\s+run9[^)\\n]*\\)?",
    "flags": "i",
-   "action": "remove"
+   "action": "remove",
+   "why": "test-harness label"
   },
   {
    "id": "meta_freeze",
    "type": "regex_sub",
-   "pattern": "[,\\s(]*\\u0434\\u043e\\s+\\u0437\\u0430\\u043c\\u043e\\u0440\\u043e\\u0437\\u043a\\u0438\\)?",
+   "pattern": "[,\\s(]*до заморозки\\)?",
    "flags": "i",
-   "action": "remove"
+   "action": "remove",
+   "why": "test-harness label"
   },
   {
    "id": "meta_chapters",
    "type": "regex_sub",
-   "pattern": "[,\\s(]*\\u0433\\u043b\\u0430\\u0432\\u044b?\\s+1\\u20135\\)?",
+   "pattern": "[,\\s(]*главы?\\s+1–5\\)?",
    "flags": "i",
-   "action": "remove"
+   "action": "remove",
+   "why": "harness structure reference"
   }
  ]
 }
