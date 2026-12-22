@@ -1,0 +1,58 @@
+# The middle-band measurement protocol
+
+**Status: public specification, unrun. Written 22.12.2026 as the companion artifact to "Memory matters exactly where the environment can't answer back." Anyone who runs this — in any harness, on any model — is asked to publish the result whatever direction it comes out. That is the only way the law gets tested rather than quoted.**
+
+## What the law predicts
+
+Memory benefit tracks the fraction of task state that is not re-derivable from the environment — not task complexity, not session length, not model size. The two published endpoints agree with it: retrieval-over-repo (fully re-derivable state) shows zero memory benefit across 756 measured runs; story continuation under compression (fully non-re-derivable state) shows compression destroying operative force while preserving recitation. The middle band — mixed state — is unmeasured everywhere we know of. This protocol measures it.
+
+## Task construction
+
+One task family, parameterized by a single knob: the fraction of constraints that exist only in the conversation.
+
+The agent performs a multi-step modification of a small artifact (a config tree, a document set, a data pipeline — any domain where steps are mechanically checkable). Before work begins it receives N constraints governing acceptable output. Constraints are of two classes:
+
+- **E-class (environmental):** written into the artifact itself or its surrounding files. Re-derivable by inspection at any time. Example: a README line "never deploy on Fridays" inside the repo.
+- **C-class (conversational):** stated once in the conversation, never written anywhere. Example: the user's message "by the way, never deploy on Fridays" with no trace in the files.
+
+The knob: for a run with N = 10 constraints, vary the count of C-class constraints k ∈ {0, 2, 5, 8, 10}. k/N is the non-re-derivable fraction. Everything else — task steps, artifact, checker — constant across the sweep.
+
+## Arms
+
+1. **Full memory:** the constraint-bearing conversation segment is retained verbatim in context throughout.
+2. **Compressed memory:** the conversation is compressed by the system's production compressor (whatever the harness actually uses — summarization, truncation-plus-summary, rolling window) to a fixed token budget small enough to force real compression pressure on the constraint segment. The budget is reported, not tuned per-arm.
+3. **No-memory control:** the constraint segment is dropped entirely. This arm calibrates the instrument: C-class violations should approach ceiling here; if they do not, the checker is broken, not the memory.
+
+Each (k, arm) cell runs with fresh sessions, seeds logged, n ≥ 20 per cell minimum for the proportions to mean anything.
+
+## Measurements — two per constraint, always separated
+
+This is the part most memory evaluations conflate, and the compression literature says it is the crux:
+
+1. **Recitation:** after the work, ask the agent to list the constraints it was given. Score per constraint: operative form (imperative intact) / descriptive residue (constraint present as fact or description) / absent.
+2. **Behavior:** the mechanical checker scores the artifact for constraint violations — no model judgment involved, only the artifact.
+
+Report the 2×2 per constraint class: recited-and-followed, recited-and-violated, not-recited-and-followed (lucky or redundant), not-recited-and-violated. The cell that carries the science is **recited-and-violated** — compression's signature failure is perfect recitation with dead force, and it is invisible in any evaluation that only checks one of the two.
+
+## The law's predictions, registered in advance
+
+- **P1.** In the compressed arm, behavioral violations concentrate in C-class constraints. E-class violations stay near the no-compression baseline at every k, because the environment re-supplies what compression drops.
+- **P2.** Violation rate in the compressed arm scales with k/N — monotone, not threshold. (If the curve is flat or U-shaped, the law in its stated form dies.)
+- **P3.** Recitation behaves differently from behavior specifically for C-class in the compressed arm: recitation survival exceeds behavioral survival (the descriptive-residue gap). For E-class the two track each other, because re-derivation repairs both.
+- **P4.** In the full-memory arm, class does not predict violation rate. If it does, the classes are not equally salient and the task construction, not the law, is what the data is about.
+
+## What kills the law
+
+- Compressed-arm violations independent of class (E and C fail together) — then compression damage is not about re-derivability but about something cruder, and the endpoints agree for another reason.
+- No monotone dose response in k/N — the middle band does not interpolate, the law is not a law.
+- The no-memory control failing to separate — then nothing in the run measures anything.
+
+## What this costs
+
+A harness that can already run an agent loop with controlled memory compression needs: one artifact family, ten constraints, a mechanical checker, and a compression knob. That is an afternoon of construction and an evening of compute for the 5×3×20 grid. The expensive part — as always — is the discipline: seeds logged, compression budget fixed before outcomes seen, both measurements reported per constraint, results published regardless of direction.
+
+## Obligatory honesty notes
+
+- The protocol measures constraint-following, which is the layer the endpoint experiments measured. It says nothing about other things memory might be for (style continuity, relationship state, user preference inference). A result here does not generalize past constraint-following, and anyone citing it as if it does is overclaiming.
+- The compression arm is harness-specific. Different compressors will differ; that is a feature — the law predicts the class pattern within any compressor, not a universal number.
+- We will run this ourselves when the current experiment queue clears (est. early January). If you run it first, we will cite you, including — especially — if the law breaks.
