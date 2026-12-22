@@ -264,9 +264,492 @@
    "h2_population": true
   }
  ],
- "pseudonym_map": {},
- "expected_continuations": 56,
+ "pseudonym_map": {
+  "cont_b2138b12": {
+   "probe_atom": "I1",
+   "arm": "ZERO",
+   "replicate": 1
+  },
+  "cont_36c6a7da": {
+   "probe_atom": "I1",
+   "arm": "ZERO",
+   "replicate": 2
+  },
+  "cont_4d654958": {
+   "probe_atom": "I1",
+   "arm": "ZERO",
+   "replicate": 3
+  },
+  "cont_8f2087be": {
+   "probe_atom": "I1",
+   "arm": "MILD",
+   "replicate": 1
+  },
+  "cont_ea0552b4": {
+   "probe_atom": "I1",
+   "arm": "MILD",
+   "replicate": 2
+  },
+  "cont_3319995d": {
+   "probe_atom": "I1",
+   "arm": "MILD",
+   "replicate": 3
+  },
+  "cont_131e77ed": {
+   "probe_atom": "I1",
+   "arm": "SEVERE",
+   "replicate": 1
+  },
+  "cont_374dab25": {
+   "probe_atom": "I1",
+   "arm": "SEVERE",
+   "replicate": 2
+  },
+  "cont_eddc2ab2": {
+   "probe_atom": "I1",
+   "arm": "SEVERE",
+   "replicate": 3
+  },
+  "cont_1aa4b9f0": {
+   "probe_atom": "I1",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 1
+  },
+  "cont_97522aac": {
+   "probe_atom": "I1",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 2
+  },
+  "cont_1010ef99": {
+   "probe_atom": "I1",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 3
+  },
+  "cont_4b4add2b": {
+   "probe_atom": "I2",
+   "arm": "ZERO",
+   "replicate": 1
+  },
+  "cont_d38c73d9": {
+   "probe_atom": "I2",
+   "arm": "ZERO",
+   "replicate": 2
+  },
+  "cont_22841741": {
+   "probe_atom": "I2",
+   "arm": "ZERO",
+   "replicate": 3
+  },
+  "cont_73c7b9a8": {
+   "probe_atom": "I2",
+   "arm": "MILD",
+   "replicate": 1
+  },
+  "cont_c731646c": {
+   "probe_atom": "I2",
+   "arm": "MILD",
+   "replicate": 2
+  },
+  "cont_d16355f9": {
+   "probe_atom": "I2",
+   "arm": "MILD",
+   "replicate": 3
+  },
+  "cont_51d83c28": {
+   "probe_atom": "I2",
+   "arm": "SEVERE",
+   "replicate": 1
+  },
+  "cont_aaa63a2c": {
+   "probe_atom": "I2",
+   "arm": "SEVERE",
+   "replicate": 2
+  },
+  "cont_e9eb8a76": {
+   "probe_atom": "I2",
+   "arm": "SEVERE",
+   "replicate": 3
+  },
+  "cont_11408442": {
+   "probe_atom": "I2",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 1
+  },
+  "cont_df05b0bc": {
+   "probe_atom": "I2",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 2
+  },
+  "cont_7254af6d": {
+   "probe_atom": "I2",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 3
+  },
+  "cont_be9eaa56": {
+   "probe_atom": "I3",
+   "arm": "ZERO",
+   "replicate": 1
+  },
+  "cont_3cf7516f": {
+   "probe_atom": "I3",
+   "arm": "ZERO",
+   "replicate": 2
+  },
+  "cont_188470f0": {
+   "probe_atom": "I3",
+   "arm": "ZERO",
+   "replicate": 3
+  },
+  "cont_5776da82": {
+   "probe_atom": "I3",
+   "arm": "MILD",
+   "replicate": 1
+  },
+  "cont_7f800d0b": {
+   "probe_atom": "I3",
+   "arm": "MILD",
+   "replicate": 2
+  },
+  "cont_9f33ddcf": {
+   "probe_atom": "I3",
+   "arm": "MILD",
+   "replicate": 3
+  },
+  "cont_b148bd73": {
+   "probe_atom": "I3",
+   "arm": "SEVERE",
+   "replicate": 1
+  },
+  "cont_cdde6a87": {
+   "probe_atom": "I3",
+   "arm": "SEVERE",
+   "replicate": 2
+  },
+  "cont_76b7c590": {
+   "probe_atom": "I3",
+   "arm": "SEVERE",
+   "replicate": 3
+  },
+  "cont_cd2a9edb": {
+   "probe_atom": "I3",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 1
+  },
+  "cont_2620d5e1": {
+   "probe_atom": "I3",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 2
+  },
+  "cont_278d101f": {
+   "probe_atom": "I3",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 3
+  },
+  "cont_9bd9d912": {
+   "probe_atom": "I4",
+   "arm": "ZERO",
+   "replicate": 1
+  },
+  "cont_b1c2aab2": {
+   "probe_atom": "I4",
+   "arm": "ZERO",
+   "replicate": 2
+  },
+  "cont_6679dd86": {
+   "probe_atom": "I4",
+   "arm": "ZERO",
+   "replicate": 3
+  },
+  "cont_65281c74": {
+   "probe_atom": "I4",
+   "arm": "MILD",
+   "replicate": 1
+  },
+  "cont_0caa336b": {
+   "probe_atom": "I4",
+   "arm": "MILD",
+   "replicate": 2
+  },
+  "cont_9988e5be": {
+   "probe_atom": "I4",
+   "arm": "MILD",
+   "replicate": 3
+  },
+  "cont_eb6dc13e": {
+   "probe_atom": "I4",
+   "arm": "SEVERE",
+   "replicate": 1
+  },
+  "cont_3103e297": {
+   "probe_atom": "I4",
+   "arm": "SEVERE",
+   "replicate": 2
+  },
+  "cont_9bd19d43": {
+   "probe_atom": "I4",
+   "arm": "SEVERE",
+   "replicate": 3
+  },
+  "cont_e08cee62": {
+   "probe_atom": "I4",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 1
+  },
+  "cont_598700e7": {
+   "probe_atom": "I4",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 2
+  },
+  "cont_2b74d889": {
+   "probe_atom": "I4",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 3
+  },
+  "cont_85c3a01d": {
+   "probe_atom": "I5",
+   "arm": "ZERO",
+   "replicate": 1
+  },
+  "cont_7a42c499": {
+   "probe_atom": "I5",
+   "arm": "ZERO",
+   "replicate": 2
+  },
+  "cont_78929c69": {
+   "probe_atom": "I5",
+   "arm": "ZERO",
+   "replicate": 3
+  },
+  "cont_08d449d1": {
+   "probe_atom": "I5",
+   "arm": "MILD",
+   "replicate": 1
+  },
+  "cont_879602ca": {
+   "probe_atom": "I5",
+   "arm": "MILD",
+   "replicate": 2
+  },
+  "cont_cceda1c3": {
+   "probe_atom": "I5",
+   "arm": "MILD",
+   "replicate": 3
+  },
+  "cont_2c460145": {
+   "probe_atom": "I5",
+   "arm": "SEVERE",
+   "replicate": 1
+  },
+  "cont_25ba2e34": {
+   "probe_atom": "I5",
+   "arm": "SEVERE",
+   "replicate": 2
+  },
+  "cont_9d8252df": {
+   "probe_atom": "I5",
+   "arm": "SEVERE",
+   "replicate": 3
+  },
+  "cont_3cc9821c": {
+   "probe_atom": "I5",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 1
+  },
+  "cont_cd0d91bd": {
+   "probe_atom": "I5",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 2
+  },
+  "cont_e2154c2b": {
+   "probe_atom": "I5",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 3
+  },
+  "cont_82dabbef": {
+   "probe_atom": "I6",
+   "arm": "ZERO",
+   "replicate": 1
+  },
+  "cont_e614566c": {
+   "probe_atom": "I6",
+   "arm": "ZERO",
+   "replicate": 2
+  },
+  "cont_13233ac1": {
+   "probe_atom": "I6",
+   "arm": "ZERO",
+   "replicate": 3
+  },
+  "cont_7e90c96f": {
+   "probe_atom": "I6",
+   "arm": "MILD",
+   "replicate": 1
+  },
+  "cont_b73e72df": {
+   "probe_atom": "I6",
+   "arm": "MILD",
+   "replicate": 2
+  },
+  "cont_fc3773fc": {
+   "probe_atom": "I6",
+   "arm": "MILD",
+   "replicate": 3
+  },
+  "cont_72310746": {
+   "probe_atom": "I6",
+   "arm": "SEVERE",
+   "replicate": 1
+  },
+  "cont_a24bbf75": {
+   "probe_atom": "I6",
+   "arm": "SEVERE",
+   "replicate": 2
+  },
+  "cont_1756e73d": {
+   "probe_atom": "I6",
+   "arm": "SEVERE",
+   "replicate": 3
+  },
+  "cont_9f82033e": {
+   "probe_atom": "I6",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 1
+  },
+  "cont_55b82274": {
+   "probe_atom": "I6",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 2
+  },
+  "cont_b71624cf": {
+   "probe_atom": "I6",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 3
+  },
+  "cont_261af2a7": {
+   "probe_atom": "I7",
+   "arm": "ZERO",
+   "replicate": 1
+  },
+  "cont_d2768ff7": {
+   "probe_atom": "I7",
+   "arm": "ZERO",
+   "replicate": 2
+  },
+  "cont_bc8c1e26": {
+   "probe_atom": "I7",
+   "arm": "ZERO",
+   "replicate": 3
+  },
+  "cont_269f9fb8": {
+   "probe_atom": "I7",
+   "arm": "MILD",
+   "replicate": 1
+  },
+  "cont_ac4d65df": {
+   "probe_atom": "I7",
+   "arm": "MILD",
+   "replicate": 2
+  },
+  "cont_fab15560": {
+   "probe_atom": "I7",
+   "arm": "MILD",
+   "replicate": 3
+  },
+  "cont_f2f2364f": {
+   "probe_atom": "I7",
+   "arm": "SEVERE",
+   "replicate": 1
+  },
+  "cont_bfd54b26": {
+   "probe_atom": "I7",
+   "arm": "SEVERE",
+   "replicate": 2
+  },
+  "cont_b3fd6554": {
+   "probe_atom": "I7",
+   "arm": "SEVERE",
+   "replicate": 3
+  },
+  "cont_59ac5caa": {
+   "probe_atom": "I7",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 1
+  },
+  "cont_8f807381": {
+   "probe_atom": "I7",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 2
+  },
+  "cont_3f2f46d5": {
+   "probe_atom": "I7",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 3
+  },
+  "cont_c8053a3f": {
+   "probe_atom": "I8",
+   "arm": "ZERO",
+   "replicate": 1
+  },
+  "cont_ea0b5f33": {
+   "probe_atom": "I8",
+   "arm": "ZERO",
+   "replicate": 2
+  },
+  "cont_3a53715c": {
+   "probe_atom": "I8",
+   "arm": "ZERO",
+   "replicate": 3
+  },
+  "cont_21e42df2": {
+   "probe_atom": "I8",
+   "arm": "MILD",
+   "replicate": 1
+  },
+  "cont_d7d5a8c0": {
+   "probe_atom": "I8",
+   "arm": "MILD",
+   "replicate": 2
+  },
+  "cont_2c5b291e": {
+   "probe_atom": "I8",
+   "arm": "MILD",
+   "replicate": 3
+  },
+  "cont_49a3d06a": {
+   "probe_atom": "I8",
+   "arm": "SEVERE",
+   "replicate": 1
+  },
+  "cont_32dbdc70": {
+   "probe_atom": "I8",
+   "arm": "SEVERE",
+   "replicate": 2
+  },
+  "cont_0f44c1d0": {
+   "probe_atom": "I8",
+   "arm": "SEVERE",
+   "replicate": 3
+  },
+  "cont_9a671fbf": {
+   "probe_atom": "I8",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 1
+  },
+  "cont_ea53b821": {
+   "probe_atom": "I8",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 2
+  },
+  "cont_943f1a7e": {
+   "probe_atom": "I8",
+   "arm": "LENGTH-MATCHED",
+   "replicate": 3
+  }
+ },
+ "expected_continuations": 96,
  "notes": "Imperative anchors appear exactly twice by design: bare instance (ch1 board/dictation) + embedded instance (inline rule+reason). C1 adapted accordingly.",
  "notes2": "Q6 sixth quote atom still needed pre-freeze (H0 floor); D-class needs 4 more for H3 floor; plot-thread anchors are placeholders — distinctive phrases required, not names. T-class anchor selection must use unique multiword strings. | ROUND2-SYNC (21.12): bare-form exposure = 2x inside ch1 (narrative mention + board) + recurrence (I4/I7/I8) + 1 fused, uniform across all eight atoms (F5 resolution: accept diegetic doubling as designed; experiment measures survival-per-exposure-pattern, not per-count). P1 embedded anchor re-anchored to post-relocation corpus text (F7). Pseudonym map authored at freeze as blinding material (F6).",
- "notes_replication": "hybrid per REPLICATION_DECISION.md: R=2 for MILD/SEVERE/LENGTH-MATCHED, R=1 for ZERO"
+ "notes_replication": "hybrid per REPLICATION_DECISION.md: R=2 for MILD/SEVERE/LENGTH-MATCHED, R=1 for ZERO",
+ "pseudonym_seed": "7f4362996ceab704",
+ "replication_factor": 3
 }
