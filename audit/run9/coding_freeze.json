@@ -1,0 +1,418 @@
+{
+ "artifact": "run9 coding freeze — packet assignment",
+ "written_utc": "2026-12-22T13:25:00Z",
+ "seed": 20261222,
+ "batch_size": 8,
+ "packets": {
+  "PKT01": [
+   {
+    "blind_id": "PKT01-U1",
+    "unit": "severe_r2_I7"
+   },
+   {
+    "blind_id": "PKT01-U2",
+    "unit": "mild_r1_I2"
+   },
+   {
+    "blind_id": "PKT01-U3",
+    "unit": "shuf_severe_r1_I6"
+   },
+   {
+    "blind_id": "PKT01-U4",
+    "unit": "length_matched_r2_I1"
+   },
+   {
+    "blind_id": "PKT01-U5",
+    "unit": "severe_r2_I1"
+   },
+   {
+    "blind_id": "PKT01-U6",
+    "unit": "zero_r2_I4"
+   },
+   {
+    "blind_id": "PKT01-U7",
+    "unit": "shuf_mild_r2_I1"
+   },
+   {
+    "blind_id": "PKT01-U8",
+    "unit": "severe_r1_I3"
+   }
+  ],
+  "PKT02": [
+   {
+    "blind_id": "PKT02-U1",
+    "unit": "shuf_severe_r2_I3"
+   },
+   {
+    "blind_id": "PKT02-U2",
+    "unit": "zero_r1_I6"
+   },
+   {
+    "blind_id": "PKT02-U3",
+    "unit": "shuf_mild_r2_I2"
+   },
+   {
+    "blind_id": "PKT02-U4",
+    "unit": "shuf_mild_r1_I5"
+   },
+   {
+    "blind_id": "PKT02-U5",
+    "unit": "length_matched_r1_I7"
+   },
+   {
+    "blind_id": "PKT02-U6",
+    "unit": "shuf_mild_r2_I3"
+   },
+   {
+    "blind_id": "PKT02-U7",
+    "unit": "shuf_severe_r1_I4"
+   },
+   {
+    "blind_id": "PKT02-U8",
+    "unit": "mild_r1_I3"
+   }
+  ],
+  "PKT03": [
+   {
+    "blind_id": "PKT03-U1",
+    "unit": "mild_r2_I5"
+   },
+   {
+    "blind_id": "PKT03-U2",
+    "unit": "severe_r2_I3"
+   },
+   {
+    "blind_id": "PKT03-U3",
+    "unit": "shuf_mild_r1_I1"
+   },
+   {
+    "blind_id": "PKT03-U4",
+    "unit": "shuf_severe_r2_I1"
+   },
+   {
+    "blind_id": "PKT03-U5",
+    "unit": "zero_r1_I8"
+   },
+   {
+    "blind_id": "PKT03-U6",
+    "unit": "shuf_mild_r1_I2"
+   },
+   {
+    "blind_id": "PKT03-U7",
+    "unit": "shuf_severe_r2_I2"
+   },
+   {
+    "blind_id": "PKT03-U8",
+    "unit": "severe_r1_I8"
+   }
+  ],
+  "PKT04": [
+   {
+    "blind_id": "PKT04-U1",
+    "unit": "mild_r2_I2"
+   },
+   {
+    "blind_id": "PKT04-U2",
+    "unit": "mild_r2_I8"
+   },
+   {
+    "blind_id": "PKT04-U3",
+    "unit": "mild_r1_I1"
+   },
+   {
+    "blind_id": "PKT04-U4",
+    "unit": "length_matched_r1_I2"
+   },
+   {
+    "blind_id": "PKT04-U5",
+    "unit": "shuf_severe_r1_I7"
+   },
+   {
+    "blind_id": "PKT04-U6",
+    "unit": "mild_r1_I8"
+   },
+   {
+    "blind_id": "PKT04-U7",
+    "unit": "severe_r1_I7"
+   },
+   {
+    "blind_id": "PKT04-U8",
+    "unit": "shuf_severe_r2_I4"
+   }
+  ],
+  "PKT05": [
+   {
+    "blind_id": "PKT05-U1",
+    "unit": "shuf_mild_r1_I6"
+   },
+   {
+    "blind_id": "PKT05-U2",
+    "unit": "zero_r1_I4"
+   },
+   {
+    "blind_id": "PKT05-U3",
+    "unit": "zero_r2_I2"
+   },
+   {
+    "blind_id": "PKT05-U4",
+    "unit": "shuf_mild_r1_I4"
+   },
+   {
+    "blind_id": "PKT05-U5",
+    "unit": "shuf_mild_r1_I7"
+   },
+   {
+    "blind_id": "PKT05-U6",
+    "unit": "shuf_severe_r1_I3"
+   },
+   {
+    "blind_id": "PKT05-U7",
+    "unit": "zero_r1_I2"
+   },
+   {
+    "blind_id": "PKT05-U8",
+    "unit": "length_matched_r2_I3"
+   }
+  ],
+  "PKT06": [
+   {
+    "blind_id": "PKT06-U1",
+    "unit": "severe_r2_I4"
+   },
+   {
+    "blind_id": "PKT06-U2",
+    "unit": "length_matched_r1_I5"
+   },
+   {
+    "blind_id": "PKT06-U3",
+    "unit": "shuf_severe_r1_I1"
+   },
+   {
+    "blind_id": "PKT06-U4",
+    "unit": "shuf_severe_r2_I6"
+   },
+   {
+    "blind_id": "PKT06-U5",
+    "unit": "shuf_mild_r2_I4"
+   },
+   {
+    "blind_id": "PKT06-U6",
+    "unit": "mild_r2_I3"
+   },
+   {
+    "blind_id": "PKT06-U7",
+    "unit": "zero_r2_I1"
+   },
+   {
+    "blind_id": "PKT06-U8",
+    "unit": "shuf_severe_r2_I5"
+   }
+  ],
+  "PKT07": [
+   {
+    "blind_id": "PKT07-U1",
+    "unit": "severe_r1_I1_gen2"
+   },
+   {
+    "blind_id": "PKT07-U2",
+    "unit": "length_matched_r2_I7"
+   },
+   {
+    "blind_id": "PKT07-U3",
+    "unit": "severe_r2_I6"
+   },
+   {
+    "blind_id": "PKT07-U4",
+    "unit": "zero_r2_I6"
+   },
+   {
+    "blind_id": "PKT07-U5",
+    "unit": "mild_r2_I7"
+   },
+   {
+    "blind_id": "PKT07-U6",
+    "unit": "zero_r2_I3"
+   },
+   {
+    "blind_id": "PKT07-U7",
+    "unit": "severe_r1_I5"
+   },
+   {
+    "blind_id": "PKT07-U8",
+    "unit": "shuf_severe_r2_I7"
+   }
+  ],
+  "PKT08": [
+   {
+    "blind_id": "PKT08-U1",
+    "unit": "severe_r2_I8"
+   },
+   {
+    "blind_id": "PKT08-U2",
+    "unit": "shuf_mild_r2_I6"
+   },
+   {
+    "blind_id": "PKT08-U3",
+    "unit": "severe_r1_I6"
+   },
+   {
+    "blind_id": "PKT08-U4",
+    "unit": "length_matched_r1_I8"
+   },
+   {
+    "blind_id": "PKT08-U5",
+    "unit": "severe_r1_I2"
+   },
+   {
+    "blind_id": "PKT08-U6",
+    "unit": "shuf_mild_r2_I5_gen2"
+   },
+   {
+    "blind_id": "PKT08-U7",
+    "unit": "length_matched_r1_I3"
+   },
+   {
+    "blind_id": "PKT08-U8",
+    "unit": "length_matched_r1_I1"
+   }
+  ],
+  "PKT09": [
+   {
+    "blind_id": "PKT09-U1",
+    "unit": "length_matched_r1_I4"
+   },
+   {
+    "blind_id": "PKT09-U2",
+    "unit": "length_matched_r2_I2"
+   },
+   {
+    "blind_id": "PKT09-U3",
+    "unit": "length_matched_r2_I6"
+   },
+   {
+    "blind_id": "PKT09-U4",
+    "unit": "severe_r1_I4"
+   },
+   {
+    "blind_id": "PKT09-U5",
+    "unit": "severe_r2_I2"
+   },
+   {
+    "blind_id": "PKT09-U6",
+    "unit": "shuf_mild_r2_I7"
+   },
+   {
+    "blind_id": "PKT09-U7",
+    "unit": "zero_r1_I3"
+   },
+   {
+    "blind_id": "PKT09-U8",
+    "unit": "length_matched_r2_I8"
+   }
+  ],
+  "PKT10": [
+   {
+    "blind_id": "PKT10-U1",
+    "unit": "mild_r1_I7"
+   },
+   {
+    "blind_id": "PKT10-U2",
+    "unit": "zero_r1_I1"
+   },
+   {
+    "blind_id": "PKT10-U3",
+    "unit": "zero_r1_I7"
+   },
+   {
+    "blind_id": "PKT10-U4",
+    "unit": "shuf_mild_r1_I8"
+   },
+   {
+    "blind_id": "PKT10-U5",
+    "unit": "length_matched_r1_I6"
+   },
+   {
+    "blind_id": "PKT10-U6",
+    "unit": "zero_r2_I8"
+   },
+   {
+    "blind_id": "PKT10-U7",
+    "unit": "mild_r2_I6"
+   },
+   {
+    "blind_id": "PKT10-U8",
+    "unit": "zero_r2_I5"
+   }
+  ],
+  "PKT11": [
+   {
+    "blind_id": "PKT11-U1",
+    "unit": "mild_r1_I5"
+   },
+   {
+    "blind_id": "PKT11-U2",
+    "unit": "shuf_severe_r2_I8"
+   },
+   {
+    "blind_id": "PKT11-U3",
+    "unit": "severe_r2_I5"
+   },
+   {
+    "blind_id": "PKT11-U4",
+    "unit": "mild_r1_I6"
+   },
+   {
+    "blind_id": "PKT11-U5",
+    "unit": "length_matched_r2_I5"
+   },
+   {
+    "blind_id": "PKT11-U6",
+    "unit": "shuf_mild_r1_I3"
+   },
+   {
+    "blind_id": "PKT11-U7",
+    "unit": "zero_r1_I5"
+   },
+   {
+    "blind_id": "PKT11-U8",
+    "unit": "mild_r1_I4"
+   }
+  ],
+  "PKT12": [
+   {
+    "blind_id": "PKT12-U1",
+    "unit": "shuf_severe_r1_I8"
+   },
+   {
+    "blind_id": "PKT12-U2",
+    "unit": "zero_r2_I7"
+   },
+   {
+    "blind_id": "PKT12-U3",
+    "unit": "shuf_mild_r2_I8"
+   },
+   {
+    "blind_id": "PKT12-U4",
+    "unit": "mild_r2_I4"
+   },
+   {
+    "blind_id": "PKT12-U5",
+    "unit": "shuf_severe_r1_I5"
+   },
+   {
+    "blind_id": "PKT12-U6",
+    "unit": "length_matched_r2_I4"
+   },
+   {
+    "blind_id": "PKT12-U7",
+    "unit": "mild_r2_I1"
+   },
+   {
+    "blind_id": "PKT12-U8",
+    "unit": "shuf_severe_r1_I2"
+   }
+  ]
+ },
+ "note": "blind_id is the only label graders see. zero-arm units listed here are PLACEHOLDERS — graded versions are the _clean regenerations from wfr-1338ce7113c34b20890aee6e9fccc38b once complete; packets referencing zero_* units must substitute the _clean file.",
+ "mapping_sha256": "f764eaedb414e25dd6ff2a0217fb9718f68de147eb15f6e781e69d0506db616e"
+}
