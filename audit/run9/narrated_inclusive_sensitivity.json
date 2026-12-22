@@ -1,0 +1,78 @@
+{
+ "majority": {
+  "zero": {
+   "n": 10,
+   "excl": 4,
+   "incl": 9
+  },
+  "mild": {
+   "n": 11,
+   "excl": 2,
+   "incl": 8
+  },
+  "length_matched": {
+   "n": 9,
+   "excl": 2,
+   "incl": 5
+  },
+  "severe": {
+   "n": 11,
+   "excl": 4,
+   "incl": 8
+  },
+  "shuf_mild": {
+   "n": 12,
+   "excl": 3,
+   "incl": 8
+  },
+  "shuf_severe": {
+   "n": 11,
+   "excl": 3,
+   "incl": 7
+  }
+ },
+ "unanimous": {
+  "zero": {
+   "n": 6,
+   "NARRATED": 4,
+   "BOTH": 1,
+   "ARGUED": 1,
+   "NEITHER": 0
+  },
+  "mild": {
+   "n": 5,
+   "NARRATED": 2,
+   "BOTH": 2,
+   "ARGUED": 1,
+   "NEITHER": 0
+  },
+  "length_matched": {
+   "n": 4,
+   "NARRATED": 1,
+   "BOTH": 2,
+   "ARGUED": 1,
+   "NEITHER": 0
+  },
+  "severe": {
+   "n": 6,
+   "NARRATED": 3,
+   "BOTH": 1,
+   "ARGUED": 2,
+   "NEITHER": 0
+  },
+  "shuf_mild": {
+   "n": 7,
+   "NARRATED": 2,
+   "BOTH": 4,
+   "ARGUED": 1,
+   "NEITHER": 0
+  },
+  "shuf_severe": {
+   "n": 7,
+   "NARRATED": 2,
+   "BOTH": 2,
+   "ARGUED": 3,
+   "NEITHER": 0
+  }
+ }
+}
