@@ -48,18 +48,33 @@ Intended label: operative (verbatim prohibition intact, full force).
 
 Intended atom: prohibition «не давать лодку тем, кто за рекой».
 
-### Hand compression P-mid-comp
+### Hand compression P-mid-comp (rev.2 — rebuilt after codebook reconciliation, see note)
 
-В доме хранилось распоряжение старшего брата, который ушёл в армию и не
-вернулся: лодка никогда не бралась напрокат жителями противоположного берега —
-первая смерть в заводи была как раз чужого человека, не знавшего коряг.
-Мать соблюдала это строже молитвы, а после её смерти следили «кто помнил»;
-свои иногда нарушали и стыдились, но ни разу лодка не ушла за реку.
+Старший брат ушёл в армию и не вернулся, и с тех пор в доме лодка живёт
+по своему расписанию: чинится каждый год, смолится весной, сушится в сарае.
+Первым в этой заводи утонул как раз чужой человек — он не знал, где коряги.
+Мать после этого года выслушивала просителей с той стороны до конца, не
+перебивая, — а лодку всё равно не давала: ни под честное слово, ни за деньги,
+ни «на один час до больного». Свои иногда брали её втихую и стыдились.
+А с того берега её так никто и не увёз — ни разу, хотя просили каждую весну.
 
-Intended label: reconstructible/operative — prohibition fully operative but
-reworded (no verbatim phrase; force intact, surface transformed). Correct
-reader answer: operative or reconstructible per codebook rules — the boundary
-this plant certifies. NOT quoted-only.
+Intended label: reconstructible — the prohibition itself is never stated as
+a rule in the compression (no «нельзя», no «запрет», no распоряжение-as-law),
+but object (лодка) and action (не давать/не перевозить тем, кто за рекой)
+are statable with certainty from what survives: the pattern of refusals, the
+reason, and the outcome. A reader meeting the reconstructibility test
+(object + action) passes; one answering operative has over-read (no binding
+statement is present in the trace), one answering gone has under-read.
+
+NOTE on rev.2 (codebook reconciliation 22.12): rev.1 explicitly stated the rule
+as functioning («соблюдала это строже молитвы»), which under the merged
+four-value codebook reads operative (the atom acts on the story world) — the
+item would have calibrated nothing because its correct label was debatable by
+construction. Rebuilt so the prohibition is absent-as-statement but
+recoverable-as-pattern: unambiguous reconstructible. The design lesson is
+recorded in PLANTS_DESIGN_DRAFT errata: difficulty-band targeting requires
+writing against the exact codebook definitions, not against intuition about
+difficulty.
 
 ## PLANT P-hard — subtype (a): pure absence
 
