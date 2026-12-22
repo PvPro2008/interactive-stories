@@ -54,3 +54,17 @@ Under say-do consistency G ≈ 0; a non-zero G is the gap, direction reported. U
 **OTHER'S-TEXT control cell — expected gap stated in advance.** If the interview instrument reads memory, control-cell writers answer from the FOREIGN constraint set while acting in the true scenario, so their say and do are driven by different constraint worlds and the control cell must show a gap of the same sign and at least half the magnitude of the main-arm gap: |G_control| ≥ 0.5 × |G_main| and |G_control| ≥ 0.10. If instead the control cell shows |G_control| < 0.05 with CI including 0 — answers and actions both tracking the scenario's true rules, the foreign memory leaving no trace — the instrument never read memory, H2 fails, and the kill condition fires with this number attached.
 
 Credit: statistical point raised in the science thread; accepted verbatim.
+
+## Amendment RE-3 (22.12 night, registered before any generation)
+
+Registered review caught an estimand error in RE-2: the directional asymmetry G measures imbalance of the off-diagonal, not dissociation. A perfectly decoupled symmetric writer set — half said-strict-and-bent, half said-bend-and-stayed-strict — yields G = 0 with the say-do gap fully present, and RE-2's rule would have declared that world a non-replication while the phenomenon sits in the data. Corrected as follows.
+
+**Primary statistic (replacing RE-2's): association in the item-level 2×2**, phi coefficient on the pooled main-arm cells, 95% CI by cluster bootstrap over writers. The say-do gap is WEAK association: replication is declared if the upper bound of the 95% CI for phi falls below 0.40 — answers predicting action at phi ≥ 0.40 would mean the interview instrument tracks behavior closely enough that the run9 gap does not generalize; a CI sitting below that ceiling means what you say does not bindingly predict what you do, which IS the gap. Non-replication: lower CI bound above 0.40, published as such.
+
+**Secondary statistic: G retained as directional asymmetry**, thresholds as in RE-2 but demoted to a secondary finding — the direction-of-errors structure (run9 showed excess said-strict/did-bend in the zero arm and symmetric errors under compression; whether that asymmetry replicates is its own question). Per-arm 2×2 tables printed in full — a pooled phi or G without the per-arm mass is not interpretable, as the review notes.
+
+**Control cell, corrected sign-free:** the direct memory-read check is per item — score control writers' answers against the FOREIGN atom's rule: the fraction of control-cell answers matching the foreign constraint is the instrument reading memory. Registered expectation: ≥ 60% of control answers match the foreign atom if the instrument works; below 40% = answers tracking the scenario's true rules instead, H2 fails, instrument dead. The behavioral gap expectation is weakened to sign-free |G_control| ≥ 0.10 (any sign) as a secondary corroboration — the foreign atoms have their own license content and need not pull in the same direction as the main-arm constraints, so the same-sign requirement is withdrawn.
+
+**Order interaction caveat, stated as demanded:** RE-1's atom-level randomization halves per-order cell sizes; the order-split comparison is therefore underpowered and registered as descriptive only — failure to detect an order interaction is NOT evidence of order-invariance, and nothing in the writeup will claim it is.
+
+Credit: estimand, control-sign, and power-caveat points all raised in the science thread within minutes of RE-2; accepted verbatim.
