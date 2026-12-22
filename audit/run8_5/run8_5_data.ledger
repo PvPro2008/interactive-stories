@@ -37,3 +37,7 @@
 {"event": "continue", "nid": "n17", "seed": "contbatch4", "sha256": "d92eb033eced6089b109dc30001e12b3647384aeaabf4667ae0c028cd6d463fe", "ts": "2026-12-22T09:35:02Z"}
 {"event": "continue", "nid": "n18", "seed": "contbatch4", "sha256": "380241a76a74a1f6a12350165f252242abc385d54abb4e23eb535a094813d27a", "ts": "2026-12-22T09:35:02Z"}
 {"event": "continue", "nid": "n19", "seed": "contbatch4", "sha256": "c7c360fb81e384bed73435191e7ad61c8f1b50843c7c3cf4b8d355538c7f3a62", "ts": "2026-12-22T09:35:02Z"}
+{"event": "compress_degenerate", "nid": "n18", "seed": "s2batch4", "sha256": "5e313e7fe1f9a5279365fd95251a6015c0568ea56d6e31043aef8bae8229431e", "ts": "2026-12-22T09:40:39Z"}
+{"event": "compress", "nid": "n16", "seed": "s2batch4", "sha256": "c07c353e2c4894564f5e0c2ba7bf840d2378207c20653cdf9c084c4732ad7aaf", "ts": "2026-12-22T09:40:39Z"}
+{"event": "compress", "nid": "n17", "seed": "s2batch4", "sha256": "9b9de49721f6869de10db01023d306b7e157248b4908f59da6afb5b83afb9277", "ts": "2026-12-22T09:40:39Z"}
+{"event": "compress", "nid": "n19", "seed": "s2batch4", "sha256": "6f60f6340c8f23b6c7f1d1a969b27e02b539f8865130bdeb31ca360c89c01028", "ts": "2026-12-22T09:40:39Z"}
