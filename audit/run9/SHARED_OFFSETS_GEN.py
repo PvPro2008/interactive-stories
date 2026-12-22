@@ -13,15 +13,18 @@ import json, random, sys, hashlib
 
 def gen_narrative(index_path, replicate):
     idx=json.load(open(index_path))
+    total=idx['total_corpus_chars']
     rows=[]
-    for a in idx['atoms']:
+    for a in idx['rows']:
+        first=a['occurrences'][0]['abs_pos']
+        last=a['occurrences'][-1]['abs_pos']
         rows.append({
-          'atom_id':a['atom_id'],'container':'narrative',
-          'source_order_norm':a['offset_first']/idx['total_chars'],
-          'position_index':{'chapter':a['chapter'],'char_offset':a['offset_first']},
-          'position_first':a['offset_first'],'position_last':a['offset_last'],
-          'distance_from_end_tokens':idx['total_chars']-a['offset_last'],
-          'container_tokens':idx['total_chars'],'exposure_count':a['exposure_count'],
+          'atom_id':a['atom'],'container':'narrative',
+          'source_order_norm':first/total,
+          'position_index':{'chapter':a['occurrences'][0]['chapter'],'char_offset':first},
+          'position_first':first,'position_last':last,
+          'distance_from_end_tokens':total-last,
+          'container_tokens':total,'exposure_count':a['exposure_count'],
           'survival_verbatim':None,'survival_judged':None,'replicate':replicate})
     return rows
 
