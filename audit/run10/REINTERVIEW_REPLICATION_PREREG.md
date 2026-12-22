@@ -25,3 +25,13 @@ n per cell set from the run9 bend-bend cell counts: the smallest consensus cell 
 
 - If H2 fails (answers track true rules under foreign memory), the interview instrument is dead as a memory probe and the say-do gap is re-attributed to scene inference; published as such.
 - If interview and action agree above 85% pooled, the run9 say-do gap does not replicate; published as a non-replication with the protocol differences (order reversal, unannounced atoms) listed as candidate causes.
+
+## Amendment RE-1 (22.12 evening, registered before any generation)
+
+Registered review caught an interaction the original design missed: fixed order (interview-before-continuation) anchors the writer — "I said strict, so I write strict" — producing agreement by self-consistency rather than by memory; and the reverse order (run9's) primes the interview by the just-written scene. Both fixed orders carry the contamination.
+
+**Change:** order randomized at the atom level within each writer session. Each of the 8 atoms is independently assigned interview-first or continuation-first (coin flip per atom per writer, mechanically logged). A writer therefore answers some atoms before writing the corresponding scene portion and others after — no global order exists to anchor against, and agreement attributable to order-priming cancels across the atom set symmetrically.
+
+**Registered consequence for analysis:** agreement reported split by assigned order per atom (interview-first cells vs continuation-first cells). If the two cells disagree materially (>20 points), order-priming was doing real work in run9's numbers and that decomposition becomes the finding; if they agree within noise, the say-do gap is order-invariant and strengthens.
+
+Credit: design point raised in the science thread within an hour of the freeze; accepted verbatim.
