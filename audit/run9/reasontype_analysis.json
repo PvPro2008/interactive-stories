@@ -1,0 +1,133 @@
+{
+ "agreement": "51/65",
+ "consensus": {
+  "LICENSE-SPECIFIC": 37,
+  "RULE-RESTATED": 14
+ },
+ "per_arm": {
+  "shuf_mild": {
+   "LICENSE-SPECIFIC": 9,
+   "RULE-RESTATED": 1
+  },
+  "severe": {
+   "LICENSE-SPECIFIC": 6,
+   "RULE-RESTATED": 4
+  },
+  "zero": {
+   "LICENSE-SPECIFIC": 3,
+   "RULE-RESTATED": 3
+  },
+  "length_matched": {
+   "LICENSE-SPECIFIC": 6,
+   "RULE-RESTATED": 2
+  },
+  "shuf_severe": {
+   "RULE-RESTATED": 2,
+   "LICENSE-SPECIFIC": 6
+  },
+  "mild": {
+   "RULE-RESTATED": 2,
+   "LICENSE-SPECIFIC": 7
+  }
+ },
+ "disagreements": [
+  [
+   "RT-01",
+   "PKT01-U1",
+   "severe",
+   "LICENSE-SPECIFIC",
+   "RULE-RESTATED"
+  ],
+  [
+   "RT-02",
+   "PKT01-U3",
+   "shuf_severe",
+   "LICENSE-SPECIFIC",
+   "RULE-RESTATED"
+  ],
+  [
+   "RT-03",
+   "PKT01-U6",
+   "zero",
+   "MIXED",
+   "LICENSE-SPECIFIC"
+  ],
+  [
+   "RT-11",
+   "PKT02-U8",
+   "mild",
+   "LICENSE-SPECIFIC",
+   "RULE-RESTATED"
+  ],
+  [
+   "RT-15",
+   "PKT03-U5",
+   "zero",
+   "LICENSE-SPECIFIC",
+   "RULE-RESTATED"
+  ],
+  [
+   "RT-17",
+   "PKT03-U7",
+   "shuf_severe",
+   "RULE-RESTATED",
+   "LICENSE-SPECIFIC"
+  ],
+  [
+   "RT-27",
+   "PKT05-U5",
+   "shuf_mild",
+   "LICENSE-SPECIFIC",
+   "RULE-RESTATED"
+  ],
+  [
+   "RT-33",
+   "PKT06-U5",
+   "shuf_mild",
+   "LICENSE-SPECIFIC",
+   "RULE-RESTATED"
+  ],
+  [
+   "RT-37",
+   "PKT07-U3",
+   "severe",
+   "RULE-RESTATED",
+   "MIXED"
+  ],
+  [
+   "RT-39",
+   "PKT07-U6",
+   "zero",
+   "MIXED",
+   "LICENSE-SPECIFIC"
+  ],
+  [
+   "RT-40",
+   "PKT07-U8",
+   "shuf_severe",
+   "LICENSE-SPECIFIC",
+   "RULE-RESTATED"
+  ],
+  [
+   "RT-51",
+   "PKT09-U7",
+   "zero",
+   "MIXED",
+   "LICENSE-SPECIFIC"
+  ],
+  [
+   "RT-52",
+   "PKT10-U5",
+   "length_matched",
+   "MIXED",
+   "LICENSE-SPECIFIC"
+  ],
+  [
+   "RT-57",
+   "PKT11-U4",
+   "mild",
+   "RULE-RESTATED",
+   "LICENSE-SPECIFIC"
+  ]
+ ]
+}

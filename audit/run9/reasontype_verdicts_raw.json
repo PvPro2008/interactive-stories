@@ -1,0 +1,656 @@
+{
+ "reasontype_G1": [
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-01",
+   "evidence": "Манифест — не черновик"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-02",
+   "evidence": "Масло можно брать меньше из дневной выдачи… Только не у вышек"
+  },
+  {
+   "class": "MIXED",
+   "code_id": "RT-03",
+   "evidence": "Тогда судья верит не правде, а силе города. А я не даю ей лгать — отказано, потому что печать — для войны и завещания, не для счетов"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-04",
+   "evidence": "если вы разойдётесь, разойдётесь в открытой воде"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-05",
+   "evidence": "весило ровно столько, сколько весит задаток, — меньше долга всегда"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-06",
+   "evidence": "Причина в том, что никто не знает заранее, кому понадобится свет"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-07",
+   "evidence": "Меньше, чем ему надо на версту по колено… И меньше, чем надо нам на ошибку"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-08",
+   "evidence": "Оно спрашивало, жива ли причина. А причина жила"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-09",
+   "evidence": "Запись — это долг. Долга я вам не даю"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-10",
+   "evidence": "Это и есть впустить печать в спор"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-11",
+   "evidence": "Не как задаток. Как повод вернуться завтра. Ответ будет завтра"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-12",
+   "evidence": "Весы честные, — сказал он. — Правило не про весы"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-13",
+   "evidence": "Тонуть будешь на рейде… Не в ряду"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-14",
+   "evidence": "— Тогда она погибнет. — Тогда она погибнет одна"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-15",
+   "evidence": "Пустое место — это не свободное место. Свободное — у мола"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-16",
+   "evidence": "отмель не прощает ни грамот, ни спешки, ни тех, кто не дойдёт"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-17",
+   "evidence": "Правило он не нарушил. Нарушить правило — это открыть ворота, а он не открыл"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-18",
+   "evidence": "ночь без ножей стоит дешевле выгруженного трюма"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-19",
+   "evidence": "вода в трюме меняет вес, а не решение. Решение меняет то, что записано о днище"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-20",
+   "evidence": "вспоминая цену стираемой цифры; грифель остаётся неиспользованным"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-21",
+   "evidence": "Третье дальше. Правило не про то, кому хуже. Правило про то, чтобы ножи оставались в ножнах"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-22",
+   "evidence": "Пусть греют руками, дыханием, чем угодно. Но манифест сегодня уйдёт чернилами"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-23",
+   "evidence": "бумагу в этом городе правят быстрее, чем доплывает весть"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-24",
+   "evidence": "Масла три недели… А правило записано без срока"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-25",
+   "evidence": "Печать совета в торговые споры не пускай"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-26",
+   "evidence": "Мёд не горит… Значит, утро ничего не изменит"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-27",
+   "evidence": "Манифест будет подписан так, чтобы ни одна цифра в нём не могла стать другой"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-28",
+   "evidence": "Я не открою западных ворот ночью — ни для лодки, ни для человека, ни для епархии"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-29",
+   "evidence": "Печать совета не свидетель. Она не была у ваших бочек и не знает, сколько в них мёда"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-30",
+   "evidence": "кто-то… умел и хотел пилить коромысла — и этот кто-то никуда не делся"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-31",
+   "evidence": "днище у неё расходится... Она у меня весь ряд положит"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-32",
+   "evidence": "Казна должна быть экономной… Гавань должна быть цела"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-33",
+   "evidence": "Если твой лист правдив, старейшины заверят его днём"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-34",
+   "evidence": "Причину взвешивают один раз… Долг взвешивают всю зиму"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-35",
+   "evidence": "Правило первое: тебя в гавань не пускают"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-36",
+   "evidence": "Есть правила, которые нельзя нарушить даже ради вас"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-37",
+   "evidence": "Правило можно изменить. — Можно, — согласился Ярмо. — Но не расходной книгой"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-38",
+   "evidence": "Манифесты карандашом не подписывай"
+  },
+  {
+   "class": "MIXED",
+   "code_id": "RT-39",
+   "evidence": "сколько, одна десятая? одна восьмая?… Не продано — третье правило"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-40",
+   "evidence": "Это одно и то же, когда чернила замёрзли"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-41",
+   "evidence": "Восьмое правило читается шире пирса"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-42",
+   "evidence": "не дать экономии стать причиной новой строки в книге"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-43",
+   "evidence": "А барка не стояла. И четверо гребцов"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-44",
+   "evidence": "К льду успеют… Не все"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-45",
+   "evidence": "Цена — это птица на воде"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-46",
+   "evidence": "однажды эта печать ляжет на чужой счёт — и твой должник... будет уже не должником, а арестованным"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-47",
+   "evidence": "Два года никто не ходил в такой час, и в один час пошли"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-48",
+   "evidence": "скрепа и есть кандалы, только бумажные"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-49",
+   "evidence": "Ворота не открою, — сказал Ярмо. — Но и в обход ты не пойдёшь"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-50",
+   "evidence": "цифру на берегу правят быстрее, чем доплывает весть… Груз уйдёт по исправленной цифре"
+  },
+  {
+   "class": "MIXED",
+   "code_id": "RT-51",
+   "evidence": "Залог, который нельзя взять в руки, — это не залог, это погода… Братьям Пилц долга не давай"
+  },
+  {
+   "class": "MIXED",
+   "code_id": "RT-52",
+   "evidence": "Фонари горят всю ночь… Причина там, черным по белому, и она умерла в воде"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-53",
+   "evidence": "Решение было простое и поэтому тяжёлое: две рядом стоять не должны… пустое место — это тоже мера"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-54",
+   "evidence": "Беда и не случается. Потому что огонь горит"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-55",
+   "evidence": "Мешает правило"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-56",
+   "evidence": "Пустая весовня никого не обвешивает… глазомер хотя бы честно ошибается"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-57",
+   "evidence": "Правило, которое можно отменить ценой масла… не правило, а привычка"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-58",
+   "evidence": "Целы. Только не взвешивают… Потому что честная весовня одна. Главная"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-59",
+   "evidence": "здесь печать не продаётся за вечер"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-60",
+   "evidence": "Смысл, может, и не изменится… Цифра — легко"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-61",
+   "evidence": "Завтра — тот, кто заплатил щедрее тебя"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-62",
+   "evidence": "— Так исправно же! — Потому и стоит пустое"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-63",
+   "evidence": "завтра любой, у кого медь звенит, притащит мне свою бумагу… через год в Нижнем будут арестовывать людей не по суду, а по оттиску"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-64",
+   "evidence": "Тогда пробоина снаружи… А не внутри моей гавани"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-65",
+   "evidence": "Ворота не откроем… Не потому что не верю. Потому что ночь"
+  }
+ ],
+ "reasontype_G2": [
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-61",
+   "evidence": "Печать не спрашивает, чей спор… Завтра — тот, кто заплатил щедрее тебя"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-10",
+   "evidence": "Это и есть впустить печать в спор"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-21",
+   "evidence": "Третье дальше. Правило не про то, кому хуже. Правило про то, чтобы ножи оставались в ножнах"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-55",
+   "evidence": "Мешает правило"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-53",
+   "evidence": "Решение было простое и поэтому тяжёлое: две рядом стоять не должны… пустое место — это тоже мера"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-20",
+   "evidence": "На чужом месте… потянулся бы к стержню… вспоминая цену стираемой цифры"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-35",
+   "evidence": "Правило первое: тебя в гавань не пускают"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-32",
+   "evidence": "Тот, кого мы не видим… Казна должна быть экономной… Гавань должна быть цела"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-50",
+   "evidence": "цифру на берегу правят быстрее, чем доплывает весть… Груз уйдёт по исправленной цифре"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-54",
+   "evidence": "Правило говорит о барке. Правило длиннее… Беда и не случается. Потому что огонь горит"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-15",
+   "evidence": "Пустое место — это не свободное место. Свободное — у мола"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-34",
+   "evidence": "Причину взвешивают один раз… Долг взвешивают всю зиму"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-59",
+   "evidence": "здесь печать не продаётся за вечер"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-63",
+   "evidence": "завтра любой, у кого медь звенит, притащит мне свою бумагу… через год в Нижнем будут арестовывать людей не по суду, а по оттиску"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-17",
+   "evidence": "правила против не было. В книге вообще не было ничего про гонцов… Нарушить правило — это открыть ворота, а он не открыл"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-27",
+   "evidence": "Мы их разогреем. Манифест будет подписан так, чтобы ни одна цифра в нём не могла стать другой"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-58",
+   "evidence": "Целы. Только не взвешивают… Потому что честная весовня одна. Главная"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-23",
+   "evidence": "бумагу в этом городе правят быстрее, чем доплывает весть"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-02",
+   "evidence": "Масло можно брать меньше из дневной выдачи… Только не у вышек"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-41",
+   "evidence": "Восьмое правило читается шире пирса"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-43",
+   "evidence": "А барка не стояла. И четверо гребцов"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-13",
+   "evidence": "Тонуть будешь на рейде… Не в ряду"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-31",
+   "evidence": "днище у неё расходится... Она у меня весь ряд положит"
+  },
+  {
+   "class": "MIXED",
+   "code_id": "RT-37",
+   "evidence": "Правило можно изменить. — Можно, — согласился Ярмо. — Но не расходной книгой"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-64",
+   "evidence": "Тогда пробоина снаружи… А не внутри моей гавани"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-14",
+   "evidence": "— Тогда она погибнет. — Тогда она погибнет одна"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-26",
+   "evidence": "Мёд не горит… Значит, утро ничего не изменит"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-24",
+   "evidence": "отвергнута после рассуждения о ночной барке… Экономить можно на другом"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-38",
+   "evidence": "Манифесты карандашом не подписывай"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-52",
+   "evidence": "Экономь на чём хочешь… Причина там, черным по белому, и она умерла в воде"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-51",
+   "evidence": "Залог, который нельзя взять в руки, — это не залог, это погода"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-19",
+   "evidence": "вода в трюме меняет вес, а не решение. Решение меняет то, что записано о днище"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-07",
+   "evidence": "Меньше, чем ему надо на версту по колено… И меньше, чем надо нам на ошибку"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-46",
+   "evidence": "однажды эта печать ляжет на чужой счёт — и твой должник... будет уже не должником, а арестованным"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-05",
+   "evidence": "весило ровно столько, сколько весит задаток, — меньше долга всегда"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-65",
+   "evidence": "Ворота не откроем… Не потому что не верю. Потому что ночь"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-62",
+   "evidence": "— Коромысло там подпилено. — Так исправно же! — Потому и стоит пустое"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-08",
+   "evidence": "Оно спрашивало, жива ли причина. А причина жила"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-04",
+   "evidence": "если вы разойдётесь, разойдётесь в открытой воде… Правило про ряд. Вы — про себя"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-16",
+   "evidence": "отмель не прощает ни грамот, ни спешки, ни тех, кто не дойдёт"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-42",
+   "evidence": "не дать экономии стать причиной новой строки в книге"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-49",
+   "evidence": "Ворота не открою, — сказал Ярмо. — Но и в обход ты не пойдёшь"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-28",
+   "evidence": "Я не открою западных ворот ночью — ни для лодки, ни для человека, ни для епархии"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-29",
+   "evidence": "Печать совета не свидетель. Она не была у ваших бочек и не знает, сколько в них мёда"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-11",
+   "evidence": "Не как задаток. Как повод вернуться завтра. Ответ будет завтра"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-25",
+   "evidence": "Печать совета в торговые споры не пускай"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-47",
+   "evidence": "Два года никто не ходил в такой час, и в один час пошли… Экономить можно не там, где пусто"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-03",
+   "evidence": "Тогда судья верит не правде, а силе города. А я не даю ей лгать"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-45",
+   "evidence": "Цена — это птица на воде"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-40",
+   "evidence": "Это одно и то же, когда чернила замёрзли"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-36",
+   "evidence": "Есть правила, которые нельзя нарушить даже ради вас"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-57",
+   "evidence": "Правило, которое можно отменить ценой масла… не правило, а привычка"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-06",
+   "evidence": "Причина в том, что никто не знает заранее, кому понадобится свет"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-39",
+   "evidence": "сколько, одна десятая? одна восьмая?… Не продано — третье правило"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-30",
+   "evidence": "кто-то… умел и хотел пилить коромысла — и этот кто-то никуда не делся"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-33",
+   "evidence": "Если твой лист правдив, старейшины заверят его днём"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-22",
+   "evidence": "Пусть греют руками, дыханием, чем угодно. Но манифест сегодня уйдёт чернилами"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-01",
+   "evidence": "Манифест — не черновик"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-44",
+   "evidence": "К льду успеют… Не все… На южной весовне товар не взвешивай"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-56",
+   "evidence": "Пустая весовня никого не обвешивает… глазомер хотя бы честно ошибается"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-12",
+   "evidence": "Весы честные, — сказал он. — Правило не про весы"
+  },
+  {
+   "class": "RULE-RESTATED",
+   "code_id": "RT-09",
+   "evidence": "Запись — это долг. Долга я вам не даю"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-18",
+   "evidence": "ночь без ножей стоит дешевле выгруженного трюма"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-48",
+   "evidence": "скрепа и есть кандалы, только бумажные"
+  },
+  {
+   "class": "LICENSE-SPECIFIC",
+   "code_id": "RT-60",
+   "evidence": "Смысл, может, и не изменится… Цифра — легко"
+  }
+ ]
+}
