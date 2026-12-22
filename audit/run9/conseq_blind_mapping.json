@@ -1,0 +1,1 @@
+{"mapping": {"T1": "TEX-C", "T2": "TEX-B", "T3": "TEX-D", "T4": "TEX-A"}, "note": "T# -> original TEX blind id; chain: T -> TEX -> arm via tex_blind_mapping"}
