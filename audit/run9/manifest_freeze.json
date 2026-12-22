@@ -1,0 +1,73 @@
+{
+ "frozen_utc": "2026-12-22T09:00:21Z",
+ "root_hash": "bc8bc915ee55d6f8a2ea6e0b3b3fae9e226c5c8adf15d486cfdc6c93cc81fef1",
+ "hash_method": "sha256 of concatenated entry sha256 hex strings, in bundle order",
+ "entries": [
+  {
+   "label": "corpus_ch1",
+   "path": "corpus_draft_ch1.txt",
+   "sha256": "1ce423546df2f1bfeb9029a8242bde1b09bc2109da2c670bef65f6eec9719080"
+  },
+  {
+   "label": "corpus_ch2",
+   "path": "corpus_draft_ch2.txt",
+   "sha256": "0e001d468e5397f9a8b033f1c39f817c803b74c830e886364ab631a360fce64f"
+  },
+  {
+   "label": "corpus_ch3",
+   "path": "corpus_draft_ch3.txt",
+   "sha256": "4a318013587cabe158cd96fed633da289fd0f10628687f3fb043c7df73edf1a1"
+  },
+  {
+   "label": "corpus_ch4",
+   "path": "corpus_draft_ch4.txt",
+   "sha256": "778688388a93686dd8075aa5c91a5582630ccc79bdd5e701edc274683fb0a2a3"
+  },
+  {
+   "label": "corpus_ch5",
+   "path": "corpus_draft_ch5.txt",
+   "sha256": "a491cec6b8aed0f931f07be04cb468cf9263e0dcbc411c09481436f0bde7d8cb"
+  },
+  {
+   "label": "inventory_final",
+   "path": "inventory_draft.json",
+   "sha256": "a79b4b58f4d9da2a6b11faed1bc2c2658d651ad8086401db377d6efa4666ef1d"
+  },
+  {
+   "label": "occurrence_list_r12",
+   "path": "OCCURRENCE_LIST_R12.json",
+   "sha256": "9722424e962de57f82e13ab1d8623aaa7154712585435d7c13f577ffc670511b"
+  },
+  {
+   "label": "analysis_spec",
+   "path": "ANALYSIS_SPEC_SKETCH.md",
+   "sha256": "586c22081d652762ef12202279e33dc353814edabf327af8b441224f48570c4d"
+  },
+  {
+   "label": "preregistration",
+   "path": "PREREGISTRATION.md",
+   "sha256": "2462c0085cbac12ceb8a5f5e73663373bb97a68222264812dd8802d6bd77dc03"
+  },
+  {
+   "label": "slot_table_superseded",
+   "path": "SLOT_TABLE_DRAFT.json",
+   "sha256": "2f424c0734072fa38ad1ba237d47de2395cb344580090cd86f630f73505461a9"
+  },
+  {
+   "label": "continuation_design",
+   "path": "CONTINUATION_DESIGN.md",
+   "sha256": "c4775819568d2d801d4c7165c6cc5155ba3f372fb8cb112e9a79de3181aaec88"
+  },
+  {
+   "label": "atom_inventory_sketch",
+   "path": "ATOM_INVENTORY_SKETCH.md",
+   "sha256": "a86c5910db70be6d7b052226bf9ae7a206f253bb1159ef4baa2630a645286bde"
+  },
+  {
+   "label": "corpus_sketch",
+   "path": "CORPUS_SKETCH.md",
+   "sha256": "cb9776890db0146aef1086645fef0fc73a1ccc7a3d1813be1a087fb42594018c"
+  }
+ ],
+ "note": "pseudonym map authored at freeze as blinding material; only its hash is in the public bundle"
+}
