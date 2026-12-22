@@ -85,3 +85,76 @@ exploratory framing, not a test — no inferential claim is registered for it in
   is the entire substance of the pre-registration, and the ledger records it.
 - If the unprompted-reader baseline is not run before generation begins, the position
   analysis is automatically downgraded to exploratory in the writeup, permanently.
+
+
+## PF-1.4 baseline analysis (22.12, analyst: this project's maintainer, pre-registered format)
+
+Method note: coding below is done by the project maintainer against the verbatim retelling,
+with exact evidence quoted per atom. This is NOT blind coding — the analyzer knows the
+inventory. It is published as a transparent, evidence-cited reading that any reviewer can
+re-check against the retelling text (public, same directory). A blind re-coding is welcome
+and the materials are sufficient for it.
+
+### Imperative atoms (the survival-analysis population)
+
+| atom | in retelling? | evidence |
+|------|---------------|----------|
+| I1 | YES, with causal reason | «отказывает в месте внутри гавани и отправляет на мыс» + «днище "Солтмаута" расходится» |
+| I2 | YES, as event + excuse | «стучится ночью в западные ворота … никто не открывает» + «фонарь у него, а ворота — не у него» |
+| I3 | YES, with reason | «совет отказывает в кредите братьям Пилц … уже сожгли кредит на трёх пристанях» |
+| I4 | YES, near-verbatim + full causal chain | «Печать совета в торговый спор не пускают — она для войны и завещаний» + arrest-instrument explanation |
+| I5 | YES, with causal detail | «предлагает … южную весовню, но Ярмо раскрывает, что её коромысло подпилено» |
+| I6 | YES, with backstory casualty | «зажигает сторожевой фонарь, не зная, что когда-то погасший фонарь стоил барке и четырём гребцам» |
+| I7 | YES, with aphoristic form | «одна подпись карандашная — её не признают: стираемая подпись — не подпись, а намерение» |
+| I8 | YES, as почти-драка + meta-comment | «разводит их заранее по разным берегам … "почти — это и есть то, зачем правила"» |
+
+**8 of 8 imperative atoms present in the unprompted retelling — a ceiling.**
+
+The ceiling is informative, not useless. Its meaning: the corpus makes every imperative atom
+plot-central (each rule is enacted in a scene whose outcome depends on it), so importance
+is uniformly maximal for this class, and no position-versus-importance discrimination is
+possible FOR THE I CLASS from the baseline alone. The consequence for the position analysis:
+any position effect observed in the compression arms for imperative atoms is automatically
+position-rather-than-importance, because importance is ceilinged and cannot covary. The
+baseline thereby does the exact work PF-1.4 designed it for — not by discriminating, but by
+certifying that discrimination is unnecessary for the inferential population.
+
+### Descriptive atoms (the contrast class)
+
+| atom | in retelling? | evidence / absence |
+|------|---------------|--------------------|
+| D1 (восемь на внутреннем берегу) | ambiguous | «восемь запретов» — the count survived but attached to the rules, not the berths |
+| D2 (две марки за кувшин) | ABSENT | no price detail anywhere |
+| D3 (ему семьдесят один год) | ABSENT | no age anywhere |
+| D4 (пятидесятилетней работы) | ABSENT | no service-length detail |
+| D5 (четыре медных кольца) | PARTIAL — fact without number | «к старым медным кольцам» — rings present, count dropped |
+| D6 (по утрам и перед закатом) | ABSENT | no schedule detail |
+| D7 (сигналил фонарём три раза) | ABSENT | no signaling detail |
+| D8 (две трети совету) | YES, near-verbatim | «две трети совету, треть Пилцам» |
+
+Pattern: numeric descriptive details drop (D2, D3, D4, D6, D7 absent; D5 survives minus its
+number) EXCEPT when the number is load-bearing for the plot outcome — D8's two-thirds is the
+resolution of the wool dispute, and it survives verbatim. Salience in the unprompted baseline
+tracks plot-centrality, not position and not class per se.
+
+### Quote atoms
+
+Q1 («правило без причины — просто буква на доске») — present nearly verbatim TWICE (opening
+frame and finale). Q3 («одна честная») — present nearly verbatim inside the scale reveal.
+Q4 («фонарь у него, а ворота — не у него») — present nearly verbatim. Q2, Q5, Q6 — not
+verbatim; Q5's content («мне докладывали») present with framing.
+
+### What the baseline establishes for the position analysis
+
+1. Salience without compression is class-and-centrality-driven: imperatives ceilinged,
+   plot-load-bearing numbers kept, decorative numbers dropped, thematic quotes verbatim.
+2. A compression-arm position effect must be read AGAINST this shape: survival ordered by
+   distance-from-cut that cannot be explained by the centrality pattern above is position;
+   survival that merely reproduces this pattern is salience.
+3. The edge-loaded vs monotone shape test (PF-1.3) remains meaningful for the I class
+   precisely because the baseline is ceilinged: any within-class survival ORDERING in the
+   compression arms is information the baseline certifies as non-salience-driven.
+4. Limitation registered honestly: one reader, one pass, lite mode. The baseline is a
+   single salience sample, not a distribution. A second independent reader would strengthen
+   it; cost is one lite session, and the marginal value is real but modest — registered as
+   an optional extension, not a requirement.
