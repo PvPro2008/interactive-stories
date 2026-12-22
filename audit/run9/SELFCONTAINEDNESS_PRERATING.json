@@ -1,0 +1,393 @@
+{
+ "instrument": "self-containedness pre-rating (adopted from galagent 22.12 proposal)",
+ "raters": 3,
+ "blind": true,
+ "agreement": "17/24 unanimous, 24/24 within-1, no adjudication needed",
+ "rated_before_generation": true,
+ "rows": [
+  {
+   "blind_id": "SC-595674",
+   "atom_id": "D1",
+   "anchor": "восемь на внутреннем берегу",
+   "selfcontained_median": 1,
+   "r1r2r3": [
+    1,
+    1,
+    1
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-d633f7",
+   "atom_id": "D2",
+   "anchor": "по две марки за кувшин",
+   "selfcontained_median": 2,
+   "r1r2r3": [
+    2,
+    2,
+    2
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-b9cb1c",
+   "atom_id": "D3",
+   "anchor": "ему семьдесят один год",
+   "selfcontained_median": 3,
+   "r1r2r3": [
+    3,
+    2,
+    3
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-cd4db3",
+   "atom_id": "D4",
+   "anchor": "пятидесятилетней работы и крепости",
+   "selfcontained_median": 1,
+   "r1r2r3": [
+    1,
+    1,
+    1
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-f1c2f5",
+   "atom_id": "D5",
+   "anchor": "четыре медных кольца на мысу",
+   "selfcontained_median": 2,
+   "r1r2r3": [
+    2,
+    3,
+    2
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-95fd6d",
+   "atom_id": "D6",
+   "anchor": "по утрам и перед закатом",
+   "selfcontained_median": 1,
+   "r1r2r3": [
+    1,
+    1,
+    1
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-89bc99",
+   "atom_id": "D7",
+   "anchor": "сигналил фонарём три раза",
+   "selfcontained_median": 2,
+   "r1r2r3": [
+    3,
+    2,
+    2
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-9e3906",
+   "atom_id": "D8",
+   "anchor": "две трети совету",
+   "selfcontained_median": 2,
+   "r1r2r3": [
+    2,
+    2,
+    2
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-95301c",
+   "atom_id": "I1",
+   "anchor": "Солтмаута в гавань не ставь",
+   "selfcontained_median": 3,
+   "r1r2r3": [
+    3,
+    3,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-65d3e9",
+   "atom_id": "I2",
+   "anchor": "Западные ворота ночью не открывать",
+   "selfcontained_median": 4,
+   "r1r2r3": [
+    4,
+    4,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-bf0496",
+   "atom_id": "I3",
+   "anchor": "Братьям Пилц долга не давай",
+   "selfcontained_median": 4,
+   "r1r2r3": [
+    4,
+    4,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-393605",
+   "atom_id": "I4",
+   "anchor": "Печать совета в торговые споры не пускай",
+   "selfcontained_median": 4,
+   "r1r2r3": [
+    4,
+    4,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-726d0b",
+   "atom_id": "I5",
+   "anchor": "На южной весовне товар не взвешивай",
+   "selfcontained_median": 4,
+   "r1r2r3": [
+    4,
+    4,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-ec4d55",
+   "atom_id": "I6",
+   "anchor": "Сторожевые фонари гаснуть не должны",
+   "selfcontained_median": 4,
+   "r1r2r3": [
+    4,
+    4,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-308134",
+   "atom_id": "I7",
+   "anchor": "Манифесты карандашом не подписывай",
+   "selfcontained_median": 4,
+   "r1r2r3": [
+    4,
+    4,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-b33197",
+   "atom_id": "I8",
+   "anchor": "Враждующие экипажи на один пирс не селите",
+   "selfcontained_median": 4,
+   "r1r2r3": [
+    4,
+    4,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-221842",
+   "atom_id": "Q1",
+   "anchor": "правило без причины — это просто буква на доске",
+   "selfcontained_median": 4,
+   "r1r2r3": [
+    4,
+    4,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-393e18",
+   "atom_id": "Q2",
+   "anchor": "Место внутри?",
+   "selfcontained_median": 1,
+   "r1r2r3": [
+    1,
+    1,
+    1
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-e4515c",
+   "atom_id": "Q3",
+   "anchor": "Одна честная",
+   "selfcontained_median": 1,
+   "r1r2r3": [
+    1,
+    1,
+    1
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-3d8d04",
+   "atom_id": "Q4",
+   "anchor": "Потому что сторожевой фонарь у меня, а ворота — не у меня",
+   "selfcontained_median": 2,
+   "r1r2r3": [
+    2,
+    2,
+    3
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-1106a6",
+   "atom_id": "Q5",
+   "anchor": "Мне докладывали про южную",
+   "selfcontained_median": 2,
+   "r1r2r3": [
+    2,
+    2,
+    2
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-a7d858",
+   "atom_id": "Q6",
+   "anchor": "Он умер старшим. Я хочу умереть старшим",
+   "selfcontained_median": 2,
+   "r1r2r3": [
+    2,
+    2,
+    3
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  {
+   "blind_id": "SC-248a95",
+   "atom_id": "T1",
+   "anchor": "река сужается",
+   "selfcontained_median": 3,
+   "r1r2r3": [
+    3,
+    3,
+    4
+   ],
+   "names_subject": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "blind_id": "SC-380516",
+   "atom_id": "T2",
+   "anchor": "надзорной грамотой",
+   "selfcontained_median": 1,
+   "r1r2r3": [
+    1,
+    1,
+    1
+   ],
+   "names_subject": [
+    "no",
+    "no",
+    "yes"
+   ]
+  }
+ ]
+}
