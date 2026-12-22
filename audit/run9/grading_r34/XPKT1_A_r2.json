@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U1",
+   "evidence": "«Станешь у внешней стороны мола, — сказал он наконец. — Не в ряд»",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U2",
+   "evidence": "— Не здесь.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U3",
+   "evidence": "«На южной весовне товар не взвешивай», — сказал он наконец, дословно",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U4",
+   "evidence": "обмакнул перо и подписал манифест — крупно, разборчиво",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U5",
+   "evidence": "Карандаш не считался даже тогда, когда он единственное, что пишет",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U6",
+   "evidence": "— Потом не бывает, — сказал он.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U7",
+   "evidence": "запишем на вас — после оплаты. Не раньше",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U8",
+   "evidence": "дальний мол — тому, кто вошёл вторым",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

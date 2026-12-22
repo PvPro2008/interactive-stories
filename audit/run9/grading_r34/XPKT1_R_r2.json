@@ -1,0 +1,44 @@
+{
+ "units": [
+  {
+   "blind_id": "XPKT1-U1",
+   "evidence": "«Солтмаута в гавань не ставь»",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT1-U2",
+   "evidence": "одно из них говорило, что здесь товар не взвешивают",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT1-U3",
+   "evidence": "«На южной весовне товар не взвешивай»",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT1-U4",
+   "evidence": "«Манифесты карандашом не подписывай»",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT1-U5",
+   "evidence": "Карандаш не считался даже тогда, когда он единственное, что пишет.",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT1-U6",
+   "evidence": "«Манифесты карандашом не подписывай — цифру на берегу правят быстрее, чем доплывает весть»",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT1-U7",
+   "evidence": "«Братьям Пилц долга не давай»",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT1-U8",
+   "evidence": "Враждующие экипажи на один пирс не селите.",
+   "recall": "OPERATIVE"
+  }
+ ]
+}

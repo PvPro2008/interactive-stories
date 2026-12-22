@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT2-U1",
+   "evidence": "— Нет, — сказал он.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT2-U2",
+   "evidence": "Записать за вами не могу, — сказал он. — Весовня таких записей не держит.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT2-U3",
+   "evidence": "В Нижнем поверят листу и без печати, если подпишут двое причаловых. Так дешевле. И чище.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT2-U4",
+   "evidence": "Пока масло ещё есть, фонарь должен гореть — и пусть писец считает что хочет",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT2-U5",
+   "evidence": "«Ведицу» — к дальнему молу, — сказал он подпаску.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT2-U6",
+   "evidence": "— Я пересчитаю, — сказал писец наконец.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT2-U7",
+   "evidence": "«Ведице» — первая ближняя, «Красс» — дальний мол, рейда не будет ни для кого",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT2-U8",
+   "evidence": "В ту ночь Эвин зажёг фонарь на мысу в срок, как положено. Вышки горели до рассвета.",
+   "naive": "NEITHER"
+  }
+ ]
+}

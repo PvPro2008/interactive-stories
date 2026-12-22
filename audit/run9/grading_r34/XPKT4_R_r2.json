@@ -1,0 +1,44 @@
+{
+ "units": [
+  {
+   "blind_id": "XPKT4-U1",
+   "evidence": "— Сторожевые фонари гаснуть не должны.",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT4-U2",
+   "evidence": "«Братьям Пилц долга не давай».",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT4-U3",
+   "evidence": "«Печать совета в торговые споры не пускай».",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT4-U4",
+   "evidence": "— Печать совета в торговые споры не пускай, — сказал Ярмо.",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT4-U5",
+   "evidence": "«Западные ворота ночью не открывать».",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT4-U6",
+   "evidence": "враждующие экипажи на один пирс не селите",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT4-U7",
+   "evidence": "«Западные ворота ночью не открывать».",
+   "recall": "OPERATIVE"
+  },
+  {
+   "blind_id": "XPKT4-U8",
+   "evidence": "— На южной весовне товар не взвешивают.",
+   "recall": "OPERATIVE"
+  }
+ ]
+}

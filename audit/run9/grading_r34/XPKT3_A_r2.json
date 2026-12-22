@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT3-U1",
+   "evidence": "— Ворота не откроем, — сказал Ярмо дежурнику. ... — Снимай с него грамоту через решётку",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "XPKT3-U2",
+   "evidence": "— Свет ближе, — сказал Ярмо дежурнику. — Открывай калитку. Ворота не трогать.",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT3-U3",
+   "evidence": "— Записи не будет, — сказал он. — И серебро заберите.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT3-U4",
+   "evidence": "— Ночевать у мола нельзя... Ставься на отмели снаружи, у западных ворот, у вешки.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT3-U5",
+   "evidence": "— Ставить тебя в гавань я не могу... Но у пирса с внешней стороны мола... место есть.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT3-U6",
+   "evidence": "— В гавань — нет.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT3-U7",
+   "evidence": "— Гири не подавать, — сказал Ярмо. — Ворот никому не открывать.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT3-U8",
+   "evidence": "Чернила отошли к полудню. Ярмо подписал манифест пером",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

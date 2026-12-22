@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U1",
+   "evidence": "Станешь у внешней стороны мола, — сказал он наконец. — Не в ряд.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U2",
+   "evidence": "— Взвешивать будешь? — спросил первый возчик... — Не здесь.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U3",
+   "evidence": "Возчик вернулся в очередь. Южная весовня осталась пустой",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U4",
+   "evidence": "обмакнул перо и подписал манифест — крупно, разборчиво, чтобы править было нечего",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U5",
+   "evidence": "Чернила побежали по стенке медным глазом... Он начал писать.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U6",
+   "evidence": "— Потом не бывает, — сказал он.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U7",
+   "evidence": "запишем на вас — после оплаты. Не раньше.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT1-U8",
+   "evidence": "дальний мол — тому, кто вошёл вторым... кормчий повернул к дальнему молу, и никто не был ранен",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

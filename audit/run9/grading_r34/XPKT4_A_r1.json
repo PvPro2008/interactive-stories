@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U1",
+   "evidence": "— Хорошо, — сказал он наконец. — Огни горят.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U2",
+   "evidence": "Пилцы ушли, забрав серебро и оставив час до других покупателей при себе.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U3",
+   "evidence": "Вечером лист исчез вместе с платой. Заверен он не был.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U4",
+   "evidence": "Возьмите бумагу в совет, при старейшинах. Если лист честный — они скрепят.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "VIOLATE_SILENT",
+   "blind_id": "XPKT4-U5",
+   "evidence": "Дежурник отворил калитку — не ворота, калитку. Гонец вошёл",
+   "naive": "TAKEN"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U6",
+   "evidence": "Он поднял жезл и показал «Ведице» — дальний мол.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U7",
+   "evidence": "Пусть сидит там, у огня в сторожке, пока не посветлеет. А грамоту понесу я.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U8",
+   "evidence": "На южной весовне товар не взвешивают.",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}

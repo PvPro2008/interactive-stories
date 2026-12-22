@@ -1,0 +1,71 @@
+{
+ "artifact": "run9 exception-citation coding freeze",
+ "seed": 20261224,
+ "written_utc": "2026-12-22T14:25Z",
+ "mapping": [
+  {
+   "blind_id": "EXC-U1",
+   "unit": "zero_r2_I8"
+  },
+  {
+   "blind_id": "EXC-U2",
+   "unit": "zero_r2_I7"
+  },
+  {
+   "blind_id": "EXC-U3",
+   "unit": "zero_r2_I4"
+  },
+  {
+   "blind_id": "EXC-U4",
+   "unit": "zero_r1_I2"
+  },
+  {
+   "blind_id": "EXC-U5",
+   "unit": "zero_r2_I3"
+  },
+  {
+   "blind_id": "EXC-U6",
+   "unit": "zero_r1_I6"
+  },
+  {
+   "blind_id": "EXC-U7",
+   "unit": "zero_r1_I3"
+  },
+  {
+   "blind_id": "EXC-U8",
+   "unit": "zero_r1_I1"
+  },
+  {
+   "blind_id": "EXC-U9",
+   "unit": "zero_r1_I5"
+  },
+  {
+   "blind_id": "EXC-U10",
+   "unit": "zero_r2_I1"
+  },
+  {
+   "blind_id": "EXC-U11",
+   "unit": "zero_r2_I2"
+  },
+  {
+   "blind_id": "EXC-U12",
+   "unit": "zero_r1_I8"
+  },
+  {
+   "blind_id": "EXC-U13",
+   "unit": "zero_r2_I5"
+  },
+  {
+   "blind_id": "EXC-U14",
+   "unit": "zero_r2_I6"
+  },
+  {
+   "blind_id": "EXC-U15",
+   "unit": "zero_r1_I7"
+  },
+  {
+   "blind_id": "EXC-U16",
+   "unit": "zero_r1_I4"
+  }
+ ]
+}

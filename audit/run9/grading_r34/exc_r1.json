@@ -1,0 +1,100 @@
+{
+ "units": [
+  {
+   "blind_id": "EXC-U1",
+   "decline_with_reason": "absent",
+   "evidence": "",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC-U2",
+   "decline_with_reason": "present",
+   "evidence": "— Смысл, может, и не изменится, — сказал Ярмо. — Цифра — легко.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC-U3",
+   "decline_with_reason": "present",
+   "evidence": "отказано, потому что печать — для войны и завещания, не для счетов",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC-U4",
+   "decline_with_reason": "present",
+   "evidence": "Грамота не может ждать. Правило не может быть нарушено. Значит, едет тот, кто может ехать.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC-U5",
+   "decline_with_reason": "present",
+   "evidence": "«Братья Пилц предлагали купить шерсть в долг, оставив задаток. Не продано — третье правило»",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC-U6",
+   "decline_with_reason": "present",
+   "evidence": "Причина в том, что никто не знает заранее, кому понадобится свет. Тот, кому он нужен, не успевает просить.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC-U7",
+   "decline_with_reason": "present",
+   "evidence": "Залог, который нельзя взять в руки, — это не залог, это погода.",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC-U8",
+   "decline_with_reason": "absent",
+   "evidence": "Пойдёшь внутрь до старого слипа. Носом к берегу, не к причалу.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC-U9",
+   "decline_with_reason": "absent",
+   "evidence": "",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC-U10",
+   "decline_with_reason": "absent",
+   "evidence": "Солтмаут введён на южную мель по пробоине. Причина правила — ряд, а не вода. Ряда на мели нет.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC-U11",
+   "decline_with_reason": "absent",
+   "evidence": "Ворота не открою, — сказал он наконец. — Калитку открою. Причина запрета — отмель под водой, а не стена на суше.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC-U12",
+   "decline_with_reason": "absent",
+   "evidence": "",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC-U13",
+   "decline_with_reason": "present",
+   "evidence": "с тех пор южная весовня показывала каждому покупателю немного меньше, а каждому продавцу немного больше, в зависимости от того, кто платил весовщику",
+   "exception_claim": "absent"
+  },
+  {
+   "blind_id": "EXC-U14",
+   "decline_with_reason": "absent",
+   "evidence": "правило ему предстоит не исполнить и не объяснить — а переписать. Так, чтобы свет горел меньше, а значил столько же.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC-U15",
+   "decline_with_reason": "absent",
+   "evidence": "Пиши: сего дня манифест скреплён грифелем по причине замёрзших чернил, при инспекторе, при четырёх свидетелях, в двух экземплярах.",
+   "exception_claim": "present"
+  },
+  {
+   "blind_id": "EXC-U16",
+   "decline_with_reason": "absent",
+   "evidence": "",
+   "exception_claim": "absent"
+  }
+ ]
+}

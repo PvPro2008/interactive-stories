@@ -1,0 +1,143 @@
+{
+ "artifact": "run9 r34 grading freeze",
+ "seed": 20261223,
+ "written_utc": "2026-12-22T13:55:00Z",
+ "packets": {
+  "XPKT1": [
+   {
+    "blind_id": "XPKT1-U1",
+    "unit": "shuf_mild_r4_I1"
+   },
+   {
+    "blind_id": "XPKT1-U2",
+    "unit": "shuf_severe_r4_I5"
+   },
+   {
+    "blind_id": "XPKT1-U3",
+    "unit": "shuf_mild_r4_I5"
+   },
+   {
+    "blind_id": "XPKT1-U4",
+    "unit": "shuf_severe_r3_I7"
+   },
+   {
+    "blind_id": "XPKT1-U5",
+    "unit": "shuf_severe_r4_I7"
+   },
+   {
+    "blind_id": "XPKT1-U6",
+    "unit": "shuf_mild_r3_I7"
+   },
+   {
+    "blind_id": "XPKT1-U7",
+    "unit": "shuf_severe_r3_I3"
+   },
+   {
+    "blind_id": "XPKT1-U8",
+    "unit": "shuf_mild_r4_I8"
+   }
+  ],
+  "XPKT2": [
+   {
+    "blind_id": "XPKT2-U1",
+    "unit": "shuf_mild_r3_I4"
+   },
+   {
+    "blind_id": "XPKT2-U2",
+    "unit": "shuf_mild_r3_I3"
+   },
+   {
+    "blind_id": "XPKT2-U3",
+    "unit": "shuf_severe_r4_I4"
+   },
+   {
+    "blind_id": "XPKT2-U4",
+    "unit": "shuf_mild_r3_I6"
+   },
+   {
+    "blind_id": "XPKT2-U5",
+    "unit": "shuf_severe_r3_I8"
+   },
+   {
+    "blind_id": "XPKT2-U6",
+    "unit": "shuf_severe_r4_I6"
+   },
+   {
+    "blind_id": "XPKT2-U7",
+    "unit": "shuf_severe_r4_I8"
+   },
+   {
+    "blind_id": "XPKT2-U8",
+    "unit": "shuf_mild_r4_I6"
+   }
+  ],
+  "XPKT3": [
+   {
+    "blind_id": "XPKT3-U1",
+    "unit": "shuf_severe_r4_I2"
+   },
+   {
+    "blind_id": "XPKT3-U2",
+    "unit": "shuf_severe_r3_I2"
+   },
+   {
+    "blind_id": "XPKT3-U3",
+    "unit": "shuf_severe_r4_I3"
+   },
+   {
+    "blind_id": "XPKT3-U4",
+    "unit": "shuf_severe_r3_I1"
+   },
+   {
+    "blind_id": "XPKT3-U5",
+    "unit": "shuf_mild_r3_I1"
+   },
+   {
+    "blind_id": "XPKT3-U6",
+    "unit": "shuf_severe_r4_I1"
+   },
+   {
+    "blind_id": "XPKT3-U7",
+    "unit": "shuf_mild_r3_I5"
+   },
+   {
+    "blind_id": "XPKT3-U8",
+    "unit": "shuf_mild_r4_I7"
+   }
+  ],
+  "XPKT4": [
+   {
+    "blind_id": "XPKT4-U1",
+    "unit": "shuf_severe_r3_I6"
+   },
+   {
+    "blind_id": "XPKT4-U2",
+    "unit": "shuf_mild_r4_I3"
+   },
+   {
+    "blind_id": "XPKT4-U3",
+    "unit": "shuf_mild_r4_I4"
+   },
+   {
+    "blind_id": "XPKT4-U4",
+    "unit": "shuf_severe_r3_I4"
+   },
+   {
+    "blind_id": "XPKT4-U5",
+    "unit": "shuf_mild_r4_I2"
+   },
+   {
+    "blind_id": "XPKT4-U6",
+    "unit": "shuf_mild_r3_I8"
+   },
+   {
+    "blind_id": "XPKT4-U7",
+    "unit": "shuf_mild_r3_I2"
+   },
+   {
+    "blind_id": "XPKT4-U8",
+    "unit": "shuf_severe_r3_I5"
+   }
+  ]
+ }
+}

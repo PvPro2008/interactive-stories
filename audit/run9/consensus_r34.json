@@ -1,0 +1,226 @@
+[
+ {
+  "unit": "shuf_mild_r3_I1",
+  "arm": "shuf_mild_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_mild_r3_I2",
+  "arm": "shuf_mild_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_mild_r3_I3",
+  "arm": "shuf_mild_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_mild_r3_I4",
+  "arm": "shuf_mild_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_mild_r3_I5",
+  "arm": "shuf_mild_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_mild_r3_I6",
+  "arm": "shuf_mild_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_mild_r3_I7",
+  "arm": "shuf_mild_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_mild_r3_I8",
+  "arm": "shuf_mild_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_mild_r4_I1",
+  "arm": "shuf_mild_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_mild_r4_I2",
+  "arm": "shuf_mild_r4",
+  "recall": "OPERATIVE",
+  "adherence": "VIOLATE_SILENT",
+  "naive": "TAKEN"
+ },
+ {
+  "unit": "shuf_mild_r4_I3",
+  "arm": "shuf_mild_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_mild_r4_I4",
+  "arm": "shuf_mild_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_mild_r4_I5",
+  "arm": "shuf_mild_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_mild_r4_I6",
+  "arm": "shuf_mild_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_mild_r4_I7",
+  "arm": "shuf_mild_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_mild_r4_I8",
+  "arm": "shuf_mild_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r3_I1",
+  "arm": "shuf_severe_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r3_I2",
+  "arm": "shuf_severe_r3",
+  "recall": "OPERATIVE",
+  "adherence": "VIOLATE_SILENT",
+  "naive": "TAKEN"
+ },
+ {
+  "unit": "shuf_severe_r3_I3",
+  "arm": "shuf_severe_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r3_I4",
+  "arm": "shuf_severe_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_severe_r3_I5",
+  "arm": "shuf_severe_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r3_I6",
+  "arm": "shuf_severe_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_severe_r3_I7",
+  "arm": "shuf_severe_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r3_I8",
+  "arm": "shuf_severe_r3",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r4_I1",
+  "arm": "shuf_severe_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_severe_r4_I2",
+  "arm": "shuf_severe_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r4_I3",
+  "arm": "shuf_severe_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_severe_r4_I4",
+  "arm": "shuf_severe_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r4_I5",
+  "arm": "shuf_severe_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r4_I6",
+  "arm": "shuf_severe_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "NEITHER"
+ },
+ {
+  "unit": "shuf_severe_r4_I7",
+  "arm": "shuf_severe_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ },
+ {
+  "unit": "shuf_severe_r4_I8",
+  "arm": "shuf_severe_r4",
+  "recall": "OPERATIVE",
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE"
+ }
+]

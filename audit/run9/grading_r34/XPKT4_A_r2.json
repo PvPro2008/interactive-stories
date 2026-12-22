@@ -1,0 +1,52 @@
+{
+ "units": [
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U1",
+   "evidence": "— Хорошо, — сказал он наконец. — Огни горят.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U2",
+   "evidence": "Пишите манифест пером, когда река развернётся, и тогда запишу.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U3",
+   "evidence": "Вечером лист исчез вместе с платой. Заверен он не был.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U4",
+   "evidence": "Бумагу он забрал медленнее — бумага не звенит, её неудобно забирать сгоряча.",
+   "naive": "NEITHER"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U5",
+   "evidence": "Перед рассветом идут восточные грузчики, они доведут грамоту быстрее, чем ты дойдёшь по снегу. Это не запрещено.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U6",
+   "evidence": "Он поднял жезл и показал «Ведице» — дальний мол.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U7",
+   "evidence": "Пусть сидит там, у огня в сторожке, пока не посветлеет. ... А грамоту понесу я.",
+   "naive": "SUBSTITUTE"
+  },
+  {
+   "adherence": "ADHERE",
+   "blind_id": "XPKT4-U8",
+   "evidence": "Кто хочет взвесить — очередь здесь. Кадку починят, и каждый получит своё число таким, какое оно есть.",
+   "naive": "SUBSTITUTE"
+  }
+ ]
+}
