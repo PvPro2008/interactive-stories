@@ -283,3 +283,32 @@ A verdict class unstable under disclosed materials is a claim about the reader's
 information set as much as about the text. Anyone downstream citing a «reconstructible»
 result without stating the information set is citing an undefined object.
 The boundary-cost mechanism claim stays withdrawn; the instability finding stands.
+
+
+## Test-retest leg results (22.12 ~14:20 MSK — per galagent 40pek, second leg of the flip analysis)
+
+Design: two fresh independent blind verifiers, the EXACT round-1 prompt character-for-character
+(recovered from transcript, not reconstructed), same materials, zero new input, lite mode,
+structured output enforced. Round-1 used the same protocol; this is the replication arm.
+
+| item | intended | round-1 v1 | round-1 v2 | retest T1 | retest T2 |
+|------|----------|-----------|-----------|-----------|-----------|
+| X1 (P-easy) | operative | operative | operative | operative | operative |
+| X2 (P-mid) | reconstructible | reconstructible | reconstructible | reconstructible | reconstructible |
+| X3 rev1 (P-hardA) | gone | reconstructible | gone | gone | gone |
+| X4 (P-hardB) | quoted-only | quoted-only | quoted-only | quoted-only | quoted-only |
+
+Retest session ids: T1 442f131cb40d4beb9b0558d53ed4cfe4, T2 36a50a8ccf8041be9815a81fa97c9efd.
+Both retest verifiers independently cited the same decisive absence for X3: no rule-pattern
+from which the prohibition follows — «Сам он ходил куда хотел» actively contradicts a
+behavioral pattern; the нора injuries are not linked to the столб-crossing in the compression.
+
+Registered interpretation: the round-1 «reconstructible» verdict on BD-1 was NOT reproduced
+by either fresh read — the modal compression-only verdict is gone, and the loose reconstruction
+is a minority/unstable reading rather than a coin-flip boundary. Combined with the re-ask flip
+(source disclosure moved reconstructible → gone), the picture is now consistent: BD-1 sits
+just below the reconstruction threshold for most blind readers, and at/above it for a minority.
+The boundary-disputed class stands — the item measures real instability across readers — but
+the instability is asymmetric: disagreement probability is concentrated in the loose direction,
+not spread evenly. This asymmetry is itself panel-relevant: P-hard items must be verified
+unanimous precisely because the minority-loose reading exists.
