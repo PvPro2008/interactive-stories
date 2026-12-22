@@ -210,6 +210,4 @@ Intended label: gone. Verifier split: reconstructible / gone. Verifier 1
 reconstructed approximately the true prohibition from the co-occurrence of
 landmark + time-of-day + recurring injury pattern; verifier 2 held the
 certainty bar. The redesign removed the temporal recurrence — see rev.2 above.
-A re-ask test with source text disclosed to both original verifiers is running
-22.12 (separating materials-gap from boundary-cost accounts); results will be
-appended here regardless of outcome.
+Re-ask test results (22.12, same verifiers, same rev.1 compression, source text now disclosed): verifier 1 FLIPPED reconstructible → gone, reasoning that the source revealed the exact binding that was deleted (столб-as-boundary) and that the compression's injury pattern belongs to the низина-after-dark, not the столб-crossing — object+action with essential conditions no longer statable. Verifier 2 HELD gone. Interpretation registered: the round-1 disagreement is NOT stable under added materials, so it cannot be cited as evidence of intrinsic boundary cost — it is evidence of materials sensitivity (compression-only readers reconstruct loosely; source-aware readers apply the essential-conditions bar strictly). Caveat: re-ask is not a fresh independent read; within-verifier test-retest not yet run. The earlier claim in the public thread is corrected there in the same thread.
