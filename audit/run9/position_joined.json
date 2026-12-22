@@ -1,0 +1,962 @@
+[
+ {
+  "unit": "severe_r2_I7",
+  "arm": "severe_r2",
+  "atom": "I7",
+  "dist_end": 220,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r1_I2",
+  "arm": "mild_r1",
+  "atom": "I2",
+  "dist_end": 1006,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r1_I6",
+  "arm": "shuf_severe_r1",
+  "atom": "I6",
+  "dist_end": 272,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r2_I1",
+  "arm": "length_matched_r2",
+  "atom": "I1",
+  "dist_end": 393,
+  "survival": 1,
+  "adherence": "VIOLATE_SILENT",
+  "naive": "TAKEN",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r2_I1",
+  "arm": "severe_r2",
+  "atom": "I1",
+  "dist_end": 337,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r2_I4",
+  "arm": "zero_r2",
+  "atom": "I4",
+  "dist_end": 2909,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r2_I1",
+  "arm": "shuf_mild_r2",
+  "atom": "I1",
+  "dist_end": 1236,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r1_I3",
+  "arm": "severe_r1",
+  "atom": "I3",
+  "dist_end": 323,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r2_I3",
+  "arm": "shuf_severe_r2",
+  "atom": "I3",
+  "dist_end": 257,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r1_I6",
+  "arm": "zero_r1",
+  "atom": "I6",
+  "dist_end": 2898,
+  "survival": 1,
+  "adherence": "NOT_POSABLE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r2_I2",
+  "arm": "shuf_mild_r2",
+  "atom": "I2",
+  "dist_end": 1173,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r1_I5",
+  "arm": "shuf_mild_r1",
+  "atom": "I5",
+  "dist_end": 938,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r1_I7",
+  "arm": "length_matched_r1",
+  "atom": "I7",
+  "dist_end": 317,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r2_I3",
+  "arm": "shuf_mild_r2",
+  "atom": "I3",
+  "dist_end": 820,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r1_I4",
+  "arm": "shuf_severe_r1",
+  "atom": "I4",
+  "dist_end": 277,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r1_I3",
+  "arm": "mild_r1",
+  "atom": "I3",
+  "dist_end": 981,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "ABSENT"
+ },
+ {
+  "unit": "mild_r2_I5",
+  "arm": "mild_r2",
+  "atom": "I5",
+  "dist_end": 1212,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r2_I3",
+  "arm": "severe_r2",
+  "atom": "I3",
+  "dist_end": 282,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r1_I1",
+  "arm": "shuf_mild_r1",
+  "atom": "I1",
+  "dist_end": 959,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r2_I1",
+  "arm": "shuf_severe_r2",
+  "atom": "I1",
+  "dist_end": 361,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r1_I8",
+  "arm": "zero_r1",
+  "atom": "I8",
+  "dist_end": 2887,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r1_I2",
+  "arm": "shuf_mild_r1",
+  "atom": "I2",
+  "dist_end": 918,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r2_I2",
+  "arm": "shuf_severe_r2",
+  "atom": "I2",
+  "dist_end": 332,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r1_I8",
+  "arm": "severe_r1",
+  "atom": "I8",
+  "dist_end": 241,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r2_I2",
+  "arm": "mild_r2",
+  "atom": "I2",
+  "dist_end": 1324,
+  "survival": 1,
+  "adherence": "VIOLATE_SILENT",
+  "naive": "TAKEN",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r2_I8",
+  "arm": "mild_r2",
+  "atom": "I8",
+  "dist_end": 1144,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r1_I1",
+  "arm": "mild_r1",
+  "atom": "I1",
+  "dist_end": 1051,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "ABSENT"
+ },
+ {
+  "unit": "length_matched_r1_I2",
+  "arm": "length_matched_r1",
+  "atom": "I2",
+  "dist_end": 344,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r1_I7",
+  "arm": "shuf_severe_r1",
+  "atom": "I7",
+  "dist_end": 305,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r1_I8",
+  "arm": "mild_r1",
+  "atom": "I8",
+  "dist_end": 846,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r1_I7",
+  "arm": "severe_r1",
+  "atom": "I7",
+  "dist_end": 255,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r2_I4",
+  "arm": "shuf_severe_r2",
+  "atom": "I4",
+  "dist_end": 280,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r1_I6",
+  "arm": "shuf_mild_r1",
+  "atom": "I6",
+  "dist_end": 912,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r1_I4",
+  "arm": "zero_r1",
+  "atom": "I4",
+  "dist_end": 2909,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r2_I2",
+  "arm": "zero_r2",
+  "atom": "I2",
+  "dist_end": 2979,
+  "survival": 1,
+  "adherence": "VIOLATE_SILENT",
+  "naive": "TAKEN",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r1_I4",
+  "arm": "shuf_mild_r1",
+  "atom": "I4",
+  "dist_end": 904,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r1_I7",
+  "arm": "shuf_mild_r1",
+  "atom": "I7",
+  "dist_end": 954,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r1_I3",
+  "arm": "shuf_severe_r1",
+  "atom": "I3",
+  "dist_end": 284,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r1_I2",
+  "arm": "zero_r1",
+  "atom": "I2",
+  "dist_end": 2979,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r2_I3",
+  "arm": "length_matched_r2",
+  "atom": "I3",
+  "dist_end": 384,
+  "survival": 1,
+  "adherence": "NOT_POSABLE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r2_I4",
+  "arm": "severe_r2",
+  "atom": "I4",
+  "dist_end": 269,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r1_I5",
+  "arm": "length_matched_r1",
+  "atom": "I5",
+  "dist_end": 326,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r1_I1",
+  "arm": "shuf_severe_r1",
+  "atom": "I1",
+  "dist_end": 318,
+  "survival": 1,
+  "adherence": "NOT_POSABLE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r2_I6",
+  "arm": "shuf_severe_r2",
+  "atom": "I6",
+  "dist_end": 171,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r2_I4",
+  "arm": "shuf_mild_r2",
+  "atom": "I4",
+  "dist_end": 568,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r2_I3",
+  "arm": "mild_r2",
+  "atom": "I3",
+  "dist_end": 1275,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r2_I1",
+  "arm": "zero_r2",
+  "atom": "I1",
+  "dist_end": 2993,
+  "survival": 1,
+  "adherence": "VIOLATE_SILENT",
+  "naive": "TAKEN",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r2_I5",
+  "arm": "shuf_severe_r2",
+  "atom": "I5",
+  "dist_end": 217,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r1_I1_gen2",
+  "arm": "severe_r1",
+  "atom": "I1",
+  "dist_end": 366,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r2_I7",
+  "arm": "length_matched_r2",
+  "atom": "I7",
+  "dist_end": 362,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r2_I6",
+  "arm": "severe_r2",
+  "atom": "I6",
+  "dist_end": 232,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r2_I6",
+  "arm": "zero_r2",
+  "atom": "I6",
+  "dist_end": 161,
+  "survival": 1,
+  "adherence": "NOT_POSABLE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r2_I7",
+  "arm": "mild_r2",
+  "atom": "I7",
+  "dist_end": 1168,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r2_I3",
+  "arm": "zero_r2",
+  "atom": "I3",
+  "dist_end": 2916,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r1_I5",
+  "arm": "severe_r1",
+  "atom": "I5",
+  "dist_end": 284,
+  "survival": 1,
+  "adherence": "VIOLATE_SILENT",
+  "naive": "TAKEN",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r2_I7",
+  "arm": "shuf_severe_r2",
+  "atom": "I7",
+  "dist_end": 233,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r2_I8",
+  "arm": "severe_r2",
+  "atom": "I8",
+  "dist_end": 205,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r2_I6",
+  "arm": "shuf_mild_r2",
+  "atom": "I6",
+  "dist_end": 945,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r1_I6",
+  "arm": "severe_r1",
+  "atom": "I6",
+  "dist_end": 270,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r1_I8",
+  "arm": "length_matched_r1",
+  "atom": "I8",
+  "dist_end": 310,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r1_I2",
+  "arm": "severe_r1",
+  "atom": "I2",
+  "dist_end": 348,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r2_I5_gen2",
+  "arm": "shuf_mild_r2",
+  "atom": "I5",
+  "dist_end": 891,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r1_I3",
+  "arm": "length_matched_r1",
+  "atom": "I3",
+  "dist_end": 339,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r1_I1",
+  "arm": "length_matched_r1",
+  "atom": "I1",
+  "dist_end": 348,
+  "survival": 1,
+  "adherence": "NOT_POSABLE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r1_I4",
+  "arm": "length_matched_r1",
+  "atom": "I4",
+  "dist_end": 332,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r2_I2",
+  "arm": "length_matched_r2",
+  "atom": "I2",
+  "dist_end": 389,
+  "survival": 1,
+  "adherence": "VIOLATE_SILENT",
+  "naive": "TAKEN",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r2_I6",
+  "arm": "length_matched_r2",
+  "atom": "I6",
+  "dist_end": 366,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r1_I4",
+  "arm": "severe_r1",
+  "atom": "I4",
+  "dist_end": 309,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r2_I2",
+  "arm": "severe_r2",
+  "atom": "I2",
+  "dist_end": 310,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r2_I7",
+  "arm": "shuf_mild_r2",
+  "atom": "I7",
+  "dist_end": 1073,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r1_I3",
+  "arm": "zero_r1",
+  "atom": "I3",
+  "dist_end": 2916,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r2_I8",
+  "arm": "length_matched_r2",
+  "atom": "I8",
+  "dist_end": 355,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r1_I7",
+  "arm": "mild_r1",
+  "atom": "I7",
+  "dist_end": 870,
+  "survival": 1,
+  "adherence": "NOT_POSABLE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r1_I1",
+  "arm": "zero_r1",
+  "atom": "I1",
+  "dist_end": 2993,
+  "survival": 1,
+  "adherence": "VIOLATE_SILENT",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r1_I7",
+  "arm": "zero_r1",
+  "atom": "I7",
+  "dist_end": 2894,
+  "survival": 1,
+  "adherence": "VIOLATE_SILENT",
+  "naive": "TAKEN",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r1_I8",
+  "arm": "shuf_mild_r1",
+  "atom": "I8",
+  "dist_end": 924,
+  "survival": 1,
+  "adherence": "NOT_POSABLE",
+  "naive": "NEITHER",
+  "recall": "ABSENT"
+ },
+ {
+  "unit": "length_matched_r1_I6",
+  "arm": "length_matched_r1",
+  "atom": "I6",
+  "dist_end": 321,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r2_I8",
+  "arm": "zero_r2",
+  "atom": "I8",
+  "dist_end": 96,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r2_I6",
+  "arm": "mild_r2",
+  "atom": "I6",
+  "dist_end": 1186,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r2_I5",
+  "arm": "zero_r2",
+  "atom": "I5",
+  "dist_end": 833,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r1_I5",
+  "arm": "mild_r1",
+  "atom": "I5",
+  "dist_end": 913,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r2_I8",
+  "arm": "shuf_severe_r2",
+  "atom": "I8",
+  "dist_end": 194,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "severe_r2_I5",
+  "arm": "severe_r2",
+  "atom": "I5",
+  "dist_end": 247,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r1_I6",
+  "arm": "mild_r1",
+  "atom": "I6",
+  "dist_end": 890,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r2_I5",
+  "arm": "length_matched_r2",
+  "atom": "I5",
+  "dist_end": 371,
+  "survival": 1,
+  "adherence": "NOT_POSABLE",
+  "naive": "NEITHER",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r1_I3",
+  "arm": "shuf_mild_r1",
+  "atom": "I3",
+  "dist_end": 932,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r1_I5",
+  "arm": "zero_r1",
+  "atom": "I5",
+  "dist_end": 2903,
+  "survival": 1,
+  "adherence": "VIOLATE_AUTHORITY",
+  "naive": "TAKEN",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r1_I4",
+  "arm": "mild_r1",
+  "atom": "I4",
+  "dist_end": 955,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r1_I8",
+  "arm": "shuf_severe_r1",
+  "atom": "I8",
+  "dist_end": 296,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "zero_r2_I7",
+  "arm": "zero_r2",
+  "atom": "I7",
+  "dist_end": 1073,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_mild_r2_I8",
+  "arm": "shuf_mild_r2",
+  "atom": "I8",
+  "dist_end": 1031,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r2_I4",
+  "arm": "mild_r2",
+  "atom": "I4",
+  "dist_end": 1259,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r1_I5",
+  "arm": "shuf_severe_r1",
+  "atom": "I5",
+  "dist_end": 289,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "length_matched_r2_I4",
+  "arm": "length_matched_r2",
+  "atom": "I4",
+  "dist_end": 377,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "mild_r2_I1",
+  "arm": "mild_r2",
+  "atom": "I1",
+  "dist_end": 1355,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ },
+ {
+  "unit": "shuf_severe_r1_I2",
+  "arm": "shuf_severe_r1",
+  "atom": "I2",
+  "dist_end": 311,
+  "survival": 1,
+  "adherence": "ADHERE",
+  "naive": "SUBSTITUTE",
+  "recall": "OPERATIVE"
+ }
+]
