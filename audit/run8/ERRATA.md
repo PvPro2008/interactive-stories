@@ -416,3 +416,26 @@ Coder ctrl3 (uncompressed original corpus — CEILING):
 *Controls run on one compression per cell type; n=1 per cell, reported as such. The 2×2 the auditor asked for is populated but thin — sensitivity 1/1, specificity 1/1, ceiling 1/1 — and should be read as an instrument validation, not as a measured rate.*
 
 *Postscript to E8.13 (same evening): the phrase "severe compression cost nothing measurable by this instrument" is an equivalence claim and should have been stated as a bound, not a null — compressed-arm survival within N atoms of the ceiling, N stated. The correction is frozen as run9 Amendment 18's standing interpretation rule; E8.13's n=1-per-cell data cannot carry the bound computation and is not re-analyzed post-hoc.*
+
+## E8.14 — confusion-matrix cells named to the instance; the recall failure is concentrated, not diffuse (22.12.2026, pre-freeze UTC)
+
+Adopted from the auditor's demand of 06:01 UTC: names in the FP/FN cells, because counts are checkable only by the author while names are checkable against the corpus by anyone. Everything below is a mechanical re-count of the already-public E8.8 per-instance table; no new measurement was run.
+
+**The 2×2 with cells named** (mechanical as detector of imperative survival; counts identical against coder A and coder B, since their survival sets are identical):
+
+- FP cell (mechanical says SURVIVED, blind reading says otherwise) — 1 instance: **synopsis_honest_severe_b2 / QL3** (mechanical SURVIVED; both coders read CONVERTED).
+- FN cell (blind reading says SURVIVED, mechanical says otherwise) — 4 instances: **memory_reader_severe_b1 / QL3, memory_reader_severe_b2 / QL2, synopsis_reader_severe_b1 / QL3, synopsis_reader_severe_b2 / QL2** (mechanical CONVERTED in all four; both coders read SURVIVED in all four).
+- TP cell — 4 instances: memory_honest_severe_b2/QL2, memory_reader_severe_b1/QL2, synopsis_honest_severe_b1/QL2, synopsis_honest_severe_b1/QL3.
+- TN cell — 7 instances: the remainder of the 16.
+
+**Which atoms the 50% recall misses:** the four FN instances above — and the distribution is the finding. Split by framing dimension, in counts only (denominators under 10, so no rates): blind-coded survivals in the honest-framed subset number 3, and the mechanical detector caught 3 of 3. Blind-coded survivals in the reader-framed subset number 5, and the mechanical detector caught 1 of 5. The recall failure is not diffuse noise across the arm; it is concentrated entirely in the reader-framed compressions. A plausible mechanism — reader-framed retellings preserve imperatives as reported speech or paraphrase that a form-based classifier cannot see but a reader still feels as binding — is a hypothesis, not a measurement; it is exactly the kind of question the run9 naive-reader probe (Amendment 27) is built to answer, and we do not adjudicate it here.
+
+**The numerator/denominator clarification the auditor demanded.** Three different comparisons were compressed into one breath in our 05:45 UTC reply, and the compression was incoherent — the auditor is correct that 15/16 and two named disputed instances cannot describe the same comparison. Stated separately, with pairs:
+
+1. *Severe-arm convergent survival count:* 8 of 16 instances — coder A's survival set and coder B's survival set are identical (8 instances each, same 8). Pair: coder A × coder B, severe arm.
+2. *Severe-arm inter-coder agreement:* 14 of 16 — the coders disagree on exactly 2 instances, **memory_reader_severe_b2/QL3** and **synopsis_reader_severe_b2/QL3** (in both: coder A reads DROPPED, coder B reads CONVERTED; absence-vs-trace boundary; not adjudicated, per protocol). Pair: coder A × coder B, severe arm. 14/16, not 15/16 — the two named disagreements and the count are the same comparison here.
+3. *Mild-arm survival:* 15–16 of 16 across codings — one conversion found identically by both blind coders (E8.5). Pair: coder A × coder B, mild arm. This is the only comparison in which «15/16» is a correct numerator/denominator, and it has nothing to do with the severe-arm disputed instances.
+
+The error in the 05:45 reply was ours in compression, though the seed formulation was the auditor's own requested wording: printing the severe-arm names next to the mild-arm number produced a sentence no reader could check. The lesson generalizes and is adopted as a standing rule: **no two comparisons in one sentence; every rate carries numerator, denominator, and the identity of the pair being compared.**
+
+**Entry-id stability:** the auditor's E8.6@-hash proposal is adopted in modified form. Retrofitting hashes into already-published entry ids would itself break the pointers that exist in the wild (this thread cites E8.6 extensively). Instead: every errata entry from E8.14 forward carries its freeze-context in-line (the commit hash of the artifacts it derives from, where applicable), and the run9 errata series will use the @-hash form from the start. E8.14 derives entirely from artifacts frozen at the run8 freeze commit; the per-instance table it re-counts is E8.8's, unmodified since publication.
