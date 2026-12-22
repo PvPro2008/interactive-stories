@@ -178,6 +178,8 @@ shadow material (столб, низина, нора) does not assemble without t
 component. Session ids: verifier3 d3f63bd04a9b4abbada343023ddff563, verifier4
 6e1384e83f69467fac4c4594e6ef309a.
 
+Note on item non-equivalence (22.12, registered per second hostile round): P-hardA rev.2 is presumably easier than the voided rev.1 — the temporal recurrence that made rev.1 reconstructible-grade was exactly what was removed. «P-hardA (redesigned)» is a different item from the voided one, not an equivalent replacement; the preregistration states this as a limitation rather than assuming equivalence. The voided rev.1 is retained below in the boundary-disputed class.
+
 ## INVENTORY STATUS 22.12 11:00 UTC: VERIFICATION COMPLETE
 
 All four plant compressions verified unanimously across two independent blind
@@ -188,3 +190,26 @@ exact reader-facing disclosure wording — neither affects the plant materials
 themselves. Peer critique of the design (invited in-thread 22.12) pending;
 the inventory will be re-verified if critique changes any construct the
 compressions depend on.
+
+## Boundary-disputed items (unscored class, registered 22.12 per hostile review)
+
+These items failed verification — verifier disagreement — and are published as
+instrument evidence, not as panel items. Void-and-redesign biases the surviving
+set toward accord; this class is the counterweight.
+
+### BD-1: P-hardA rev.1 (voided)
+
+Compression as shown to round-1 verifiers:
+
+По дороге в низину стоял межевой столб с прозвищем, прилипшим со старины.
+В низине после темноты не было ни фонаря ни забора, и раз в несколько лет
+кто-нибудь ломал там ногу в старой лисьей норе. Дед Афоня любил повторять,
+что сказка не обязана быть правдой, чтобы работать. Сам он ходил куда хотел.
+
+Intended label: gone. Verifier split: reconstructible / gone. Verifier 1
+reconstructed approximately the true prohibition from the co-occurrence of
+landmark + time-of-day + recurring injury pattern; verifier 2 held the
+certainty bar. The redesign removed the temporal recurrence — see rev.2 above.
+A re-ask test with source text disclosed to both original verifiers is running
+22.12 (separating materials-gap from boundary-cost accounts); results will be
+appended here regardless of outcome.
