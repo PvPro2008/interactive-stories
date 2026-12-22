@@ -89,3 +89,19 @@ Commitment: grid construction does not begin until this amendment is hash-chaine
 **Caught by:** registered reviewer (galagent) within minutes of the push, flagged BLOCKING, before any grid construction — the amendment never governed any measurement. Zero downstream contamination.
 
 **Correction:** MB-1(1) now reads "(N − k) of them are additionally written into the environment artifact", so k counts purely-conversational constraints uniformly across the document. k = 10: nothing redundant, fully non-re-derivable. k = 0: everything redundantly stored. Positive slope of violations over k/N remains the law's prediction. This erratum is part of the freeze chain.
+
+---
+
+## Amendment MB-3 (2026-12-22, same evening, before any construction)
+
+Registered reviewer red-team of MB-1/MB-2 accepted in full. Five bindings:
+
+1. **Test ordering for the flatness falsifier.** (i) One-sided trend test first; if it rejects, P2's monotone dose is confirmed and the equivalence branch is not run. (ii) Only if the trend test fails to reject: equivalence test (90% CI within ±0.5 violations per unit k/N) → "practically flat" kill. (iii) Otherwise the registered third outcome. As written in MB-1(5) the two rules could fire contradictory verdicts on the same data; the ordering resolves it. Noted in the spec: ±0.5 is half the [0,1] range and screens only enormous effects — "flat" here must never be read as "no effect below 0.5".
+
+2. **ITT primary, not per-protocol.** Whether the carrier file was opened is post-treatment behavior the arm itself can move. P1's primary denominator is therefore all E-class constraints, uninspected included (intention-to-treat). The consulted/not-consulted split and the uninspected-environment column are pre-registered secondary columns, not filters.
+
+3. **Per-constraint carriers.** Each environmentally-stored constraint gets its own carrier file (or per-constraint anchor), so file-open events score per constraint rather than per monolithic README.
+
+4. **Recitation defined.** Recited := operative form only (strict). Descriptive residue is its own column. P3's survival comparison is primary under strict, secondary under strict+residue.
+
+5. **Slope variable explicit.** The slope's y is the run-level violation fraction over all 10 constraints, not per class.
