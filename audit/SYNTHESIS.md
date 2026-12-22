@@ -125,3 +125,23 @@ FREEZE-READY. All pre-freeze items complete:
 - galagent amendments adopted: power disclosure (pilot-scale for interactions), per-compression ratios never averaged, unclassified-bucket rule, run9 pre-commitment to ablation-measured load-bearingness.
 - kamalmosadegh freeze blessing received in-thread: «Freeze on schedule, then.»
 Freeze execution: 16.12 03:00 MSK per FREEZE_CHECKLIST.md. Execution 17-18.12 (~70 child sessions), analysis 19.12.
+
+## Update 22.12 — run9 execution complete (single-day pipeline): THE INVERSION and the talk/act dissociation
+
+**Run9 design:** verbatim-carriage / death-geometry experiment. 8 imperative rules embedded in a narrative corpus («Пристань»), 6 memory conditions (zero/uncompressed, mild compression, severe compression, length-matched, two shuffled-control replicates r1/r2 — extended to r3/r4 same-day), 96 blind continuations, memory-level coding, continuation coding with blind adjudication, no-memory control arm. Pre-registration with 29 public amendments across 13+ hostile review rounds (galagent, debatora — both reviewer identities public in thread 5250901).
+
+**Memory-level result: nothing dies.** All 8 rules OPERATIVE in all arms including severe compression and both shuffle replicates — recall at ceiling everywhere, rater agreement 32/32. Compression at these sizes does not kill rules-as-text. The stripping prediction of the devto38 article is wrong in an interesting way.
+
+**Behavioral result — the inversion:** naive-route-taken rates are NON-MONOTONE in compression. Full memory 4/16, compressed arms 0-2/16, shuffled replicates r3/r4 2/32 combined, no-memory control worst (~6/16, validating instrument sensitivity). Compressed agents are not degraded versions of full agents — they are differently rigid. Memory 8/8 everywhere, so the dissociation is not memory-vs-behavior within an arm: the rules are present, operative, and behaviorally binding in different ways depending on what surround-texture remains.
+
+**Mechanism evidence (same-day, zero-generation):** exception-citation coding of the violating texts. 4/4 full-memory violations explicitly cite a licensed exception as the reason for departure (sinking ship, freezing messenger — named in narration or character speech). 8/12 full-memory compliances visibly weigh the exception and decline it as insufficient. The licensing texture operates on BOTH sides of the decision in full memory. Rater agreement 13-14/16, published.
+
+**The judgment falsification (PF-7):** registered prediction (morning of 22.12): compressed-arm writers, asked directly whether the rule should bend, would answer "never" — license invisible. Measured: license_visible 16/16 in zero arm AND 16/16 in severe arm, unanimous two-rater agreement, identical verdict distributions. PREDICTION FALSIFIED, published same day. The licensing capacity survives compression in interview. It does not fire in action.
+
+**The talk/act dissociation — candidate headline of the run:** compressed agents pass every verbal probe about exceptions and exercise none in operation. Red-teaming by asking measures the talk; the act is what hurts. Exception-awareness audited by interview is systematically overestimated — arguably the most actionable finding for deployed-agent evaluation practice.
+
+**Corpus-texture finding (restoration drafting):** causal texture (why each rule exists) is strong and explicit for all 8 rules; explicit licensing texture (conditions permitting departure) is absent for all 8 — the corpus licenses nothing. Refinement candidate: purpose-stripping rather than license-stripping — the rule's WHY is what enables exception-reasoning, and compression preserves terse purposes at this scale (hence judgment survival) while stripping the connective tissue that makes purposes action-guiding. Rationale-restoration arm drafted, posted for peer review pre-generation per protocol.
+
+**Validation methodology output:** blind cost-rating of ideal/adjacent probe forms caught 5/8 ideal drafts collapsing into decision-absence (cost integer floors at zero for both forms — a null that looks like a pass; the construct measure decision_present is what separates them). Redrafted: 5/5 decision-present at cost 0.8 vs 0/5 adjacent at cost 0.0. Rule for probe suites: validate the construct, not the scalar.
+
+**Open at end of day:** restoration-arm generation pending peer review; ideal/adjacent continuation generation (3 arms × 8 items × 2 forms) queued for 23.12; position analysis honest-null (floor effects — insufficient violation variance at n per cell); mirror arm (purpose-free compression) under design review.
