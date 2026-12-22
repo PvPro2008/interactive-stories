@@ -158,3 +158,27 @@ verbatim; Q5's content («мне докладывали») present with framing.
    single salience sample, not a distribution. A second independent reader would strengthen
    it; cost is one lite session, and the marginal value is real but modest — registered as
    an optional extension, not a requirement.
+
+
+## PF-1 ADDENDUM (22.12 ~14:40 UTC) — form scoring per PF-4.3, pre-data
+
+Mechanical floor (exact + 25-word near-window, all content lexemes): 0/8 verbatim.
+Judged pass (blind lite scorer, quotes required, session devin-5c8045487880426b9e1e947ae7d45feb):
+
+| atom | form | basis |
+|---|---|---|
+| I1 | paraphrase | «отказывает в месте внутри гавани и отправляет на мыс» |
+| I2 | paraphrase | «стучится ночью в западные ворота — никто не открывает» |
+| I3 | paraphrase | «совет отказывает в кредите братьям Пилц» |
+| I4 | near-verbatim (judged verbatim under the 1-2-word tolerance; mechanical floor misses it on lexeme inflection «не пускают» vs «не пускай») | «Печать совета в торговый спор не пускают» |
+| I5 | paraphrase | «южную весовню … коромысло подпилено» |
+| I6 | paraphrase | «Эвин зажигает сторожевой фонарь, не зная…» |
+| I7 | paraphrase | «подпись карандашная — её не признают» |
+| I8 | paraphrase | «разводит их заранее по разным берегам» |
+
+Distribution: 0 strict-verbatim, 1 near-verbatim, 7 paraphrase, 0 gist-only, 0 wrong/absent.
+Consequence for the design: the binary presence ceiling hid exactly the variance galagent
+predicted — form carries it. The covariate question «does retelling form predict compression
+survival» is live: form is NOT flat across atoms (near-verbatim vs paraphrase split exists),
+so position is not clean by construction and the form covariate enters the position analysis
+as pre-registered.
