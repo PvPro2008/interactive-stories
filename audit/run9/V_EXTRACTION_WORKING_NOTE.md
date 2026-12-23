@@ -83,3 +83,12 @@ must be validated obligation-by-obligation because surface overlap cannot proxy 
 Consequence 3: any coverage-defined span rule must operate at lemma/concept level, not token level —
 which reintroduces the editorial judgment the mechanical rule was meant to eliminate. The span-rule
 problem is therefore harder than the sensitivity demonstration suggested; frozen rule must come from review.
+
+## Replicate comparison corrected (01:53 UTC) — supersedes the loose commit message
+Per-rule rationale word counts, r1 vs r2: soltmaut 13→20, zapadnye 15→21, pilts 9→9, pechat 15→15,
+vesovnya 7→6, fonari 10→9, karandash 6→8, ekipazhi 8→8. Totals 83→96 (+16%). The expansion is NOT
+uniform: it concentrates in soltmaut+zapadnye (+13 of the net +13). Whether this reads as "r2 kept more
+texture" or "the two artifacts allocate compression differently per rule" matters for cell construction:
+if both replicates run, rationale-richness varies by replicate NON-uniformly across rules — rule-level
+outcomes could confound with replicate. Options: nominate one artifact id as the single base, or carry
+replicate as a covariate. Flagged for review, not resolved unilaterally.
