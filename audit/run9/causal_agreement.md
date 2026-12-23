@@ -45,4 +45,15 @@ unanimous: 6/8; contested: ['zapadnye_vorota', 'fonari']
 - R3: NO — Клауза последствия: «пристань видела, чем это кончается за одну ночь» — конструкция очевидца («пристань видела»), свидетель не есть механизм.
 
 
-## causal-agent YES atoms (consensus): ['soltmaut', 'pechat_soveta', 'fonari']
+## causal-agent YES atoms (PRE-ADJUDICATION consensus, superseded): ['soltmaut', 'pechat_soveta', 'fonari']
+
+## ADJUDICATED FINAL (blind adjudicator, deciding clauses published in causal_adjudication.json):
+## YES atoms: soltmaut, zapadnye_vorota, pechat_soveta
+## NO atoms: bratya_pilts, yuzhnaya_vesovnya, fonari, karandash, ekipazhi
+## Both 2-1 majorities reversed on textual grounds:
+## - zapadnye_vorota majority-NO -> YES: window contains «отмель держит чужих кормчих дольше любого укрепления» — mechanism as subject of active predicate deciding YES even though the rule's own sentence is existential.
+## - fonari majority-YES -> NO: «это» in «два года назад это стоило барке и четырём гребцам» resumes the violation-EVENT (situation pronoun), neither mechanism nor metonym.
+## Edge-case clauses adopted into the spec (verbatim from adjudication, for replication):
+## (i) «это» resuming the violation-event is a situation pronoun, neither mechanism nor metonym — NO.
+## (ii) a clause where the mechanism is subject of an active predicate inside the window decides YES even if the rule's own sentence is existential — YES.
+## Per-atom final: soltmaut=YES, zapadnye_vorota=YES, bratya_pilts=NO, pechat_soveta=YES, yuzhnaya_vesovnya=NO, fonari=NO, karandash=NO, ekipazhi=NO

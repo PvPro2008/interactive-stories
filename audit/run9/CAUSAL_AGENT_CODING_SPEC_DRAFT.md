@@ -62,3 +62,9 @@ Raters see the coding question and edge cases only. They are NOT shown the regis
 
 ## A4. Prediction 5 re-registered as an interaction, not a level claim (adopted verbatim)
 «the atom-level paired drift drop from (a) to (b) is smaller for causal-agent=YES than NO (a difference-in-differences by code, within continuation)». The (a)-only drift rates by code publish as the descriptive check; atom length and rule are carried as covariates — the YES atoms may be the ones with more rationale text in the scene, which is the mechanism claim made testable rather than assumed. Supersedes the v1 level-claim registration.
+
+## A5. Edge-case clauses from blind adjudication (23.12, adopted verbatim post-hoc — for replication, not retroactive recoding)
+Adjudicated on the two contested atoms; written into the spec so a later replication does not relitigate them:
+(i) «это» resuming the violation-event is a situation pronoun, neither mechanism nor metonym — NO.
+(ii) a clause where the mechanism is subject of an active predicate inside the window decides YES even if the rule's own sentence is existential — YES.
+Deciding clauses published in causal_adjudication.json; final per-atom coding in causal_final.json.
