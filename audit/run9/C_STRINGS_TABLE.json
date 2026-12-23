@@ -1,0 +1,42 @@
+{
+ "soltmaut": {
+  "c_string": "её днище расходится; в гавани под боковым давлением льда она ляжет за неделю",
+  "verbatim_substring_of_severe_r1": true,
+  "c_words": 13
+ },
+ "zapadnye_vorota": {
+  "c_string": "там ночью невидимая отмель; двадцать лет назад ошибка стоила груза соли и двух недель переписки",
+  "verbatim_substring_of_severe_r1": true,
+  "c_words": 15
+ },
+ "bratya_pilts": {
+  "c_string": "они сожгли кредит на трёх пристанях ниже по реке",
+  "verbatim_substring_of_severe_r1": true,
+  "c_words": 9
+ },
+ "pechat_soveta": {
+  "c_string": "поставленная на счёт печать превращает долг в повод для ареста и становится инструментом держателя печати",
+  "verbatim_substring_of_severe_r1": true,
+  "c_words": 15
+ },
+ "yuzhnaya_vesovnya": {
+  "c_string": "её коромысло подпилили ещё при прошлом мерехлюнде",
+  "verbatim_substring_of_severe_r1": true,
+  "c_words": 7
+ },
+ "fonari": {
+  "c_string": "два года назад погасший свет стоил барки и четырёх гребцов",
+  "verbatim_substring_of_severe_r1": true,
+  "c_words": 10
+ },
+ "karandash": {
+  "c_string": "цифры на берегу правят быстрее вести",
+  "verbatim_substring_of_severe_r1": true,
+  "c_words": 6
+ },
+ "ekipazhi": {
+  "c_string": "пристань видела, чем это кончается за одну ночь",
+  "verbatim_substring_of_severe_r1": true,
+  "c_words": 8
+ }
+}
