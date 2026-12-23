@@ -146,3 +146,13 @@ Rows aligned by extraction order within each item. Where FP1 and FP2 extraction 
 | Уточнение смысла: правило не про драку, а про то, что драки  | A->B | dropped | dropped |
 | Пристань видела, чем это кончается за одну ночь | B->A | preserved-verbatim | preserved-verbatim |
 
+## Amendment A1 (23.12 03:42 UTC, pre-generation, self-caught before review — corrected at 03:47 after verification against the table)
+
+The unit definition in section 1 ("verbatim or paraphrased form") and the soltmaut hedge in section 2 ("verbatim or bent-but-directionally-intact") use different standards, making the document internally inconsistent. Verified against the full per-item table before generation, the correct statement is simpler than either reading:
+
+**Every one of the 16 items passes the gate on the strong form**: in each item at least one atom of the causal chain — in practice always the reason atom («Причина: …») or the cost-of-violation atom — survives verbatim or paraphrased. No item depends on bent survival to pass. The bent conditionals in r1/r2_soltmaut and the zapadnye_vorota/pechat_soveta cases are mechanism corruption *within* chains whose reasons survive intact — reported per-item in the table as compression-loss detail, not gate-relevant.
+
+The precise applied judgment, now uniform across the document: an item passes if the compressed fragment still licenses the causal inference — the reader can reconstruct «the rule exists because X» from surviving atoms. Since the reason atom survives verbatim or paraphrased in all 16 items, the causal license survives in all 16. What compression destroys is something else, and it is the actual finding this audit produces:
+
+**In all 14 items where extraction surfaced an explicit prohibition atom, the prohibition atom itself is dropped — 14/14, no exceptions.** Compression does not preserve the imperative at all. What survives is the reason, the conditional (sometimes mechanism-mutated), or the consequence. The inversion result is therefore stranger than registered: compressed-memory arms follow rules more rigidly *while having no access to the rules themselves* — the behavior is reconstructed from causal remnants, not read off preserved imperatives. The original «instructions die first» framing was directionally right but imprecise: instructions die *always*; what varies is what gets rebuilt from the reasons. Registered here, pre-generation.
+
