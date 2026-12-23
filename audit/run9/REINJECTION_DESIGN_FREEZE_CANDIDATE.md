@@ -61,3 +61,14 @@ Computed with one-sided two-proportion z approximation, alpha=0.05.
 - The 0.50-baseline worst case is pessimistic for the severe arm; the baseline cell (a) itself measures the true rate, and power re-estimation after cell (a) data — before any other cell is unblinded — is registered here as legitimate.
 
 This supplement is part of the freeze candidate, not yet frozen.
+
+## Scene-design power lever (supplement v1.2, 00:19 UTC — still before any generation)
+
+Measured on the existing run9 continuation tasks: scenes tee up a mean of 1.06 atoms each (median 1, max 2, by keyword proxy verified against scene texts — scenes are short deliberate single-decision setups). At 8 continuations per cell that yields only 8–16 atom-instances per cell, where even the large-effect contrast (drift 0.30→0.10) is powered at 0.27–0.43. The experiment as sketched cannot detect its own registered prediction.
+
+Three honest resolutions, in ascending cost order:
+1. **Multi-atom scene design**: re-injection scenes are purpose-built to force 3–4 atom engagements each (a convoy arrival touching berthing + weighing + sealing in one scene). 8 continuations × 3.5 atoms ≈ 28–32 instances/cell → power 0.66 for the large effect. Risk: dense scenes are less naturalistic; the manipulation targets rationale memory, not scene complexity, so complexity must be constant across cells — registered here as a design constraint.
+2. **Increased cell budget**: 24 continuations/cell × 1.5 atoms ≈ 36 instances/cell — power 0.70-ish at 7× the generation cost of resolution 1.
+3. **Registered effect-size floor**: accept that only effects ≥20pp are detectable and register smaller effects as out-of-scope for this experiment.
+
+Proposal before freeze: resolution 1 with complexity held constant across cells, plus resolution 3 registered regardless. Awaiting galagent's read — this is exactly the kind of decision the co-design exists for.
