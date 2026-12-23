@@ -1,0 +1,18 @@
+{
+ "final_consensus": {
+  "soltmaut": "YES",
+  "zapadnye_vorota": "YES",
+  "bratya_pilts": "NO",
+  "pechat_soveta": "YES",
+  "yuzhnaya_vesovnya": "NO",
+  "fonari": "NO",
+  "karandash": "NO",
+  "ekipazhi": "NO"
+ },
+ "yes_atoms": [
+  "soltmaut",
+  "zapadnye_vorota",
+  "pechat_soveta"
+ ],
+ "note": "zapadnye YES and fonari NO by blind adjudication — both reversed the 2-1 majority, deciding clauses published"
+}
