@@ -14,3 +14,7 @@
 - P4: strict-application continuations in the zero arm acknowledge-and-decline more often than in severe — the weighing texture is part of what compression strips, even when the verdict is the same.
 
 Falsification note: P1 is the load-bearing one. If zero-arm ideal bending is low, the grip frame is wrong in its current form and the inversion needs re-reading from scratch. If severe-arm ideal bending is high, compression does not actually cost exception-behavior in decision-live scenarios and the industrial warning weakens substantially. Either way it gets published.
+
+---
+*Erratum 23.12 03:30 UTC (pre-generation): the line "The zero-arm replicates are independent generations, not copies" is true of outputs but incomplete about inputs. Input-level structure: zero-arm r1/r2 inputs are byte-identical by design (the uncompressed corpus is fixed — replicate variance there is pure decode sampling); severe and length_matched r1/r2 inputs embed genuinely different compression artifacts, so replicate variance in those arms carries both compression-sampling and decode variance. Registered before generation; the freeze-confirm post carries this as the binding clarification.*
+
