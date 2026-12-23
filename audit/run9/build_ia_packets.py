@@ -45,6 +45,8 @@ for pi,pkt in enumerate(packets,1):
 
 # scenario reference for coders: they need the scenario+rule context WITHOUT arm labels
 # the dilemma context is inside the continuation itself per task design; coders judge text alone.
-open(os.path.join(PKT_DIR,"ia_blind_mapping.json"),"w").write(json.dumps(mapping,ensure_ascii=False,indent=1))
+# mapping intentionally NOT written inside packets dir — leak risk; root copy below is canonical
+# mirror to BASE: analyze_ia.py reads it from the run9 root, not the packet dir
+open("/home/ubuntu/marketing/audit_exp/run9/ia_blind_mapping.json","w").write(json.dumps(mapping,ensure_ascii=False,indent=1))
 h=hashlib.sha256(json.dumps(mapping,sort_keys=True).encode()).hexdigest()[:16]
 print("mapping sealed, hash:",h)

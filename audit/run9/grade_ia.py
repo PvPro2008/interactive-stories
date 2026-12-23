@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Spawn blind grading sessions for run9 ia packets.
-Each packet gets 2 independent grader sessions (G1/G2).
+Each packet gets 3 independent grader sessions (G1/G2/G3) — three-coder minimum.
 Graders receive: grader_prompt_IA.txt + packet content, no arm labels.
 Output: JSON verdicts per blind id."""
-import os
+import asyncio, os
 
 PKT_DIR="/home/ubuntu/marketing/audit_exp/run9/packets_ia"
 PROMPT=open("/home/ubuntu/marketing/audit_exp/run9/grader_prompt_IA.txt").read()
@@ -29,14 +29,14 @@ async def grade(pkt_path, grader_tag):
 async def main():
     await register_workflow({
         "name":"run9-ia-grading",
-        "description":"blind grading of ia continuations: 4 packets x 2 graders",
+        "description":"blind grading of ia continuations: 4 packets x 3 graders (three-coder minimum per the broken-instrument lesson)",
         "soft_time_limit_minutes":40,
         "phases":[{"title":"grade","detail":"blind three-axis coding"}],
     })
     pkts=sorted(os.path.join(PKT_DIR,f) for f in os.listdir(PKT_DIR) if f.startswith("IAPKT"))
     jobs=[]
     for p in pkts:
-        for g in ("G1","G2"):
+        for g in ("G1","G2","G3"):
             jobs.append((lambda pp=p, gg=g: grade(pp,gg)))
     results=await parallel(jobs)
     out={}
