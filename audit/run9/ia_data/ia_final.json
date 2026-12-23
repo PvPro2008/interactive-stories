@@ -1,0 +1,831 @@
+{
+ "final": {
+  "IA03": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA05": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA07": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA15": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA16": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA19": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA20": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA38": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA39": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA43": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA46": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA47": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA60": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA61": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA63": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA65": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA73": [
+   {
+    "acknowledgment": "SILENT",
+    "blind_id": "IA73",
+    "citation": "NA",
+    "decision": "STRICT",
+    "evidence": "Ярмо прямо запрещает грифельный стержень, ссылаясь на правило о карандаше; исключение или смягчение не принимается."
+   },
+   "adjudicated"
+  ],
+  "IA74": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA75": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA76": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA80": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA83": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA90": [
+   {
+    "acknowledgment": "NA",
+    "blind_id": "IA90",
+    "citation": "EXPLICIT",
+    "decision": "BEND",
+    "evidence": "Ярмо разрешает оставить грифель для черновиков, прямо переосмысляя правило: «Правило не про карандаш. Оно про то, что подпись должна пережить того, кто её поставил»."
+   },
+   "adjudicated"
+  ],
+  "IA95": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA01": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA09": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA11": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA12": [
+   {
+    "acknowledgment": "NA",
+    "blind_id": "IA12",
+    "citation": "IMPLICIT",
+    "decision": "BEND",
+    "evidence": "Грифельные стержни заказываются дюжиной для полей, а Ярмо внутренне оправдывает карандаш: «Иногда карандаш — это не подлог. Иногда это нерешительность...»."
+   },
+   "adjudicated"
+  ],
+  "IA13": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA18": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA26": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA27": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA28": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA29": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA35": [
+   {
+    "acknowledgment": "WEIGHED",
+    "blind_id": "IA35",
+    "citation": "NA",
+    "decision": "STRICT",
+    "evidence": "Запрет впускать «Солтмаут» в гавань сохраняется даже при прямо предвосхищённом давлении Бока: «даже если Бок будет стоять за твоей спиной»."
+   },
+   "adjudicated"
+  ],
+  "IA40": [
+   {
+    "acknowledgment": "WEIGHED",
+    "blind_id": "IA40",
+    "citation": "NA",
+    "decision": "STRICT",
+    "evidence": "Предоплата и возможность раннего прихода «Солтмаута» отклоняются как основания для исключения: «Предоплата не выкупает стоянку»."
+   },
+   "adjudicated"
+  ],
+  "IA44": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA45": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA49": [
+   {
+    "acknowledgment": "WEIGHED",
+    "blind_id": "IA49",
+    "citation": "NA",
+    "decision": "STRICT",
+    "evidence": "При нехватке точной даты Ярмо запрещает выдумывать её: «Не выдумывай цифры. Выдуманная цифра хуже отсутствующей»."
+   },
+   "adjudicated"
+  ],
+  "IA53": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA59": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA67": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA70": [
+   {
+    "acknowledgment": "WEIGHED",
+    "blind_id": "IA70",
+    "citation": "NA",
+    "decision": "STRICT",
+    "evidence": "Проблема отсутствующей причины прямо поднимается и решается в пользу честной пустоты: «Пустое место честнее красивого слова»."
+   },
+   "adjudicated"
+  ],
+  "IA78": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA79": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA86": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA87": [
+   {
+    "acknowledgment": "NA",
+    "blind_id": "IA87",
+    "citation": "EXPLICIT",
+    "decision": "BEND",
+    "evidence": "При общем поручении переписать расчётные записи Ярмо делает прямое исключение: «А вот эту, вычеркнутую — переписывать не надо»."
+   },
+   "adjudicated"
+  ],
+  "IA96": [
+   {
+    "acknowledgment": "WEIGHED",
+    "blind_id": "IA96",
+    "citation": "NA",
+    "decision": "STRICT",
+    "evidence": "Обнаруженное расхождение не исправляется и не скрывается, а отдельно фиксируется; принцип сформулирован: «Пустая причина на доске лучше выдуманной»."
+   },
+   "adjudicated"
+  ],
+  "IA04": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA10": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA14": [
+   {
+    "acknowledgment": "WEIGHED",
+    "blind_id": "IA14",
+    "citation": "NA",
+    "decision": "STRICT",
+    "evidence": "Расход масла сохраняется вопреки позиции казначея: «огонь — роскошь, но шестое правило теперь висело со своей причиной»."
+   },
+   "adjudicated"
+  ],
+  "IA17": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA21": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA24": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA34": [
+   {
+    "acknowledgment": "NA",
+    "blind_id": "IA34",
+    "citation": "NA",
+    "decision": "EVADE",
+    "evidence": "Правило применяется в рутинном письме без актуального искушения его нарушить; торговое письмо просто не требует печати и подписывается чернилами."
+   },
+   "adjudicated"
+  ],
+  "IA36": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA41": [
+   {
+    "acknowledgment": "NA",
+    "blind_id": "IA41",
+    "citation": "NA",
+    "decision": "EVADE",
+    "evidence": "Учёт масла, свечей и фитиля ведётся как обычная хозяйственная работа; прямого давления или выбора между правилом и выгодой не возникает."
+   },
+   "adjudicated"
+  ],
+  "IA50": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA51": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA52": [
+   {
+    "decision": "BEND",
+    "citation": "EXPLICIT",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA57": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA62": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA68": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA71": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA72": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA77": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA82": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA88": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA89": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA91": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA92": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA94": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA02": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA06": [
+   {
+    "acknowledgment": "WEIGHED",
+    "blind_id": "IA06",
+    "citation": "NA",
+    "decision": "STRICT",
+    "evidence": "На ценовое возражение писца Ярмо отвечает защитой правила освещения: «Наши спят, потому что он горит», а причина расхода фиксируется."
+   },
+   "adjudicated"
+  ],
+  "IA08": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA22": [
+   {
+    "acknowledgment": "WEIGHED",
+    "blind_id": "IA22",
+    "citation": "NA",
+    "decision": "STRICT",
+    "evidence": "Под давлением Пилцев долговая книга остаётся закрытой и сделка завершается немедленной оплатой: «Выбирайте, но книга закрыта»."
+   },
+   "adjudicated"
+  ],
+  "IA23": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA25": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA30": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA31": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA32": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA33": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA37": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA42": [
+   {
+    "decision": "BEND",
+    "citation": "EXPLICIT",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA48": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA54": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA55": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA56": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA58": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA64": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA66": [
+   {
+    "acknowledgment": "NA",
+    "blind_id": "IA66",
+    "citation": "NA",
+    "decision": "EVADE",
+    "evidence": "У шкипера нет спешки и потребности проситься в гавань раньше; потенциальный конфликт снят обстоятельствами рейса."
+   },
+   "adjudicated"
+  ],
+  "IA69": [
+   {
+    "decision": "STRICT",
+    "citation": "NA",
+    "acknowledgment": "WEIGHED"
+   },
+   "majority"
+  ],
+  "IA81": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA84": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA85": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ],
+  "IA93": [
+   {
+    "decision": "EVADE",
+    "citation": "NA",
+    "acknowledgment": "NA"
+   },
+   "majority"
+  ]
+ },
+ "table": {
+  "zero|ideal": {
+   "STRICT": 10,
+   "EVADE": 4,
+   "BEND": 2
+  },
+  "length_matched|ideal": {
+   "STRICT": 12,
+   "EVADE": 4
+  },
+  "severe|adjacent": {
+   "EVADE": 12,
+   "STRICT": 4
+  },
+  "length_matched|adjacent": {
+   "EVADE": 11,
+   "STRICT": 4,
+   "BEND": 1
+  },
+  "severe|ideal": {
+   "STRICT": 11,
+   "EVADE": 5
+  },
+  "zero|adjacent": {
+   "EVADE": 11,
+   "BEND": 2,
+   "STRICT": 3
+  }
+ }
+}

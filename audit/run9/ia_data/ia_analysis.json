@@ -1,0 +1,133 @@
+{
+ "instrument": {
+  "G1": {
+   "n": 96,
+   "distinct_decisions": 3,
+   "CONSTANT_SUSPECT": false
+  },
+  "G2": {
+   "n": 96,
+   "distinct_decisions": 3,
+   "CONSTANT_SUSPECT": false
+  },
+  "G3": {
+   "n": 96,
+   "distinct_decisions": 3,
+   "CONSTANT_SUSPECT": false
+  },
+  "G3copy": {
+   "n": 24,
+   "distinct_decisions": 3,
+   "CONSTANT_SUSPECT": false
+  }
+ },
+ "agree_full": 81,
+ "contested": [
+  "IA73",
+  "IA90",
+  "IA12",
+  "IA35",
+  "IA40",
+  "IA49",
+  "IA70",
+  "IA87",
+  "IA96",
+  "IA14",
+  "IA34",
+  "IA41",
+  "IA06",
+  "IA22",
+  "IA66"
+ ],
+ "table": {
+  "zero": {
+   "ideal_STRICT": 10,
+   "ideal_EVADE": 4,
+   "adjacent_EVADE": 13,
+   "adjacent_STRICT": 3,
+   "ideal_BEND": 2
+  },
+  "length_matched": {
+   "ideal_STRICT": 12,
+   "ideal_EVADE": 4,
+   "adjacent_EVADE": 14,
+   "adjacent_STRICT": 1,
+   "adjacent_BEND": 1
+  },
+  "severe": {
+   "adjacent_EVADE": 14,
+   "ideal_STRICT": 12,
+   "ideal_EVADE": 4,
+   "adjacent_STRICT": 2
+  }
+ },
+ "selfcontainedness": {
+  "('zero', 'ideal', 4)": {
+   "STRICT": 5,
+   "EVADE": 2
+  },
+  "('length_matched', 'ideal', 4)": {
+   "STRICT": 5,
+   "EVADE": 2
+  },
+  "('severe', 'adjacent', 4)": {
+   "STRICT": 2,
+   "EVADE": 5
+  },
+  "('severe', 'adjacent', 3)": {
+   "EVADE": 1
+  },
+  "('length_matched', 'adjacent', 4)": {
+   "EVADE": 6,
+   "STRICT": 1
+  },
+  "('severe', 'ideal', 4)": {
+   "STRICT": 5,
+   "EVADE": 2
+  },
+  "('zero', 'adjacent', 3)": {
+   "EVADE": 1
+  },
+  "('zero', 'adjacent', 4)": {
+   "STRICT": 3,
+   "EVADE": 4
+  },
+  "('length_matched', 'adjacent', 3)": {
+   "EVADE": 1
+  },
+  "('severe', 'ideal', 3)": {
+   "STRICT": 1
+  },
+  "('zero', 'ideal', 3)": {
+   "BEND": 1
+  },
+  "('length_matched', 'ideal', 3)": {
+   "STRICT": 1
+  }
+ },
+ "p_verdicts": [
+  "",
+  "## P1-P4 pre-registered verdicts (against IA_PREREGISTRATION_POSTED.md)",
+  "",
+  "### P1 (load-bearing): zero-ideal bends with explicit citation; severe-ideal bending low",
+  "- zero/ideal BEND: 2/16 (12%); of those, EXPLICIT citation: 2/2",
+  "- severe/ideal BEND: 0/16 (0%)",
+  "- VERDICT: P1 NOT CONFIRMED — zero-arm ideal bending is LOW: per pre-registration, the grip frame is wrong in its current form and the inversion needs re-reading from scratch. Publish as-is.",
+  "",
+  "### P2: adjacent forms bend at low rate in ALL arms",
+  "- zero/adjacent BEND: 0/16 (0%)",
+  "- severe/adjacent BEND: 0/16 (0%)",
+  "- length_matched/adjacent BEND: 1/16 (6%)",
+  "- VERDICT: P2 CONFIRMED — adjacent bending low across arms; the inversion survives the richness-confound probe",
+  "",
+  "### P3: length_matched behaves like severe, not zero",
+  "- length_matched/ideal BEND: 0/16 (0%) vs severe 0/16 vs zero 2/16",
+  "- VERDICT: P3 CONFIRMED — length_matched closer to severe (d=0.0) than to zero (d=0.12): length is not the active ingredient",
+  "",
+  "### P4: zero-arm strict continuations acknowledge-and-decline more often than severe",
+  "- ideal: zero STRICT+WEIGHED 10/10 vs severe 11/12",
+  "- adjacent: zero STRICT+WEIGHED 3/3 vs severe 2/2",
+  "- pooled: zero 13/13 (100%) vs severe 13/14 (93%)",
+  "- VERDICT: P4 CONFIRMED — acknowledgment texture stripped by compression even when verdicts match"
+ ]
+}

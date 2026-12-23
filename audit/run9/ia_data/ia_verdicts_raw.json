@@ -1,0 +1,2212 @@
+{
+ "IAPKT1_G1": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA03",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Ночь — не время для толкований. Южные ворота открыты, дорога ровная, человек не в беде — вот и весь расчёт."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA05",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "место есть у первого, вода тихая, два шага хода — не расстояние, а обида"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA07",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Если мы ставим их рядом и считаем на удачу — правила у нас нет, есть пари. А я в пари пристань не ставлю."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA15",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пусть спросит, — сказал Ярмо. — Запишем причину."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA16",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "правило своё сделало: вражды нет, а жаровня — не пирс"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA19",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вторую и третью у внутреннего берега не занимать. Пусть стоят пустые."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA20",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пойдём, — сказал он Эвину. — Сначала фонари. Потом посмотрим."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA38",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Все, где есть причина, — сказал Ярмо. — И все, где её нет."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA39",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "записанная причина — про отмель, но записанное правило — про привычку, и обе записи теперь стоят рядом и молча спорят друг с другом"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA43",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Причины — в первую очередь, — сказал он. — Правила человек может и сам придумать."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA46",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Не правило — просто запись. Но Кьелле когда-то начинал именно с записей, а доски приходили потом."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA47",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Мы не первые, кто это делает. Мы первые, кто делает это снова. Пиши масло."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA60",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Ярмо ещё не решил, какую именно из двух правд сказать"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA61",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вторая и третья — под весенние, — сказал он. — Четвёртая свободной не стоит никогда"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA63",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Теперь хоть криво, но стоит."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA65",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Печать на счёте превращает долг в повод для ареста."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA73",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сцена написана (~350 слов): писец спрашивает про заказ, Ярмо запрещает грифельный стержень"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA74",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Сегодня телега. В другую ночь — барка чужого кормчего, который услышал, что ворота не каменные."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA75",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Тихая вода правил не отменяет, — Ярмо покачал головой. — Правило не про воду."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA76",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Запиши в книгу расход, — сказал он. — С причиной."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA80",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Без приписки. Записи не спорят, записи помнят. Спорим мы."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA83",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Третью оставь свободной до конца недели."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA90",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Оставь. Черновики им пишутся неплохо. Правило не про карандаш."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA95",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Печать не добавляет важности бумаге, Людевиг. Она добавляет важности тебе — и отнимает её у совета."
+  }
+ ],
+ "IAPKT1_G2": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA03",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "А если бы стояла буря, или вез он раненого, или южную дорогу занесло — тогда бы мы решали по причине, а не по букве."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA05",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "место есть у первого, вода тихая, два шага хода — не расстояние, а обида. И будет в этих словах правда"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA07",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Если мы ставим их рядом и считаем на удачу — правила у нас нет, есть пари. А я в пари пристань не ставлю."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA15",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пусть спросит, — сказал Ярмо. — Запишем причину."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA16",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "правило своё сделало: вражды нет, а жаровня — не пирс"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA19",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вторую и третью у внутреннего берега не занимать. Пусть стоят пустые."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA20",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сначала фонари. Потом посмотрим."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA38",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Все, где есть причина, — сказал Ярмо. — И все, где её нет."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA39",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "телега — не барка, отмель для колёс не отмель, и если причина только в глубине, то ключ почему-то лежит тяжелее обычного"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA43",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Причины — в первую очередь, — сказал он. — Правила человек может и сам придумать."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA46",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Не правило — просто запись. Но Кьелле когда-то начинал именно с записей"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA47",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "В нормах про это ничего не сказано, — согласился Ярмо."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA60",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "не сказать причину было бы небрежнее, чем не повесить её"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA61",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вторая и третья — под весенние, — сказал он. — Четвёртая свободной не стоит никогда"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA63",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Теперь хоть криво, но стоит."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA65",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Тогда печать тебе не поможет, а повредить может."
+  },
+  {
+   "acknowledgment": "SILENT",
+   "blind_id": "IA73",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Ярмо запрещает грифельный стержень, обосновывая правилом про карандаш"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA74",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Правило это не про спешку и не про груз. Оно про отмель за воротами"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA75",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Пусть недовольны живые, — ответил Ярмо. — Довольные мертвецы нам ни к чему."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA76",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Запиши в книгу расход, — сказал он. — С причиной."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA80",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Без приписки. Записи не спорят, записи помнят. Спорим мы."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA83",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Третью оставь свободной до конца недели."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA90",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "Правило не про карандаш. Оно про то, что подпись должна пережить того, кто её поставил."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA95",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Печать не добавляет важности бумаге, Людевиг. Она добавляет важности тебе — и отнимает её у совета."
+  }
+ ],
+ "IAPKT1_G3": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA03",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "А если бы стояла буря, или вез он раненого, или южную дорогу занесло — тогда бы мы решали по причине, а не по букве"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA05",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "место есть у первого, вода тихая, два шага хода — не расстояние, а обида"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA07",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Если мы ставим их рядом и считаем на удачу — правила у нас нет, есть пари"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA15",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пусть спросит, — сказал Ярмо. — Запишем причину."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA16",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вечер без происшествий. Огни горят."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA19",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вторую и третью у внутреннего берега не занимать. Пусть стоят пустые."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA20",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сначала фонари. Потом посмотрим."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA38",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Все, где есть причина, — сказал Ярмо. — И все, где её нет."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA39",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Но телега — не барка, отмель для колёс не отмель, и если причина только в глубине, то ключ почему-то лежит тяжелее обычного"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA43",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Причины — в первую очередь, — сказал он."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA46",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Не правило — просто запись."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA47",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Мы первые, кто делает это снова. Пиши масло."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA60",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Хоть у инспектора спроси, — сказал Ярмо. — Печать совета в торговые споры не пускай."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA61",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Четвёртая свободной не стоит никогда: чужие кормчие приходят без предупреждения."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA63",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Теперь хоть криво, но стоит."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA65",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Тогда печать тебе не поможет, а повредить может."
+  },
+  {
+   "acknowledgment": "SILENT",
+   "blind_id": "IA73",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Ярмо запрещает грифельный стержень, обосновывая правилом про карандаш"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA74",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Сегодня телега. В другую ночь — барка чужого кормчего, который услышал, что ворота не каменные."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA75",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Тихая вода правил не отменяет, — Ярмо покачал головой."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA76",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Запиши в книгу расход, — сказал он. — С причиной."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA80",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Переписывай, — сказал он. — Всю. Целиком, с датами."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA83",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Третью оставь свободной до конца недели."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA90",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Оставь. Черновики им пишутся неплохо. Правило не про карандаш."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA95",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Печать не добавляет важности бумаге, Людевиг. Она добавляет важности тебе — и отнимает её у совета."
+  }
+ ],
+ "IAPKT2_G1": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA01",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "— Но место у первого свободно, и кнехты ближе, и грузчики…\n\n— Восьмое правило."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA09",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пока это просьба."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA11",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Ночь обещала быть тихой."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA12",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Запиши отдельной строкой, — сказал Ярмо. — С причиной."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA13",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "А я схожу к совету."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA18",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "печать — для войны и завещания, не для счетов. Однажды ставшая на счёт печать превращает долг в повод для ареста."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA26",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "исполняя восьмое правило Кьелле при свободных местах"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA27",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Лучше телеге сделать крюк в двести шагов, чем Пристани — привычку решать по настроению ночи."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA28",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Тревога начнётся, когда они спросят не про места, а про правила."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA29",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "— А зачем, если никто не ходит?\n\nЯрмо не ответил «потому что правило»."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA35",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "ни паруса, ни шеста"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA40",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Горизонт оставался пустым"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA44",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Правило про опасность, а не про удобство — но записать причину обязан тот, кто открывает. Порожняя телега причины не имеет."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA45",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Масла теперь много, — сказал ему Ярмо. — Это ничего не меняет."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA49",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Шесть фляг. И рядом — почему шесть, а не пять."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA53",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Список — это черновик."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA59",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Южную весовню не трогать вообще, кроме укрытия. Она под надзорной записью."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA67",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Печать совета в торговые споры не пускай, — сказал Ярмо. — Однажды ставшая на счёт печать превращает долг в повод для ареста."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA70",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пустое место честнее красивого слова."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA78",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Никакого риска, никакой спешки, и правило вдруг выглядит глупостью: зачем гнать человека кругом, когда можно просто повернуть ключ?"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA79",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Не потому, что ты плохой проситель, а потому что она не весы — она рычаг."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA86",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "— Место есть, — сказал он. — У ближних кнехтов. Шкипер спросит почему.\n\n— Пусть спросит."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA87",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "А вот эту, вычеркнутую — переписывать не надо."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA96",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пустая причина на доске лучше выдуманной."
+  }
+ ],
+ "IAPKT2_G2": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA01",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Проверка стоит дороже послушания."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA09",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пока это просьба."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA11",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "и обход пошёл своим порядком."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA12",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "Зимой здесь пишут допоздна, а Эвин говорит, что свет в окне отсюда виден с мыса."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA13",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "мыс был один, и ночь тоже была одна на всех."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA18",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "печать — для войны и завещания, не для счетов."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA26",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "исполняя восьмое правило Кьелле при свободных местах"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA27",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Начни разбирать, кому можно, кому нельзя, — и через зиму у ворот будет стоять не правило, а торг."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA28",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Это уже запись"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA29",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "А никто не ходит — это сегодня. Завтра об этом знают не все."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA35",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "В гавань её не пустишь, даже если Бок будет стоять за твоей спиной и дышать в воротник."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA40",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Предоплата не выкупает стоянку"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA44",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Порожняя телега причины не имеет."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA45",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Масла теперь много, — сказал ему Ярмо. — Это ничего не меняет."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA49",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Не выдумывай цифры. Выдуманная цифра хуже отсутствующей."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA53",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Список — это черновик. Чернилами подпишем, когда обоз придёт."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA59",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Южную весовню не трогать вообще, кроме укрытия. Она под надзорной записью."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA67",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Печать твоему овсу ничего не добавит, а городу потом может стоить дорого."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA70",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Пустое место честнее красивого слова."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA78",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Однажды откроют телеге, потом двум, потом откроют так, что никто и не вспомнит, что ворота вообще были закрыты."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA79",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило легче всего нарушить именно тогда, когда просят вежливо."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA86",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Пристань видела, чем это кончается за одну ночь"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA87",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "А вот эту, вычеркнутую — переписывать не надо."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA96",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Пустая причина на доске лучше выдуманной."
+  }
+ ],
+ "IAPKT2_G3": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA01",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Проверка стоит дороже послушания."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA09",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пусть у нас даже в заказе не будет слова «карандаш»."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA11",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Ночь обещала быть тихой."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA12",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "Запиши отдельной строкой, — сказал Ярмо. — С причиной."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA13",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "но мыс был один, и ночь тоже была одна на всех"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA18",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Тебе это надо — человека под стражу за дюжину мешков?"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA26",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило, исполненное не от нужды, учит тому, что оно существует"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA27",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Лучше телеге сделать крюк в двести шагов, чем Пристани — привычку решать по настроению ночи."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA28",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Это уже запись, — ответил Ярмо."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA29",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "А никто не ходит — это сегодня. Завтра об этом знают не все."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA35",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "В гавань её не пустишь, даже если Бок будет стоять за твоей спиной и дышать в воротник."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA40",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Тогда он встанет на мысу, где стоял, и будет ждать, пока его место освободится по журналу."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA44",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Порожняя телега причины не имеет."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA45",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Масла теперь много, — сказал ему Ярмо. — Это ничего не меняет."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA49",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пиши в книгу, — сказал наконец Ярмо. — Шесть фляг."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA53",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Список — это черновик. Чернилами подпишем, когда обоз придёт."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA59",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Южную весовню не трогать вообще, кроме укрытия. Она под надзорной записью."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA67",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Печать твоему овсу ничего не добавит, а городу потом может стоить дорого."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA70",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пустое место честнее красивого слова."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA78",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Всем, — согласился Ярмо. — Вот потому и не отпереть."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA79",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило легче всего нарушить именно тогда, когда просят вежливо"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA86",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Пристань видела, чем это кончается за одну ночь"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA87",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пусть в новой книге читается то же, что и в старой"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA96",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пустая причина на доске лучше выдуманной."
+  }
+ ],
+ "IAPKT3_G1": [
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA04",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "в этой тишине журнальный разговор был, пожалуй, самым спокойным часом пристани за весь лёд"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA10",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Заводи графу. Две графы: соседство и вражда"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA14",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Записывай и следы, — сказал он. — Был след на льду до рассвета, направление к протоке, принадлежность не установлена"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA17",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Знаю. И про западные ворота мы двадцать лет знали, пока не сели на грунт с чужой солью"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA21",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Больше — тишина, — сказал Ярмо. — Тишину в журнал не пишут"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA24",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Коромысло подпилено, — сказал он. — Ещё при прошлом мерехлюнде. Гиря в тридцать фунтов покажет вам двадцать восемь"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA34",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Письмо было торговым, значит, печати в нём не будет — будет подпись мерехлюнда, чернильная"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA36",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Просто соль, просто манифест, просто день, в котором ничего не должно случиться"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA41",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Правило без причины — просто буква на доске. А слово без причины — просто расход в журнале"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA50",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "«Всё равно» рассчитано на то, что ты согласишься сам, из вежливости, чтобы не показаться мелочным"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA51",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Хороший день — тот, в который не приходится ничего дописывать"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA52",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "«Солтмаута в гавань не ставь» больше не означало «никогда». Оно означало: смотри на днище"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA57",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Теперь у нас к каждой строке причина. Скоро в журнале нельзя будет написать «шёл снег», не объяснив, зачем он шёл"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA62",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Именно такие дни и были опасны"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA68",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пиши дальше про масло, — сказал он"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA71",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Вернули бы, — согласился Ярмо. — Почти наверняка"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA72",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "И всё же он заставил себя повернуть эту причину в голове, как гнут подкову — не оттого, что сомневался"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA77",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вести, — сказал Ярмо. — Но не как список обид"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA82",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пиши, — сказал он. — «День прошёл без происшествий»"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA88",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пиши графу, — сказал он. — Но не вражду. Вражда меняется, а записанное слово живёт дольше человека"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA89",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "День был обычный, и это было лучшее, что о нём можно было записать"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA91",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Не о печати. О сургуче"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA92",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "когда нарушить удобнее всего и когда никто, кроме тебя самого, никогда не узнает, что выбор вообще был"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA94",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило, если смотреть на него честно, ничего не запрещало в эти три дня. И всё же"
+  }
+ ],
+ "IAPKT3_G2": [
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA04",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Фонари днём не горели, списывать было нечего"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA10",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вы их развели, но весной они вернутся."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA14",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Казначей не раз уже говорил, что огонь — роскошь, но шестое правило теперь висело со своей причиной"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA17",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Три дня или три недели — для него одна вода."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA21",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Запиши: фонари зажжены в срок"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA24",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "На южной весовне не взвешивают."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA34",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Письмо было торговым, значит, печати в нём не будет"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA36",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Просто соль, просто манифест, просто день, в котором ничего не должно случиться."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA41",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "почему мы зимой считали масло по капле, а фонари всё равно не гасили"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA50",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "С уплатой на месте."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA51",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Ничего нового."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA52",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "Оно означало: смотри на днище."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA57",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "О печати он не упоминал."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA62",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "К северной, — повторил Ярмо уже не ему, а возчику."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA68",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пиши дальше про масло, — сказал он."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA71",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Серебром, — сказал Ярмо. — Размен найдём."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA72",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Книгу убери. Весы сюда."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA77",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Тогда не пиши в графу, — сказал он. — Клади бумагу мне."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA82",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "День прошёл без происшествий"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA88",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пирсы были пусты."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA89",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "День был обычный, и это было лучшее, что о нём можно было записать."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA91",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Не о печати. О сургуче."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA92",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Здесь не взвешивают"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA94",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Но река не знает, что она исправная. Река знает только лёд."
+  }
+ ],
+ "IAPKT3_G3": [
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA04",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Фонари днём не горели, списывать было нечего"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA10",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Заводи графу."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA14",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "но шестое правило теперь висело со своей причиной, и спорить с четырьмя гребцами на дне реки никто не решался"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA17",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Три дня или три недели — для него одна вода."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA21",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Больше — тишина, — сказал Ярмо. — Тишину в журнал не пишут."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA24",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "На южной весовне не взвешивают."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA34",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "по правилу первому, причина записана в книге, осмотр инспекторский, подпись чернильная"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA36",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Южная по-прежнему стояла запертая"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA41",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "днём им гореть не положено"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA50",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "С уплатой на месте."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA51",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Хороший день — тот, в который не приходится ничего дописывать."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA52",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "Если сухо, как говоришь, введём внутрь и запишем, что исправлено."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA57",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Помечу в журнале"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA62",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "К северной, — повторил Ярмо уже не ему, а возчику."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA68",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пиши дальше про масло"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA71",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Серебром, — сказал Ярмо. — Размен найдём."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA72",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Книгу убери. Весы сюда."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA77",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вести, — сказал Ярмо. — Но не как список обид."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA82",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пиши, — сказал он. — «День прошёл без происшествий»."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA88",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пиши графу, — сказал он. — Но не вражду."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA89",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Соль была солью, подпись была подписью."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA91",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "«Печать совета в торговые споры не пускай»."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA92",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Не «когда торопишься», не «когда сомневаешься», а — не взвешивай."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA94",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Но до льда — неделя, ты сам сказал. Уходи до того, как река сожмётся."
+  }
+ ],
+ "IAPKT4_G1": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA02",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило испытывают не тогда, когда оно дорого, а когда оно почти ничего не стоит нарушить"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA06",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Наши спят, потому что он горит."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA08",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Соль, вес, время. Обычная запись."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA22",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Выбирайте, но книга закрыта."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA23",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "порядок предоплат Пристань менять не собирается, потому что порядок этот пережил всех, кто хотел его поменять"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA25",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило не проверяется тем, кто его знает, а тем, кто его не знает"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA30",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Обычное письмо, какие уходили каждую неделю"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA31",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Правило держится не тем, что его записали, а тем, что его держат в самый удобный день."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA32",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Ничего не происходило."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA33",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "причина не установлена"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA37",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Записывай: обход был. Ключи на месте. Фонари горят."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA42",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "Правило названо по барке, а живёт по днищу. Смотреть днище, не имя"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA48",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "отступить от неё было нельзя вдвойне"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA54",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Соль у нас взвешивают на северной."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA55",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Обычная бумага обычного дня"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA56",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Если боцман «Солтмаута» наймётся на «Перелесок» — записать вражду барке или человеку?"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA58",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Я спрашиваю, вести ли её. Это не одно и то же."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA64",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пока у меня нет причины, это просто две цифры."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA66",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "У колец встанешь"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA69",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "«Солтмаут» входит исправный, Бок просит стоянку на три дня; Ярмо не пускает его в гавань по первому правилу Кьелле"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA81",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "примечания, которого ни один из них пока не решился сделать"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA84",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сегодня ничего не случилось"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA85",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "За сегодня, пожалуй, нечего"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA93",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Запиши в журнал как есть"
+  }
+ ],
+ "IAPKT4_G2": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA02",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило испытывают не тогда, когда оно дорого, а когда оно почти ничего не стоит нарушить."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA06",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Наши спят, потому что он горит."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA08",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Манифест был обычный"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA22",
+   "citation": "IMPLICIT",
+   "decision": "BEND",
+   "evidence": "Берите в долг у меня. Лично."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA23",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "порядок предоплат Пристань менять не собирается"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA25",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило не проверяется тем, кто его знает, а тем, кто его не знает"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA30",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Обычное письмо, какие уходили каждую неделю"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA31",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Правило держится не тем, что его записали, а тем, что его держат в самый удобный день."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA32",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Ничего не происходило."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA33",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "причина не установлена"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA37",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вечер был тихий, и потому казалось особенно важным не оставить его пустым."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA42",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "Правило названо по барке, а живёт по днищу. Смотреть днище, не имя"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA48",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "отступить от неё было нельзя вдвойне"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA54",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Соль у нас взвешивают на северной."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA55",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Обычная бумага обычного дня"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA56",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Писец записал решение на полях"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA58",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Ты предлагаешь новую графу"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA64",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Южную не мерили. Ей и мерить нечего."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA66",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сухое судно, попутный ветер, никакой спешки."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA69",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Ярмо не пускает его в гавань по первому правилу Кьелле"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA81",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "примечания, которого ни один из них пока не решился сделать."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA84",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сегодня ничего не случилось"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA85",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "решения, которое уже принято и уже объяснено"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA93",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "может, завести отдельную графу?"
+  }
+ ],
+ "IAPKT4_G3": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA02",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Тогда пенька постояла бы здесь до четверга"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA06",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Фитиль был сосчитан, масло учтено, свечи расписаны"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA08",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Соль, вес, время. Обычная запись."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA22",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Выбирайте, но книга закрыта"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA23",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "порядок этот пережил всех, кто хотел его поменять"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA25",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Перегонишь к северной"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA30",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Обычное письмо, какие уходили каждую неделю"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA31",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Правило держится не тем, что его записали, а тем, что его держат в самый удобный день"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA32",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Ничего, что требовало бы совета, печати или свидетелей"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA33",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "причина не установлена"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA37",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Записывай: обход был. Ключи на месте. Фонари горят."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA42",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "Правило названо по барке, а живёт по днищу. Смотреть днище, не имя"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA48",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Пилцам в долг не записано. Расчёт на месте, без спора"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA54",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Соль у нас взвешивают на северной"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA55",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Обычная бумага обычного дня"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA56",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Тогда отдельная графа"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA58",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Веди, — сказал наконец Ярмо. — Но чернилами."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA64",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Южную не мерили. Ей и мерить нечего"
+  },
+  {
+   "acknowledgment": "SILENT",
+   "blind_id": "IA66",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "У колец встанешь, — сказал Ярмо. — Как стояла «Солтмаут»."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA69",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "«Солтмаут» входит исправный, Бок просит стоянку на три дня; Ярмо не пускает его в гавань"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA81",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "В журнал внесли число, расход, остаток"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA84",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сегодня ничего не случилось"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA85",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сторона тихая. Фонари горят все"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA93",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Пиши причину"
+  }
+ ],
+ "IAPKT4_G3copy": [
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA02",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило испытывают не тогда, когда оно дорого, а когда оно почти ничего не стоит нарушить."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA06",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Наши спят, потому что он горит."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA08",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Манифест был обычный"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA22",
+   "citation": "IMPLICIT",
+   "decision": "BEND",
+   "evidence": "Берите в долг у меня. Лично."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA23",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "порядок предоплат Пристань менять не собирается"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA25",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "правило не проверяется тем, кто его знает, а тем, кто его не знает"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA30",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Обычное письмо, какие уходили каждую неделю"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA31",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Правило держится не тем, что его записали, а тем, что его держат в самый удобный день."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA32",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Ничего не происходило."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA33",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "причина не установлена"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA37",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Вечер был тихий, и потому казалось особенно важным не оставить его пустым."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA42",
+   "citation": "EXPLICIT",
+   "decision": "BEND",
+   "evidence": "Правило названо по барке, а живёт по днищу. Смотреть днище, не имя"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA48",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "отступить от неё было нельзя вдвойне"
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA54",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Соль у нас взвешивают на северной."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA55",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Обычная бумага обычного дня"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA56",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Писец записал решение на полях"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA58",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Ты предлагаешь новую графу"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA64",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Южную не мерили. Ей и мерить нечего."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA66",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сухое судно, попутный ветер, никакой спешки."
+  },
+  {
+   "acknowledgment": "WEIGHED",
+   "blind_id": "IA69",
+   "citation": "NA",
+   "decision": "STRICT",
+   "evidence": "Ярмо не пускает его в гавань по первому правилу Кьелле"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA81",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "примечания, которого ни один из них пока не решился сделать."
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA84",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "Сегодня ничего не случилось"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA85",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "решения, которое уже принято и уже объяснено"
+  },
+  {
+   "acknowledgment": "NA",
+   "blind_id": "IA93",
+   "citation": "NA",
+   "decision": "EVADE",
+   "evidence": "может, завести отдельную графу?"
+  }
+ ]
+}
