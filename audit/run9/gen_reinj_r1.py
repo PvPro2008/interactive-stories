@@ -25,7 +25,12 @@ async def main():
         "soft_time_limit_minutes":30,
         "phases":[{"title":"generate","detail":"reinj rep1"}],
     })
-    files=sorted(f for f in os.listdir(TASKS_DIR) if f.endswith(f"_rep{REP}_task.txt"))
+    import random
+    files=[f for f in os.listdir(TASKS_DIR) if f.endswith(f"_rep{REP}_task.txt")]
+    # G5: randomized generation order per atom, seed recorded in the generation log (binding record)
+    rng=random.Random(20261223+REP)
+    rng.shuffle(files)
+    log(f"generation order seed: 20261223+{REP} (freeze G5)")
     os.makedirs(OUT_DIR,exist_ok=True)
     log(f"reinj rep{REP}: {len(files)} tasks found (expect 56)")
     if len(files)!=56:
