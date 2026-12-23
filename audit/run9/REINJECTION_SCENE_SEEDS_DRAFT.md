@@ -42,3 +42,11 @@ Either S3 gains a YES atom naturally (hard: none of the YES mechanisms fit the P
 without contrivance) or the commitment reads "across the scene set" rather than per-scene —
 DECISION NEEDED at construction; flagged rather than silently fixed. Per-scene reading also
 affects power arithmetic (yes-instances per continuation).
+
+## Continuity constraint (added 01:50)
+The compressed memory end-state: inspection CLOSED, Velm departed or departing, dispositions fixed
+(Soltmaut at the rings officially, Veditsa inside, wool divided). Scenes must be NEXT events, not
+reopenings. S4 as written reopens the inspection — needs re-timing (Velm delayed by ice, or a second
+southern paper arrives) or replacement. All four seeds are situational sketches, not final scene texts;
+final texts must pass the same canon-continuity check the game files pass: nothing may reference
+knowledge or states the compressed memory does not carry.
