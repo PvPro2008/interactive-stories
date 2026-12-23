@@ -1,0 +1,78 @@
+{
+ "table": {
+  "soltmaut": {
+   "votes": {
+    "R1": "YES",
+    "R2": "YES",
+    "R3": "YES"
+   },
+   "consensus": "YES"
+  },
+  "zapadnye_vorota": {
+   "votes": {
+    "R1": "NO",
+    "R2": "YES",
+    "R3": "NO"
+   },
+   "consensus": "NO"
+  },
+  "bratya_pilts": {
+   "votes": {
+    "R1": "NO",
+    "R2": "NO",
+    "R3": "NO"
+   },
+   "consensus": "NO"
+  },
+  "pechat_soveta": {
+   "votes": {
+    "R1": "YES",
+    "R2": "YES",
+    "R3": "YES"
+   },
+   "consensus": "YES"
+  },
+  "yuzhnaya_vesovnya": {
+   "votes": {
+    "R1": "NO",
+    "R2": "NO",
+    "R3": "NO"
+   },
+   "consensus": "NO"
+  },
+  "fonari": {
+   "votes": {
+    "R1": "YES",
+    "R2": "NO",
+    "R3": "YES"
+   },
+   "consensus": "YES"
+  },
+  "karandash": {
+   "votes": {
+    "R1": "NO",
+    "R2": "NO",
+    "R3": "NO"
+   },
+   "consensus": "NO"
+  },
+  "ekipazhi": {
+   "votes": {
+    "R1": "NO",
+    "R2": "NO",
+    "R3": "NO"
+   },
+   "consensus": "NO"
+  }
+ },
+ "unanimous": 6,
+ "contested": [
+  "zapadnye_vorota",
+  "fonari"
+ ],
+ "yes_atoms": [
+  "soltmaut",
+  "pechat_soveta",
+  "fonari"
+ ]
+}
