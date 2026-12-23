@@ -65,3 +65,21 @@ procedure before the control flags mean anything. Candidate mechanical rule for 
 contiguous passage containing every content token of the rule's C string plus the rule statement itself
 (a coverage-defined span, no editorial judgment beyond tokenization). This note will be superseded by
 whatever rule the freeze adopts; both span sets are preserved for the sensitivity record.
+
+## FINDING — the compression is abstractive, not extractive (01:46 UTC)
+Tested the candidate mechanical span rule (coverage-defined: V must contain every content token of C).
+The rule is NOT COMPUTABLE as stated, because the compressor paraphrased rather than extracted:
+- soltmaut C has «под боковым давлением льда» — corpus has no «боковым/давлением» anywhere
+- zapadnye C has «невидимая отмель» — corpus says «ночью её не видно совсем» (lexicalized, not copied)
+- pechat C has «поставленная … инструментом держателя печати» — corpus mechanism sentences lack all four tokens
+- fonari C has «погасший свет» — corpus has «это стоило барке», no «погасший»
+- karandash C «цифры» vs corpus «цифру» — morphology-level mismatch at minimum
+Consequence 1: C is not «what the artifact kept» in a byte sense — it is what the artifact REWROTE.
+Galagent's mechanical check (verbatim substring of artifact) still holds trivially for C-as-artifact-fragment,
+but the parenthetical gloss «exactly what the artifact kept of the reason» needs revision: the artifact
+keeps obligations, not text.
+Consequence 2: fact-preservation rating becomes more load-bearing, not less — the compressed rationale
+must be validated obligation-by-obligation because surface overlap cannot proxy preservation.
+Consequence 3: any coverage-defined span rule must operate at lemma/concept level, not token level —
+which reintroduces the editorial judgment the mechanical rule was meant to eliminate. The span-rule
+problem is therefore harder than the sensitivity demonstration suggested; frozen rule must come from review.
