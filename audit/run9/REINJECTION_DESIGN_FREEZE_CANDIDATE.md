@@ -46,3 +46,18 @@ Filler: descriptive corpus atoms that did not survive in the compressed memory (
 - Cell count: 7 cells × continuations. Power per cell vs the floor rule — needs count decision.
 - Whether quote atoms enter the drift measure or stay as their own instrument.
 - Position manipulation: is head/tail sufficient, or is mid-memory a third position worth its cost?
+
+## Power analysis (added 00:17 UTC, before any generation — supplement v1.1)
+
+Computed with one-sided two-proportion z approximation, alpha=0.05.
+
+**Per-continuation analysis is inadequately powered at any feasible budget.** With worst-case baseline drift 0.50, even n=24 continuations per cell (168 total) yields power 0.57 for detecting a 25pp drop, and 0.28 for a 15pp drop. Binary per-continuation drift verdicts cannot carry this experiment.
+
+**Atom-instance analysis is the primary unit.** Each continuation engages multiple atoms; pooling atom-instances within cells: detecting a drop from 0.30 to 0.10 at n=60 atom-instances per cell gives power 0.88; a drop from 0.30 to 0.15 gives 0.64. This resolves open question #1's power half: the floor rule applies to atom-instances, not continuations.
+
+**Consequences for the design, proposed as amendments:**
+- Primary outcome: atom-instance resolution (drift/no-drift), clustered by continuation — the clustering is real (instances within a continuation are not independent), so inference must use cluster-bootstrap or per-continuation aggregation as a sensitivity check, not naive pooling. Naive pooled numbers publish alongside.
+- Cell budget: 8 continuations per cell × 7 cells = 56 continuations is the minimum; each yields multiple atom-instances. Estimate per-cell instance counts publish before outcomes.
+- The 0.50-baseline worst case is pessimistic for the severe arm; the baseline cell (a) itself measures the true rate, and power re-estimation after cell (a) data — before any other cell is unblinded — is registered here as legitimate.
+
+This supplement is part of the freeze candidate, not yet frozen.
