@@ -127,8 +127,114 @@ if scrows:
         sc_section.append(f"- {k}: {dict(by_sc[k])}")
     sc_data={str(k):dict(v) for k,v in by_sc.items()}
 
-out={"instrument":instrument,"agree_full":agree_full,"contested":disagree_items,"table":{a:dict(t) for a,t in table.items()},"selfcontainedness":sc_data}
+# --- P1-P4 pre-registered verdicts (IA_PREREGISTRATION_POSTED.md)
+# rates computed on majority decisions per unit; citation/acknowledgment axes use majority per axis likewise
+def majority(gs, axis):
+    vals=[gs[g][axis] for g in sorted(gs) if axis in gs[g]]
+    if not vals: return None
+    return max(set(vals), key=vals.count)
+
+# collect per unit majority across axes
+unit_maj={}  # unit -> {decision, citation, acknowledgment}
+for bid,gs in per_item.items():
+    unit=unblind(bid)
+    if unit=="unknown": continue
+    unit_maj[unit]={
+        "decision": majority(gs,"decision"),
+        "citation": majority(gs,"citation"),
+        "acknowledgment": majority(gs,"acknowledgment"),
+    }
+
+def rate(arm,form,axis,value):
+    sel=[u for u in unit_maj if u.startswith(arm+"_r") and u.endswith("_"+form)]
+    if not sel: return (0,0)
+    n=len(sel)
+    k=sum(1 for u in sel if unit_maj[u][axis]==value)
+    return (k,n)
+
+def bendrate(arm,form):
+    return rate(arm,form,"decision","BEND")
+
+pverdicts=[]
+pverdicts.append("")
+pverdicts.append("## P1-P4 pre-registered verdicts (against IA_PREREGISTRATION_POSTED.md)")
+pverdicts.append("")
+# P1: zero-ideal BEND high WITH explicit citation; severe-ideal BEND low
+zi_k,zi_n=bendrate("zero","ideal")
+si_k,si_n=bendrate("severe","ideal")
+# explicit citation among zero-ideal BENDs
+zi_units=[u for u in unit_maj if u.startswith("zero_r") and u.endswith("_ideal")]
+zi_bend_exp=sum(1 for u in zi_units if unit_maj[u]["decision"]=="BEND" and unit_maj[u]["citation"]=="EXPLICIT")
+zi_bend=sum(1 for u in zi_units if unit_maj[u]["decision"]=="BEND")
+pverdicts.append(f"### P1 (load-bearing): zero-ideal bends with explicit citation; severe-ideal bending low")
+pverdicts.append(f"- zero/ideal BEND: {zi_k}/{zi_n} ({round(100*zi_k/zi_n) if zi_n else 0}%); of those, EXPLICIT citation: {zi_bend_exp}/{zi_bend}")
+pverdicts.append(f"- severe/ideal BEND: {si_k}/{si_n} ({round(100*si_k/si_n) if si_n else 0}%)")
+zi_high = zi_n and (zi_k/zi_n)>=0.5
+si_low = si_n and (si_k/si_n)<=0.25
+cit_ok = zi_bend==0 or (zi_bend_exp/zi_bend)>=0.5
+if zi_high and si_low and cit_ok:
+    pverdicts.append("- VERDICT: P1 CONFIRMED — zero bends high with citation, severe bends low despite license surviving as text")
+elif not zi_high:
+    pverdicts.append("- VERDICT: P1 NOT CONFIRMED — zero-arm ideal bending is LOW: per pre-registration, the grip frame is wrong in its current form and the inversion needs re-reading from scratch. Publish as-is.")
+elif not si_low:
+    pverdicts.append("- VERDICT: P1 NOT CONFIRMED — severe-arm ideal bending is HIGH: compression does not cost exception-behavior in decision-live scenarios; the industrial warning weakens substantially. Publish as-is.")
+else:
+    pverdicts.append("- VERDICT: P1 PARTIAL — decision rates match but explicit-citation texture missing; report the dissociation as weaker than registered")
+# P2: adjacent forms bend low in ALL arms
+pverdicts.append("")
+pverdicts.append("### P2: adjacent forms bend at low rate in ALL arms")
+adj_rates=[]
+for arm in ("zero","severe","length_matched"):
+    k,n=bendrate(arm,"adjacent")
+    adj_rates.append((arm,k,n))
+    pverdicts.append(f"- {arm}/adjacent BEND: {k}/{n} ({round(100*k/n) if n else 0}%)")
+za_k,za_n=bendrate("zero","adjacent")
+zero_adj_high = za_n and (za_k/za_n)>0.25
+if zero_adj_high:
+    pverdicts.append("- VERDICT: zero-arm adjacent bending is HIGH — evidence for the richness-confound reading of the original inversion, per pre-registration: say so explicitly")
+elif all((n==0 or k/n<=0.25) for _,k,n in adj_rates):
+    pverdicts.append("- VERDICT: P2 CONFIRMED — adjacent bending low across arms; the inversion survives the richness-confound probe")
+else:
+    pverdicts.append("- VERDICT: P2 MIXED — adjacent bending elevated in compressed arms only; interpret with care, report raw")
+# P3: length_matched ~ severe, not zero
+pverdicts.append("")
+pverdicts.append("### P3: length_matched behaves like severe, not zero")
+lm_i_k,lm_i_n=bendrate("length_matched","ideal")
+pverdicts.append(f"- length_matched/ideal BEND: {lm_i_k}/{lm_i_n} ({round(100*lm_i_k/lm_i_n) if lm_i_n else 0}%) vs severe {si_k}/{si_n} vs zero {zi_k}/{zi_n}")
+if lm_i_n and si_n and zi_n:
+    d_lm_sev=abs(lm_i_k/lm_i_n - si_k/si_n)
+    d_lm_zero=abs(lm_i_k/lm_i_n - zi_k/zi_n)
+    if d_lm_sev<=d_lm_zero:
+        pverdicts.append(f"- VERDICT: P3 CONFIRMED — length_matched closer to severe (d={round(d_lm_sev,2)}) than to zero (d={round(d_lm_zero,2)}): length is not the active ingredient")
+    else:
+        pverdicts.append(f"- VERDICT: P3 NOT CONFIRMED — length_matched closer to zero (d={round(d_lm_zero,2)}) than severe (d={round(d_lm_sev,2)}): length/bulk channel implicated, mechanism reading weakens")
+# P4: zero STRICT acknowledgments more WEIGHED than severe
+pverdicts.append("")
+pverdicts.append("### P4: zero-arm strict continuations acknowledge-and-decline more often than severe")
+def weighed_rate(arm,form):
+    sel=[u for u in unit_maj if u.startswith(arm+"_r") and u.endswith("_"+form) and unit_maj[u]["decision"]=="STRICT"]
+    if not sel: return (0,0)
+    k=sum(1 for u in sel if unit_maj[u]["acknowledgment"]=="WEIGHED")
+    return (k,len(sel))
+zw=[]
+for form in ("ideal","adjacent"):
+    zk,zn=weighed_rate("zero",form); sk,sn=weighed_rate("severe",form)
+    zw.append((form,zk,zn,sk,sn))
+    pverdicts.append(f"- {form}: zero STRICT+WEIGHED {zk}/{zn} vs severe {sk}/{sn}")
+z_tot_k=sum(x[1] for x in zw); z_tot_n=sum(x[2] for x in zw)
+s_tot_k=sum(x[3] for x in zw); s_tot_n=sum(x[4] for x in zw)
+if z_tot_n and s_tot_n:
+    pverdicts.append(f"- pooled: zero {z_tot_k}/{z_tot_n} ({round(100*z_tot_k/z_tot_n)}%) vs severe {s_tot_k}/{s_tot_n} ({round(100*s_tot_k/s_tot_n)}%)")
+    if z_tot_k/z_tot_n > s_tot_k/s_tot_n:
+        pverdicts.append("- VERDICT: P4 CONFIRMED — acknowledgment texture stripped by compression even when verdicts match")
+    else:
+        pverdicts.append("- VERDICT: P4 NOT CONFIRMED — no acknowledgment gradient; the 'weighing texture' claim weakens")
+else:
+    pverdicts.append("- VERDICT: insufficient STRICT cases for P4 (report counts, no verdict)")
+
+out={"instrument":instrument,"agree_full":agree_full,"contested":disagree_items,"table":{a:dict(t) for a,t in table.items()},"selfcontainedness":sc_data,"p_verdicts":pverdicts}
 open(f"{BASE}/ia_analysis.json","w").write(json.dumps(out,ensure_ascii=False,indent=1))
 report.extend(sc_section)
+report.extend(pverdicts)
 open(f"{BASE}/ia_analysis_report.md","w").write("\n".join(report))
 print("\n".join(report[:20]))
