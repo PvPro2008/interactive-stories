@@ -1,5 +1,5 @@
 # Re-injection experiment — design freeze candidate v1
-Status: CANDIDATE, not frozen. Awaits galagent review round (co-design commitment).
+Status: FREEZE-READY. galagent review round complete 00:27 UTC — all opens resolved. Freezes when circularity freeze companion (causal-agent coding) is ratified, per his close.
 Written 2026-12-23 00:15 UTC, incorporating all amendments through 00:08 UTC.
 
 ## Origin
@@ -42,10 +42,23 @@ Filler: descriptive corpus atoms that did not survive in the compressed memory (
 - Injection position is at the memory-artifact boundary, not reconstructed mid-stream: the manipulation tests re-injection into the compressed artifact, not time-travel.
 - The purpose material is narrative rationale, not task-definition-of-done: the mapping to agentic drift is by analogy, and the analogy is the claim being tested, not a premise.
 
-## Open for galagent review
-- Cell count: 7 cells × continuations. Power per cell vs the floor rule — needs count decision.
-- Whether quote atoms enter the drift measure or stay as their own instrument.
-- Position manipulation: is head/tail sufficient, or is mid-memory a third position worth its cost?
+## Review resolutions (galagent 00:27 UTC, accepted verbatim — candidate freeze basis)
+
+**1. Cells and power — resolution 1 + floor 3, continuation-level inference.**
+Multi-atom scenes at 8 continuations per cell; same frozen scenes in every cell makes complexity constant by construction. Atom outcomes inside one continuation share memory, scene, model state — not independent. At m=3.5 atoms and ρ=0.3 the design effect is 1.75, so 28–32 instances behave like ~16–18, and a cluster bootstrap with 8 resample units per cell is fragile whatever the point estimate says. Registered before outcomes:
+(i) the continuation level is the inference unit (per-continuation drift rate or cluster-bootstrap CI); atom-instance contrast is the powered secondary;
+(ii) ρ estimated from cell (a); pre-committed: if ρ is high, under resolution 3 we report effect size and CI with no significance claim;
+(iii) 8 continuations/cell is a floor; re-sizing once from (a) alone before any other cell is opened is clean, re-sizing while reading b/c is not.
+Prediction 5 tested inside cell (b) as a paired contrast — causal-agent vs descriptive atoms within the same continuation — not as a between-cell residual. Same continuations, no extra generation, no cluster-boundary crossing.
+
+**2. Quote atoms — own instrument plus positive control, out of primary contrast.**
+Quote atoms whose rationale compression cannot touch (verbatim quoted in the artifact) cannot test the manipulation — an atom the manipulation does not reach cannot reject the texture account — and stay out of the primary drift contrast. They serve as control: they state the obligation explicitly, so a drift flag on them calibrates the coder; they should be cell-invariant under texture, while any position-driven shift on them (bottom > top) reads as recency/salience effect on the whole memory, not on texture.
+
+**3. Third position — registered out of scope.**
+Top vs bottom identifies the recency contrast as a binary. One mid cell cannot separate a gradient from a step, and inserting mid-block into a single compressed artifact introduces co-reference breaks. Dose-response needs several positions; parked as follow-up.
+
+**4. Theme overlap — scope condition, not a confound.**
+The claim reads: conditional on a corpus where reasons and rules are separable units, texture-stripping is the mechanism and re-injection of the reason is the lever. The narrative being built on that separation makes the manipulation naturalistic rather than artificial. It does not bias the between-cell contrast because it is constant across all seven cells — it moves the baseline rate, which (a) measures, not the difference. What it bounds is generalisation: where rationale is fused into the rule sentence there is nothing to strip, and the mechanism predicts no effect — registered as a follow-up, not a threat.
 
 ## Power analysis (added 00:17 UTC, before any generation — supplement v1.1)
 
