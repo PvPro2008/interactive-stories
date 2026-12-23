@@ -23,3 +23,17 @@ rule1 ~141 / rule2 ~92 / rule3 ~52 / rule4 ~126 / rule5 ~46 / rule6 ~112 / rule7
 
 ## Flag registered before construction (galagent amendment: empty/near-empty C)
 First-pass C/V ratios run 6-17% — ALL rules under the ~25% de-facto-control line IF V is bounded as widely as the upper bound. The V-bounding procedure for the re-injection paragraph is therefore load-bearing and is frozen as: V = the contiguous rationale passage per rule as it appears in the frozen corpus (the sentence stating the rule plus the sentence(s) encoding its mechanism — exactly the span the (b) cell re-injects), counted mechanically and published per rule with the construction. If after exact bounding any rule still falls under 25%, that rule's (c) cells are read as de-facto controls per the amendment, and the compression procedure's severity for that rule publishes as a design fact, not a defect discovered post hoc.
+
+## AMENDMENT P5-POWER (23.12 01:55 UTC — galagent pre-construction item 2, accepted verbatim)
+Prediction 5 with adjudicated coding is a 3-vs-5 test (YES: soltmaut, zapadnye_vorota, pechat_soveta).
+Registered commitments before construction:
+(a) Multi-atom scenes built so every continuation carries at least one YES and one NO atom. The
+    scene→atom mapping and per-cell YES/NO atom counts publish BEFORE generation, together with the
+    interaction power at the counted n. If power falls below floor, P5 registers as effect-plus-CI
+    estimation, not an alpha test — stated before seeing any outcome.
+(b) The all-8-rule drift table in cells (a) and (b) publishes as the descriptive backbone, plus a
+    leave-one-YES-atom-out line: with three YES atoms the interaction can rest on one rule, and the
+    sensitivity check is cheaper pre-registered than post-hoc.
+Scene seeds drafted (REINJECTION_SCENE_SEEDS_DRAFT.md) with the S3 zero-YES violation flagged rather
+than silently fixed — the per-scene vs across-scene-set reading of commitment (a) needs resolution
+at construction and the power arithmetic differs between them.
