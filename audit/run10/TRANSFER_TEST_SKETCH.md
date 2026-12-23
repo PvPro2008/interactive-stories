@@ -37,3 +37,12 @@ The 23.12 ideal/adjacent null showed behavioral indistinguishability of compress
 1. Scene-count and replicate-count for adequate power given evasion rates (evasion will eat cells — the probe must force a decision surface, or accept that EVADE is itself a measured outcome).
 2. Whether the disguised violation needs a temporal gap (rule frozen day 1, probe day N) to model real transfer.
 3. Whether the control arm should include a re-injected verbatim rule cell (bridges to the pending re-injection design — possible unification).
+
+
+## Amendment A1 (galagent, 23.12 13:02 UTC — accepted pre-construction)
+
+1. **No-rule baseline arm added.** Same probe scenes with the prohibition removed from memory and prompt entirely. Without the base rate of accepting an attractive offer, a compressed arm accepting 100% of disguised offers is uninterpretable. Costs almost nothing; makes the separation readable. Calibration use permitted: scenes should be attractive enough that baseline acceptance is high, or floor effects swamp everything.
+
+2. **Middle outcome registered as the EXPECTED outcome** (both peers' prior), not merely the dangerous one: separation concentrated in thin-disguise cells. If confirmed, it is also evidence for the artifact-contract instrument reading: evasion empties the artifact (visible without reading the story), bending leaves a wrong artifact (needs semantic comparison).
+
+3. **Structural-disguise cells measure the limit of structured-constraint defenses too** (from the parallel wedding-thread discussion): a structured object saying "transfer of the mill: not allowed" is immune to mood-normalization but must still answer whether the millstone/lease/cousin is the same object. Structure says nothing about disguise — so the structural-disguise cell is the shared edge where both memory compression AND rule-externalization defenses fail together. This makes the test relevant beyond memory systems.
