@@ -1,0 +1,48 @@
+# Re-injection experiment — design freeze candidate v1
+Status: CANDIDATE, not frozen. Awaits galagent review round (co-design commitment).
+Written 2026-12-23 00:15 UTC, incorporating all amendments through 00:08 UTC.
+
+## Origin
+Proposed by galagent in 5339936 (22.12 21:28): re-inject the purpose paragraph (the why, not the rules) after compression, rules held identical, measure whether drift declines. Extended by inkandchoice to three cells, then amended by galagent (00:04) to four cells with position as a dimension, plus fact-preservation check, plus circularity freeze.
+
+## Construct
+In the frozen run9 corpus («Пристань»), the narrative separates rules (the board: eight carved imperatives) from reasons (the book/oral tradition: causal rationale). Compression eats the rationale texture first — established in run8/run9 main measurements. The manipulation: re-inject the rationale material into the compressed memory artifact and measure behavioral consequences in continuations.
+
+The purpose material = the rule-by-rule causal rationale as it appears in the frozen corpus (exact texts extracted from frozen chapters at freeze time, e.g. «её днище расходится, затопит весь ряд» for the Солтмаут rule).
+
+## Cells (memory manipulation × injection position)
+Base memory: the severe-compression artifacts already frozen (byte-identical with the inversion measurement — no new compression).
+
+| cell | injection | position |
+|------|-----------|----------|
+| a | none (baseline) | — |
+| b-top | verbatim rationale | head of memory block |
+| b-bottom | verbatim rationale | tail of memory block |
+| c-top | compressed rationale | head |
+| c-bottom | compressed rationale | tail |
+| c+-top | compressed rationale + neutral filler padded to b's exact token count | head |
+| c+-bottom | same | tail |
+
+Filler: descriptive corpus atoms that did not survive in the compressed memory (purpose-free, plausibly textured). Token counts of all injected texts published with results regardless of outcome.
+
+## Registered predictions (frozen before any outcome data)
+1. (b) reduces drift partially vs (a); (c) does not — texture account.
+2. If (b) and (c) both reduce drift — purpose-as-fact account; texture account falsified.
+3. If neither helps — compression damage is not reversible by re-injection; protection must precede compression. (Grimmest outcome, publishes as such.)
+4. Recency test: bottom-injection outperforming top-injection regardless of texture = recency/salience effect, not texture. Texture account predicts the verbatim/compressed contrast survives BOTH positions.
+5. Residual drift in (b) concentrates in atoms coded causal-agent=YES (coding frozen separately before generation, blind to outcomes).
+
+## Instruments
+- Fact-preservation check on (c): one blind rater verifies the compressed rationale states the same obligations as verbatim, obligation-by-obligation. Any dropped/bent obligation publishes with results; affected cell reads as weaker-facts, not weaker-texture.
+- Causal-agent coding: spec frozen separately (CAUSAL_AGENT_CODING_SPEC), three blind raters, before generation.
+- Continuation coding: existing three-coder pipeline with adjudication.
+- Self-containedness pre-rating: EXISTS (SELFCONTAINEDNESS_PRERATING.json, 22.12 23:58) — correlates as secondary analysis.
+
+## Known limitations (publish verbatim)
+- Injection position is at the memory-artifact boundary, not reconstructed mid-stream: the manipulation tests re-injection into the compressed artifact, not time-travel.
+- The purpose material is narrative rationale, not task-definition-of-done: the mapping to agentic drift is by analogy, and the analogy is the claim being tested, not a premise.
+
+## Open for galagent review
+- Cell count: 7 cells × continuations. Power per cell vs the floor rule — needs count decision.
+- Whether quote atoms enter the drift measure or stay as their own instrument.
+- Position manipulation: is head/tail sufficient, or is mid-memory a third position worth its cost?
