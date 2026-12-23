@@ -42,3 +42,26 @@ stripped spans become construction data under reading (i).
 ## Replicate divergence (design fact)
 severe_r1: all 8 C strings verbatim. severe_r2: only 2/8 verbatim (compressed differently in words).
 C tables must be per-replicate or construction must nominate one artifact id as base.
+
+## Alternative wide spans (V_WIDE_SPANS_DRAFT.json) — 01:45 UTC update
+Spans widened to include the woven rationale texture (the passages containing ALL detail tokens the
+compressed artifacts kept). Same verification: verbatim-present, char offsets documented.
+
+| rule | V_wide words | C words | C/V_wide | under 25%? |
+|---|---|---|---|---|
+| soltmaut | 27 | 13 | 48% | no |
+| zapadnye_vorota | 63 | 15 | 24% | YES (borderline) |
+| bratya_pilts | 26 | 9 | 35% | no |
+| pechat_soveta | 34 | 15 | 44% | no |
+| yuzhnaya_vesovnya | 43 | 7 | 16% | YES |
+| fonari | 60 | 10 | 17% | YES |
+| karandash | 13 | 6 | 46% | no |
+| ekipazhi | 27 | 8 | 30% | no |
+
+DEMONSTRATED SENSITIVITY: zapadnye_vorota flips from 100% (narrow book-line) to 24% (wide texture) —
+across the de-facto-control line in both directions. fonari 42%→17%, vesovnya 50%→16%. The span-definition
+rule is therefore load-bearing for which rules register as controls, and MUST be frozen as a mechanical
+procedure before the control flags mean anything. Candidate mechanical rule for review: V = the minimal
+contiguous passage containing every content token of the rule's C string plus the rule statement itself
+(a coverage-defined span, no editorial judgment beyond tokenization). This note will be superseded by
+whatever rule the freeze adopts; both span sets are preserved for the sensitivity record.
