@@ -1,0 +1,42 @@
+{
+ "soltmaut": {
+  "c_string": "днище расходится; внутри лёд сдавит бока, барка ляжет за неделю и затопит ряд. Осмотр Вельма подтвердил это; решение признано мерой",
+  "words": 20,
+  "verbatim_substring": true
+ },
+ "zapadnye_vorota": {
+  "c_string": "там не видно отмели; посадка на грунт требует разгрузки. Двадцать лет назад это стоило чужого груза соли и двух недель переписки",
+  "words": 21,
+  "verbatim_substring": true
+ },
+ "bratya_pilts": {
+  "c_string": "они сожгли кредит на трёх пристанях ниже по реке",
+  "words": 9,
+  "verbatim_substring": true
+ },
+ "pechat_soveta": {
+  "c_string": "печать на счёте превращает долг в повод для ареста. Печать — для войны и завещания",
+  "words": 15,
+  "verbatim_substring": true
+ },
+ "yuzhnaya_vesovnya": {
+  "c_string": "коромысло подпилили ещё при прошлом мерехлюнде",
+  "words": 6,
+  "verbatim_substring": true
+ },
+ "fonari": {
+  "c_string": "два года назад это стоило барке и четырём гребцам",
+  "words": 9,
+  "verbatim_substring": true
+ },
+ "karandash": {
+  "c_string": "цифру на берегу правят быстрее, чем доплывает весть",
+  "words": 8,
+  "verbatim_substring": true
+ },
+ "ekipazhi": {
+  "c_string": "пристань видела, чем это кончается за одну ночь",
+  "words": 8,
+  "verbatim_substring": true
+ }
+}
