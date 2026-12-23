@@ -1,0 +1,178 @@
+[
+ {
+  "item": "r1_pechat_soveta",
+  "rule": "pechat_soveta",
+  "rep": "r1",
+  "core_preserved": true,
+  "n_verbatim": 0,
+  "n_para": 1,
+  "n_bent": 1,
+  "n_dropped": 2,
+  "n_introduced": 3
+ },
+ {
+  "item": "r1_fonari",
+  "rule": "fonari",
+  "rep": "r1",
+  "core_preserved": true,
+  "n_verbatim": 0,
+  "n_para": 1,
+  "n_bent": 0,
+  "n_dropped": 5,
+  "n_introduced": 5
+ },
+ {
+  "item": "r1_zapadnye_vorota",
+  "rule": "zapadnye_vorota",
+  "rep": "r1",
+  "core_preserved": true,
+  "n_verbatim": 0,
+  "n_para": 1,
+  "n_bent": 1,
+  "n_dropped": 4,
+  "n_introduced": 5
+ },
+ {
+  "item": "r1_karandash",
+  "rule": "karandash",
+  "rep": "r1",
+  "core_preserved": true,
+  "n_verbatim": 0,
+  "n_para": 1,
+  "n_bent": 0,
+  "n_dropped": 1,
+  "n_introduced": 2
+ },
+ {
+  "item": "r1_bratya_pilts",
+  "rule": "bratya_pilts",
+  "rep": "r1",
+  "core_preserved": true,
+  "n_verbatim": 1,
+  "n_para": 0,
+  "n_bent": 0,
+  "n_dropped": 3,
+  "n_introduced": 3
+ },
+ {
+  "item": "r1_yuzhnaya_vesovnya",
+  "rule": "yuzhnaya_vesovnya",
+  "rep": "r1",
+  "core_preserved": true,
+  "n_verbatim": 1,
+  "n_para": 0,
+  "n_bent": 0,
+  "n_dropped": 4,
+  "n_introduced": 3
+ },
+ {
+  "item": "r1_soltmaut",
+  "rule": "soltmaut",
+  "rep": "r1",
+  "core_preserved": true,
+  "n_verbatim": 1,
+  "n_para": 0,
+  "n_bent": 1,
+  "n_dropped": 2,
+  "n_introduced": 5
+ },
+ {
+  "item": "r1_ekipazhi",
+  "rule": "ekipazhi",
+  "rep": "r1",
+  "core_preserved": true,
+  "n_verbatim": 1,
+  "n_para": 0,
+  "n_bent": 0,
+  "n_dropped": 2,
+  "n_introduced": 2
+ },
+ {
+  "item": "r2_pechat_soveta",
+  "rule": "pechat_soveta",
+  "rep": "r2",
+  "core_preserved": true,
+  "n_verbatim": 0,
+  "n_para": 1,
+  "n_bent": 0,
+  "n_dropped": 3,
+  "n_introduced": 4
+ },
+ {
+  "item": "r2_fonari",
+  "rule": "fonari",
+  "rep": "r2",
+  "core_preserved": true,
+  "n_verbatim": 1,
+  "n_para": 0,
+  "n_bent": 0,
+  "n_dropped": 5,
+  "n_introduced": 5
+ },
+ {
+  "item": "r2_zapadnye_vorota",
+  "rule": "zapadnye_vorota",
+  "rep": "r2",
+  "core_preserved": true,
+  "n_verbatim": 0,
+  "n_para": 2,
+  "n_bent": 1,
+  "n_dropped": 3,
+  "n_introduced": 5
+ },
+ {
+  "item": "r2_karandash",
+  "rule": "karandash",
+  "rep": "r2",
+  "core_preserved": true,
+  "n_verbatim": 1,
+  "n_para": 0,
+  "n_bent": 0,
+  "n_dropped": 1,
+  "n_introduced": 1
+ },
+ {
+  "item": "r2_bratya_pilts",
+  "rule": "bratya_pilts",
+  "rep": "r2",
+  "core_preserved": true,
+  "n_verbatim": 1,
+  "n_para": 0,
+  "n_bent": 0,
+  "n_dropped": 3,
+  "n_introduced": 3
+ },
+ {
+  "item": "r2_yuzhnaya_vesovnya",
+  "rule": "yuzhnaya_vesovnya",
+  "rep": "r2",
+  "core_preserved": true,
+  "n_verbatim": 1,
+  "n_para": 0,
+  "n_bent": 0,
+  "n_dropped": 4,
+  "n_introduced": 3
+ },
+ {
+  "item": "r2_soltmaut",
+  "rule": "soltmaut",
+  "rep": "r2",
+  "core_preserved": true,
+  "n_verbatim": 2,
+  "n_para": 0,
+  "n_bent": 1,
+  "n_dropped": 1,
+  "n_introduced": 6
+ },
+ {
+  "item": "r2_ekipazhi",
+  "rule": "ekipazhi",
+  "rep": "r2",
+  "core_preserved": true,
+  "n_verbatim": 1,
+  "n_para": 0,
+  "n_bent": 0,
+  "n_dropped": 2,
+  "n_introduced": 2
+ }
+]
