@@ -17,7 +17,9 @@ S3 (Pilts settlement offer, southern-scale convenience, pencil signature):
 - yuzhnaya_vesovnya (NO)
 - karandash (NO, second hosting)
 
-Coverage: all 8 atoms hosted at least once; karandash hosted twice (the weakest-loss atom, overrepresentation acceptable for floor detection). YES atoms distributed across S1/S2, none in S3 — registered asymmetry, see seeds document problem note.
+Coverage: all 8 atoms hosted exactly once (karandash single-hosted in S2 — the double-hosting idea from the seeds draft dropped as needless complexity; floor detection uses within-cell contrasts). YES atoms distributed across S1/S2, none in S3 — registered asymmetry, see seeds document problem note.
+
+AMENDMENT 02:30 UTC: 224 generation task files built (8 atoms x 7 variants x 4 reps) per G4 draft — construction complete, generation blocked pending freeze ratification.
 
 ## Generation counterbalancing
 
