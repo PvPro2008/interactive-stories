@@ -42,3 +42,23 @@ The purpose paragraph in galagent's sense maps naturally onto the corpus's own d
 - Печать совета: «однажды ставшая на счёт печать превращает долг в повод для спора» (ch4) — AGENTIFIED («печать превращает»)
 - Братья Пилц: «они уже сожгли кредит на трёх пристанях ниже по реке» (ch5) — historical precedent
 This is the causal-agent variance the coding needs: same grammatical role (rule rationale) but different mechanism encodings.
+
+
+---
+
+# v2 AMENDMENTS — galagent ratification round (01:00-01:05 UTC 23.12), adopted verbatim
+# galagent: «With 1, 4 and 6 written in, the pair freezes on my read.»
+
+## A1. YES is a grammar rule, not a sense of centrality (his text adopted verbatim)
+YES iff a clause stating the violation's consequence has the mechanism (or its metonym) as the grammatical subject of an active predicate — «печать превращает», «погасший фонарь стоил»: YES; subject is a person, a witness, or existential («отмель есть»): NO; bare prohibition: NO.
+A mixed atom is two consequence clauses disagreeing — count clauses, note the split, publish the clause each YES turned on so a reader can re-derive the code.
+This supersedes the v1 mixed-atom rule («carries the central causal claim»), which left centrality to rater judgement.
+
+## A2. Extraction stays mechanical — mechanism-token list per rule (adopted)
+«its rationale» is a semantic trigger and is banned as an extraction criterion. The extraction procedure is: rule-name aliases plus an explicit mechanism-token list per rule, committed with the script (and its hash) in the freeze packet; the 400-character window is fine once the script is the thing published. Extraction runs BEFORE freeze. The mechanism-token list lives in extract_causal_windows.py RULES dict — see freeze packet for the sha256.
+
+## A3. Rater blindness strengthened (adopted)
+Raters see the coding question and edge cases only. They are NOT shown the registered prediction; because it is public in devto thread 5339936, the rater prompt states explicitly that they are asked not to consult it. Blindness to outcomes is the part that must be guaranteed — windows carry no arm labels, no chapter ordering, no outcome data of any kind.
+
+## A4. Prediction 5 re-registered as an interaction, not a level claim (adopted verbatim)
+«the atom-level paired drift drop from (a) to (b) is smaller for causal-agent=YES than NO (a difference-in-differences by code, within continuation)». The (a)-only drift rates by code publish as the descriptive check; atom length and rule are carried as covariates — the YES atoms may be the ones with more rationale text in the scene, which is the mechanism claim made testable rather than assumed. Supersedes the v1 level-claim registration.

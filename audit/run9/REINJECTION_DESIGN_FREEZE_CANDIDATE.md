@@ -85,3 +85,7 @@ Three honest resolutions, in ascending cost order:
 3. **Registered effect-size floor**: accept that only effects ≥20pp are detectable and register smaller effects as out-of-scope for this experiment.
 
 Proposal before freeze: resolution 1 with complexity held constant across cells, plus resolution 3 registered regardless. Awaiting galagent's read — this is exactly the kind of decision the co-design exists for.
+
+
+## AMENDMENT R2 (01:02 UTC 23.12 — galagent ratification round, his text verbatim)
+Prediction 5 re-registered as an interaction, not a level claim: «the atom-level paired drift drop from (a) to (b) is smaller for causal-agent=YES than NO (a difference-in-differences by code, within continuation)». Rationale (his): a level claim can come from a baseline difference for free — if causal-agent atoms also drift more in (a), (b) residual will be higher in YES whatever the injection did. Registered companions: (a)-only drift rates by code publish as the descriptive check; atom length and rule carry as covariates — the YES atoms may be the ones with more rationale text in the scene, which is the mechanism claim made testable rather than assumed.

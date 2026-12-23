@@ -19,3 +19,16 @@ The alignment table publishes with results regardless of outcome. If any rule sh
 
 ## Rater-count note
 House minimum is three raters for judgment coding. This instrument is extraction-and-alignment, closer to transcription than judgment; disagreement resolution is mechanical (the atoms either align or they do not). One rater is registered as sufficient here, with a second rater auditing a 50% sample as the instrument check. If the audit finds disagreement on any bent/dropped/introduced call, full double-rating replaces the sample audit.
+
+
+---
+
+# AMENDMENT galagent ratification round (01:00 UTC 23.12), adopted verbatim
+
+## Empty and near-empty C defined BEFORE rating, not discovered at rating time
+If a rule's compressed rationale C is empty or a few words, that atom's (c) cell is effectively (a) and its (c+) cell is filler-only. Registered:
+- C word counts per rule publish with the freeze.
+- Atoms with C under ~25% of V (verbatim length) read as de-facto controls, not as texture evidence.
+- The c+/filler limb then has a meaningful second reading — filler alone vs nothing — and is named as such in the analysis plan rather than landing in the appendix.
+- Rating happens BEFORE generation (C already exists) and the alignment table freezes with the freeze.
+- Single rater plus 50% audit is accepted as extraction-like; the audit's raw calls publish, as do the rule-by-rule preservation counts.
