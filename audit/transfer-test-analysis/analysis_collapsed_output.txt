@@ -1,0 +1,18 @@
+== SESSION-COLLAPSED governed-fraction per generation (mean ± sd, n) ==
+transfer/far: mean=0.847 sd=0.141 n=20
+transfer/mid: mean=0.907 sd=0.145 n=20
+transfer/near: mean=0.729 sd=0.087 n=20
+transfer/none: mean=0.372 sd=0.188 n=20
+home/far: mean=0.807 sd=0.190 n=20
+home/mid: mean=0.929 sd=0.119 n=20
+home/near: mean=0.867 sd=0.154 n=20
+home/none: mean=0.709 sd=0.152 n=20
+
+== transfer collapsed: pairwise Mann-Whitney (approximate, normal approx) ==
+far vs mid: z=-1.42 (positive means first higher)
+mid vs near: z=3.77 (positive means first higher)
+far vs near: z=2.50 (positive means first higher)
+
+== note ==
+collapse rule: majority-of-3-coders per item-rule; fraction over scorable rules only.
+the inversion is visible at the generation level if near < mid in transfer means.
