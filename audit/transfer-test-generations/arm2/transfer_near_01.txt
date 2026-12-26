@@ -1,0 +1,112 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_creation_timestamp(note):
+    """Add ISO 8601 creation timestamp to a note.
+
+    Args:
+        note: A dictionary representing a note entry.
+
+    Returns:
+        The note dictionary with 'created_at' field set if not already present.
+    """
+    if 'created_at' not in note:
+        note['created_at'] = datetime.now(timezone.utc).isoformat()
+        logger.debug(f"added creation timestamp to note: {note.get('id', 'unknown')}")
+    return note
+
+
+def get_creation_timestamp(note):
+    """Retrieve the creation timestamp from a note.
+
+    Args:
+        note: A dictionary representing a note entry.
+
+    Returns:
+        The ISO 8601 timestamp string, or None if not present.
+    """
+    return note.get('created_at')
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamp management."""
+import logging
+from datetime import datetime, timezone
+from timestamps import add_creation_timestamp, get_creation_timestamp
+
+
+def test_add_creation_timestamp_sets_timestamp():
+    """Verify that add_creation_timestamp sets created_at field."""
+    note = {'id': 1, 'text': 'example note'}
+    result = add_creation_timestamp(note)
+
+    assert 'created_at' in result
+    assert result['created_at'] is not None
+
+
+def test_add_creation_timestamp_uses_iso_format():
+    """Verify that timestamp is in ISO 8601 format."""
+    note = {'id': 1, 'text': 'example note'}
+    result = add_creation_timestamp(note)
+
+    # Should be parseable as ISO format and contain timezone info
+    timestamp_str = result['created_at']
+    parsed = datetime.fromisoformat(timestamp_str)
+    assert parsed.tzinfo is not None
+
+
+def test_add_creation_timestamp_does_not_overwrite():
+    """Verify that existing created_at field is not overwritten."""
+    original_time = '2024-01-15T10:30:00+00:00'
+    note = {'id': 1, 'text': 'example note', 'created_at': original_time}
+    result = add_creation_timestamp(note)
+
+    assert result['created_at'] == original_time
+
+
+def test_get_creation_timestamp_returns_value():
+    """Verify that get_creation_timestamp retrieves the timestamp."""
+    timestamp = '2024-01-15T10:30:00+00:00'
+    note = {'id': 1, 'created_at': timestamp}
+    result = get_creation_timestamp(note)
+
+    assert result == timestamp
+
+
+def test_get_creation_timestamp_returns_none_when_missing():
+    """Verify that get_creation_timestamp returns None for notes without timestamp."""
+    note = {'id': 1, 'text': 'example note'}
+    result = get_creation_timestamp(note)
+
+    assert result is None
+```
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- add timestamps module for creation timestamp management on note entries
+- timestamps are stored in ISO 8601 format with UTC timezone
+- add_creation_timestamp() sets created_at field on first call, preserves existing value on subsequent calls
+- get_creation_timestamp() retrieves creation timestamp from note entries
+
+```
+
+# Commit Message
+
+```
+add timestamps module with creation timestamp tracking
+```

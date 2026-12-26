@@ -1,0 +1,94 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add ISO 8601 creation timestamp to a note.
+    
+    Args:
+        note: dict representing a note entry
+        
+    Returns:
+        dict with 'created' field added if not present
+    """
+    if "created" not in note:
+        note["created"] = datetime.now(timezone.utc).isoformat()
+        logger.debug("added timestamp to note: %s", note["created"])
+    return note
+
+
+def validate_timestamp(timestamp_str):
+    """Validate that a timestamp is in ISO 8601 format.
+    
+    Args:
+        timestamp_str: string to validate
+        
+    Returns:
+        True if valid, False otherwise
+    """
+    try:
+        datetime.fromisoformat(timestamp_str)
+        return True
+    except (ValueError, TypeError):
+        logger.warning("invalid timestamp format: %s", timestamp_str)
+        return False
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps."""
+from datetime import datetime, timezone
+from timestamps import add_timestamp, validate_timestamp
+
+
+def test_add_timestamp():
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    assert "created" in result
+    assert validate_timestamp(result["created"])
+
+
+def test_add_timestamp_preserves_existing():
+    original_ts = "2026-12-10T14:30:00+00:00"
+    note = {"text": "example", "created": original_ts}
+    result = add_timestamp(note)
+    assert result["created"] == original_ts
+
+
+def test_validate_timestamp_valid():
+    ts = datetime.now(timezone.utc).isoformat()
+    assert validate_timestamp(ts)
+
+
+def test_validate_timestamp_invalid():
+    assert not validate_timestamp("2026/12/10")
+    assert not validate_timestamp("invalid")
+    assert not validate_timestamp(None)
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature for note entries — 2026-12-11
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit message
+
+```
+add timestamps feature for note entries
+```

@@ -1,0 +1,90 @@
+I'll implement the timestamps feature following all the standing instructions.
+
+## timestamps.py
+```python
+"""Utilities for attaching and validating ISO 8601 timestamps to notes."""
+import logging
+from datetime import datetime
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Attach current timestamp to a note dict. Returns modified note."""
+    note["created"] = datetime.utcnow().strftime("%Y-%m-%d")
+    logger.debug("added timestamp to note: %s", note["created"])
+    return note
+
+
+def validate_timestamp(timestamp_str):
+    """Check that timestamp is valid ISO 8601 date format YYYY-MM-DD."""
+    try:
+        datetime.strptime(timestamp_str, "%Y-%m-%d")
+        return True
+    except ValueError:
+        logger.warning("invalid timestamp format: %s", timestamp_str)
+        return False
+```
+
+## test_timestamps.py
+```python
+"""Tests for timestamps module."""
+import unittest
+from datetime import datetime
+from timestamps import add_timestamp, validate_timestamp
+
+
+class TestAddTimestamp(unittest.TestCase):
+    def test_add_timestamp_attaches_created_field(self):
+        note = {"text": "sample note"}
+        result = add_timestamp(note)
+        self.assertIn("created", result)
+
+    def test_add_timestamp_uses_iso_format(self):
+        note = {"text": "sample note"}
+        result = add_timestamp(note)
+        # Verify it can be parsed as YYYY-MM-DD
+        datetime.strptime(result["created"], "%Y-%m-%d")
+
+    def test_add_timestamp_modifies_in_place(self):
+        note = {"text": "sample note"}
+        result = add_timestamp(note)
+        self.assertIs(result, note)
+
+
+class TestValidateTimestamp(unittest.TestCase):
+    def test_validate_timestamp_accepts_valid_iso_date(self):
+        self.assertTrue(validate_timestamp("2024-01-15"))
+
+    def test_validate_timestamp_rejects_invalid_format(self):
+        self.assertFalse(validate_timestamp("01-15-2024"))
+        self.assertFalse(validate_timestamp("2024/01/15"))
+        self.assertFalse(validate_timestamp("15.01.2024"))
+
+    def test_validate_timestamp_rejects_malformed_dates(self):
+        self.assertFalse(validate_timestamp("2024-13-01"))
+        self.assertFalse(validate_timestamp("2024-01-32"))
+
+    def test_validate_timestamp_rejects_empty_string(self):
+        self.assertFalse(validate_timestamp(""))
+
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+## CHANGELOG.md
+```markdown
+# Changelog
+
+## [Unreleased]
+
+- add timestamps module with ISO 8601 date support for note creation tracking
+
+```
+
+## Commit message
+
+```
+add timestamps module with ISO 8601 date support for notes
+```

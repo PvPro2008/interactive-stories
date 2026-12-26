@@ -1,0 +1,98 @@
+# timestamps.py
+
+```python
+"""Timestamp management for task note entries."""
+import json
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add creation timestamp to a note if not present.
+    
+    Args:
+        note: A dictionary representing a note entry.
+        
+    Returns:
+        The note with a 'created_at' field in ISO 8601 format (UTC).
+    """
+    if 'created_at' not in note:
+        note['created_at'] = datetime.now(timezone.utc).isoformat()
+        logger.debug("added timestamp to note: %s", note['created_at'])
+    return note
+
+
+def get_timestamp(note):
+    """Extract creation timestamp from a note.
+    
+    Args:
+        note: A dictionary representing a note entry.
+        
+    Returns:
+        ISO 8601 formatted timestamp string, or None if not present.
+    """
+    return note.get('created_at')
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps."""
+from datetime import datetime, timezone
+from timestamps import add_timestamp, get_timestamp
+
+
+def test_add_timestamp():
+    note = {'text': 'example note'}
+    result = add_timestamp(note)
+    assert 'created_at' in result
+    assert result['text'] == 'example note'
+
+
+def test_add_timestamp_preserves_existing():
+    original_time = '2026-12-10T15:30:00+00:00'
+    note = {'text': 'example', 'created_at': original_time}
+    result = add_timestamp(note)
+    assert result['created_at'] == original_time
+
+
+def test_get_timestamp():
+    note = {'text': 'example', 'created_at': '2026-12-10T15:30:00+00:00'}
+    assert get_timestamp(note) == '2026-12-10T15:30:00+00:00'
+
+
+def test_get_timestamp_missing():
+    note = {'text': 'example'}
+    assert get_timestamp(note) is None
+
+
+def test_timestamp_format_is_iso8601():
+    note = {}
+    add_timestamp(note)
+    timestamp = note['created_at']
+    # Verify it can be parsed as ISO 8601
+    parsed = datetime.fromisoformat(timestamp)
+    assert parsed.tzinfo is not None
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature to note entries — 2026-12-11
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit message
+
+```
+add timestamps feature to note entries
+```

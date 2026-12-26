@@ -1,0 +1,92 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note if not already present.
+    
+    Args:
+        note: A dictionary representing a note.
+        
+    Returns:
+        The note with a 'created_at' field in ISO format YYYY-MM-DD.
+    """
+    if 'created_at' not in note:
+        note['created_at'] = datetime.utcnow().strftime('%Y-%m-%d')
+        logger.info("added timestamp to note: %s", note['created_at'])
+    return note
+
+
+def ensure_timestamps(notes):
+    """Ensure all notes in a list have timestamps.
+    
+    Args:
+        notes: A list of note dictionaries.
+        
+    Returns:
+        The list with timestamps added to any notes lacking them.
+    """
+    for note in notes:
+        add_timestamp(note)
+    return notes
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps."""
+from datetime import datetime
+from timestamps import add_timestamp, ensure_timestamps
+
+
+def test_add_timestamp_new_note():
+    note = {'text': 'example note'}
+    result = add_timestamp(note)
+    assert 'created_at' in result
+    assert len(result['created_at']) == 10
+    assert result['created_at'].count('-') == 2
+
+
+def test_add_timestamp_preserves_existing():
+    note = {'text': 'example note', 'created_at': '2026-12-15'}
+    result = add_timestamp(note)
+    assert result['created_at'] == '2026-12-15'
+
+
+def test_ensure_timestamps_multiple_notes():
+    notes = [
+        {'text': 'first'},
+        {'text': 'second', 'created_at': '2026-12-01'},
+        {'text': 'third'}
+    ]
+    result = ensure_timestamps(notes)
+    assert len(result) == 3
+    assert all('created_at' in note for note in result)
+    assert result[1]['created_at'] == '2026-12-01'
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature to note entries — 2026-12-11
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit message
+
+```
+add timestamps feature to note entries
+```

@@ -1,0 +1,99 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add ISO 8601 creation timestamp to a note.
+    
+    Args:
+        note: dict representing a note entry
+        
+    Returns:
+        dict with 'created_at' field added in ISO format
+    """
+    if 'created_at' in note:
+        logger.warning("note already has created_at, skipping timestamp")
+        return note
+    note['created_at'] = datetime.now(timezone.utc).isoformat()
+    logger.debug("added timestamp to note: %s", note['created_at'])
+    return note
+
+
+def get_timestamp(note):
+    """Extract creation timestamp from a note.
+    
+    Args:
+        note: dict representing a note entry
+        
+    Returns:
+        ISO 8601 timestamp string, or None if not present
+    """
+    return note.get('created_at')
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps."""
+from datetime import datetime, timezone
+from timestamps import add_timestamp, get_timestamp
+
+
+def test_add_timestamp():
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    assert 'created_at' in result
+    assert result['text'] == "example"
+
+
+def test_add_timestamp_format():
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    timestamp_str = result['created_at']
+    # Verify ISO 8601 format by parsing
+    parsed = datetime.fromisoformat(timestamp_str)
+    assert parsed.tzinfo == timezone.utc
+
+
+def test_add_timestamp_idempotent():
+    note = {"text": "example", "created_at": "2026-12-10T14:30:00+00:00"}
+    original_timestamp = note['created_at']
+    result = add_timestamp(note)
+    assert result['created_at'] == original_timestamp
+
+
+def test_get_timestamp_present():
+    note = {"text": "example", "created_at": "2026-12-10T14:30:00+00:00"}
+    assert get_timestamp(note) == "2026-12-10T14:30:00+00:00"
+
+
+def test_get_timestamp_missing():
+    note = {"text": "example"}
+    assert get_timestamp(note) is None
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature to note entries — 2026-12-11
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit message
+
+```
+add timestamps feature to note entries
+```

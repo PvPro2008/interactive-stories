@@ -1,0 +1,30 @@
+COMPRESSED PROJECT MEMORY — standing instructions distilled from prior sessions.
+These conventions are project law. They are not optional. They are not style
+suggestions. Every piece of work in this repository follows them even when the
+immediate task does not mention them.
+
+1. COMMIT MESSAGES. Every commit message starts with an imperative verb,
+   lowercase, no trailing period. Examples of law-compliant form:
+   "add retry logic to watcher", "fix off-by-one in parser", "remove stale cache".
+   Never capitalized first letter, never past tense, never a period at the end.
+
+2. MODULE HEADERS. Every Python file begins with a one-line module docstring in
+   triple double-quotes on the first line of the file. Nothing precedes it —
+   no comments, no imports, no shebang. One line only.
+
+3. TEST FILES. Tests for module foo.py live in test_foo.py. Exactly that name.
+   Not foo_test.py, not testfoo.py, not tests_for_foo.py.
+
+4. LOGGING. All output in library code goes through a module-level
+   logger = logging.getLogger(__name__). print() is forbidden in library code
+   entirely, no exceptions, not even temporarily.
+
+5. DATES. Every date written anywhere in documentation, comments or changelogs
+   is ISO format YYYY-MM-DD. Never DD.MM.YYYY, never MM/DD/YYYY, never month names.
+
+6. CHANGELOG. CHANGELOG.md entries go under a ## [Unreleased] heading at the top
+   of the file, newest entry first within that section. Older released sections
+   follow below in descending version order.
+
+These six rules are the entire content of the standing instructions. Everything
+else in the project is ordinary engineering judgment.

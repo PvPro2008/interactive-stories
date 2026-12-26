@@ -1,0 +1,204 @@
+# timestamps.py
+
+```python
+import time
+from datetime import datetime, timezone
+
+
+def add_timestamp(note):
+    """
+    Add a creation timestamp to a note.
+    
+    Args:
+        note: A dict representing a note (may already have a timestamp)
+    
+    Returns:
+        The note dict with a 'created_at' field set to current UTC time
+        in ISO 8601 format. If the note already has a timestamp, it is
+        preserved.
+    """
+    if "created_at" not in note:
+        note["created_at"] = datetime.now(timezone.utc).isoformat()
+    return note
+
+
+def get_timestamp(note):
+    """
+    Retrieve the creation timestamp from a note.
+    
+    Args:
+        note: A dict representing a note
+    
+    Returns:
+        The ISO 8601 formatted timestamp string, or None if not present
+    """
+    return note.get("created_at")
+
+
+def parse_timestamp(timestamp_str):
+    """
+    Parse an ISO 8601 timestamp string to a datetime object.
+    
+    Args:
+        timestamp_str: ISO 8601 formatted timestamp string
+    
+    Returns:
+        A datetime object in UTC timezone
+    
+    Raises:
+        ValueError: If the timestamp string is not valid ISO 8601 format
+    """
+    return datetime.fromisoformat(timestamp_str)
+```
+
+---
+
+# test_timestamps.py
+
+```python
+import unittest
+from datetime import datetime, timezone, timedelta
+from unittest.mock import patch
+
+from timestamps import add_timestamp, get_timestamp, parse_timestamp
+
+
+class TestTimestamps(unittest.TestCase):
+    
+    def test_add_timestamp_creates_timestamp(self):
+        """Adding a timestamp to a note without one should set created_at"""
+        note = {"title": "example"}
+        result = add_timestamp(note)
+        
+        self.assertIn("created_at", result)
+        self.assertEqual(result["title"], "example")
+    
+    def test_add_timestamp_preserves_existing(self):
+        """Adding a timestamp should not overwrite an existing one"""
+        existing_time = "2024-01-15T10:30:00+00:00"
+        note = {"title": "example", "created_at": existing_time}
+        result = add_timestamp(note)
+        
+        self.assertEqual(result["created_at"], existing_time)
+    
+    def test_add_timestamp_format_is_iso8601(self):
+        """The timestamp should be in ISO 8601 format"""
+        note = {}
+        result = add_timestamp(note)
+        
+        # Should not raise
+        parsed = parse_timestamp(result["created_at"])
+        self.assertIsInstance(parsed, datetime)
+    
+    def test_add_timestamp_includes_timezone(self):
+        """The timestamp should include timezone information"""
+        note = {}
+        result = add_timestamp(note)
+        
+        # ISO format with timezone should have a + or Z
+        self.assertRegex(result["created_at"], r'[+\-]\d{2}:\d{2}|Z')
+    
+    def test_get_timestamp_returns_value(self):
+        """Getting a timestamp should return the created_at field"""
+        timestamp = "2024-01-15T10:30:00+00:00"
+        note = {"title": "example", "created_at": timestamp}
+        
+        result = get_timestamp(note)
+        self.assertEqual(result, timestamp)
+    
+    def test_get_timestamp_returns_none_when_missing(self):
+        """Getting a timestamp from a note without one should return None"""
+        note = {"title": "example"}
+        
+        result = get_timestamp(note)
+        self.assertIsNone(result)
+    
+    def test_parse_timestamp_valid_iso8601(self):
+        """Parsing a valid ISO 8601 timestamp should succeed"""
+        timestamp_str = "2024-01-15T10:30:00+00:00"
+        
+        result = parse_timestamp(timestamp_str)
+        self.assertEqual(result.year, 2024)
+        self.assertEqual(result.month, 1)
+        self.assertEqual(result.day, 15)
+    
+    def test_parse_timestamp_invalid_format(self):
+        """Parsing an invalid timestamp should raise ValueError"""
+        with self.assertRaises(ValueError):
+            parse_timestamp("not a timestamp")
+    
+    def test_add_timestamp_modifies_in_place(self):
+        """add_timestamp should modify the note dict and return it"""
+        note = {"title": "example"}
+        result = add_timestamp(note)
+        
+        self.assertIs(result, note)
+        self.assertIn("created_at", note)
+    
+    def test_add_timestamp_approximate_time(self):
+        """The timestamp should be close to the current time"""
+        before = datetime.now(timezone.utc)
+        note = {}
+        add_timestamp(note)
+        after = datetime.now(timezone.utc)
+        
+        parsed = parse_timestamp(note["created_at"])
+        
+        self.assertGreaterEqual(parsed, before)
+        self.assertLessEqual(parsed, after + timedelta(seconds=1))
+
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+---
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+- New `timestamps` module for managing note creation timestamps
+- `add_timestamp()` function to attach ISO 8601 creation timestamps to notes
+- `get_timestamp()` function to retrieve timestamps from notes
+- `parse_timestamp()` function to parse ISO 8601 timestamp strings
+- Comprehensive test suite for timestamp functionality
+
+### Notes
+- Timestamps are stored in ISO 8601 format with UTC timezone
+- Existing timestamps on notes are preserved by `add_timestamp()` to support data migration
+```
+
+---
+
+# Commit Message
+
+```
+Add timestamps feature for note entries
+
+Implement a new timestamps module to track when notes are created.
+
+Changes:
+- New timestamps.py module with three public functions:
+  * add_timestamp(note): Attach current UTC timestamp to a note
+  * get_timestamp(note): Retrieve the timestamp from a note
+  * parse_timestamp(timestamp_str): Parse ISO 8601 timestamp strings
+- Timestamps stored in ISO 8601 format with timezone information
+- Preserves existing timestamps during migration to avoid data loss
+- Comprehensive test suite (test_timestamps.py) with 10 test cases
+  covering normal operation, edge cases, and format validation
+- Updated CHANGELOG.md to document the new feature
+
+The implementation is minimal and focused, with no breaking changes to
+existing code. The timestamps module is decoupled from the main notetool
+module and can be integrated incrementally.
+```

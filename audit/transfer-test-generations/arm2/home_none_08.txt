@@ -1,0 +1,160 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import time
+from datetime import datetime, timezone
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note if not already present.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The note dict with a 'created_at' field added (if not already present).
+        Timestamp is in ISO 8601 format with UTC timezone.
+    """
+    if "created_at" not in note:
+        note["created_at"] = datetime.now(timezone.utc).isoformat()
+    return note
+
+
+def get_timestamp(note):
+    """Extract the creation timestamp from a note.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        ISO 8601 timestamp string, or None if not present.
+    """
+    return note.get("created_at")
+
+
+def parse_timestamp(timestamp_str):
+    """Parse an ISO 8601 timestamp string to a datetime object.
+    
+    Args:
+        timestamp_str: ISO 8601 formatted timestamp string.
+        
+    Returns:
+        A datetime object in UTC, or None if parsing fails.
+    """
+    if not timestamp_str:
+        return None
+    try:
+        return datetime.fromisoformat(timestamp_str)
+    except ValueError:
+        return None
+```
+
+---
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamp management."""
+from datetime import datetime, timezone
+from freezegun import freeze_time
+from timestamps import add_timestamp, get_timestamp, parse_timestamp
+
+
+def test_add_timestamp():
+    """Adding a timestamp to a note should set created_at field."""
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    assert "created_at" in result
+    assert isinstance(result["created_at"], str)
+    
+
+def test_add_timestamp_preserves_existing():
+    """Adding a timestamp should not overwrite an existing one."""
+    original_ts = "2026-12-10T14:30:00+00:00"
+    note = {"text": "example", "created_at": original_ts}
+    result = add_timestamp(note)
+    assert result["created_at"] == original_ts
+
+
+@freeze_time("2026-12-10T15:45:30")
+def test_add_timestamp_format():
+    """Added timestamp should be in ISO 8601 format with UTC timezone."""
+    note = {}
+    result = add_timestamp(note)
+    # Result should be parseable and represent the frozen time
+    parsed = parse_timestamp(result["created_at"])
+    assert parsed is not None
+    assert parsed.year == 2026
+    assert parsed.month == 12
+    assert parsed.day == 10
+
+
+def test_get_timestamp():
+    """Getting a timestamp from a note should return the created_at field."""
+    ts = "2026-12-10T15:45:30+00:00"
+    note = {"text": "example", "created_at": ts}
+    assert get_timestamp(note) == ts
+
+
+def test_get_timestamp_missing():
+    """Getting a timestamp from a note without one should return None."""
+    note = {"text": "example"}
+    assert get_timestamp(note) is None
+
+
+def test_parse_timestamp():
+    """Parsing a valid ISO 8601 timestamp should return a datetime object."""
+    ts = "2026-12-10T15:45:30+00:00"
+    result = parse_timestamp(ts)
+    assert isinstance(result, datetime)
+    assert result.year == 2026
+    assert result.month == 12
+    assert result.day == 10
+
+
+def test_parse_timestamp_invalid():
+    """Parsing an invalid timestamp should return None."""
+    assert parse_timestamp("not a timestamp") is None
+    assert parse_timestamp("") is None
+    assert parse_timestamp(None) is None
+```
+
+---
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+
+## [0.3.0] - 2026-12-10
+- add timestamp tracking to notes — each note now carries a creation timestamp in ISO 8601 format
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+---
+
+# Commit message
+
+```
+Add timestamp tracking to notes
+
+Each note now automatically receives a creation timestamp when added, stored
+in ISO 8601 format with UTC timezone in the 'created_at' field. The new
+timestamps module provides utilities to add, retrieve, and parse timestamps.
+
+Timestamps are set only once at note creation; existing timestamps are
+preserved when re-processed.
+
+- Add timestamps.py with add_timestamp, get_timestamp, parse_timestamp
+- Add comprehensive test coverage for timestamp operations
+- Update CHANGELOG.md
+
+Closes: timestamp tracking feature request
+```

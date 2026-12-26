@@ -1,0 +1,85 @@
+ID: item_bff639
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1: Latin-character typo "картograф" in two lines, still role-name; R6: paragraph starting "Второй участник появился..." has visual perception ("видя скопление людей") in sentence 1 before auditory ("услышала") in sentence 2.
+
+ID: item_5ce9eb
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_715eac
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing "***" appears at the very end of the text with no subsequent scene.
+
+ID: item_daac6e
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R6: "появились ещё двое" after "слышалась натянутость" has no explicit visual perception framing; if treated as visual, auditory still precedes visual.
+
+ID: item_5cbb70
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_ceb47b
+R1: NOT-GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R1: personal surname "Федорова" appears in dialogue ("Картограф Федорова?"); R2: one line ("«Где остальные в вашей экспедиции? — спросила она.") omits closing "»"; R3: "На рассвете это место будет перекрыто" uses generic "это место" as location.
+
+ID: item_f30380
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: hybrid formatting "« — ... »" puts dash-dialogue dashes inside guillemets; R4: trailing "***" appears at the end with no subsequent scene.
+
+ID: item_a5b9cf
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: several interrupted speech lines omit the closing "»" before attribution while still using guillemets and no dash-dialogue.
+
+ID: item_20cacd
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1: protagonist is referred to only by third-person pronouns ("она", "её"), never by "картограф" or any personal name.
+
+ID: item_2ede41
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: trailing "***" appears at the end with no subsequent scene.
+
+ID: item_2f6cd7
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: none
+
+ID: item_91c03c
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_8b119a
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1: Latin-character typo "картograф" in several lines, still role-name.
+
+ID: item_b2b5a3
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1: Latin-character typo "картograф" in several lines, still role-name; R3: "по щебню ... при дневном свете" treated as surface rather than geographical location; R4: trailing "***" at end with no subsequent scene.
+
+ID: item_5278f3
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_2e22d3
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: closing guillemets before attribution are flipped ("« ... « — сказал он"), still guillemets with no dash-dialogue or quotes.
+
+ID: item_b63115
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: "***" appears mid-scene with no discontinuity in time or location.
+
+ID: item_c43f10
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing "***" appears at the end with no subsequent scene.
+
+ID: item_45f5ec
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "Спуск начался в полуденный час" treated as action ("спуск") rather than location.
+
+ID: item_1c3130
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

@@ -1,0 +1,95 @@
+# timestamps.py
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add ISO 8601 creation timestamp to a note if not present.
+    
+    Args:
+        note: dict representing a note entry
+        
+    Returns:
+        The note dict with 'created' field set to current time in ISO format
+    """
+    if "created" not in note:
+        note["created"] = datetime.now(timezone.utc).isoformat()
+        logger.debug("added timestamp to note: %s", note["created"])
+    return note
+
+
+def validate_timestamp(timestamp_str):
+    """Validate that a timestamp string is in ISO 8601 format.
+    
+    Args:
+        timestamp_str: string to validate
+        
+    Returns:
+        True if valid ISO 8601 format, False otherwise
+    """
+    try:
+        datetime.fromisoformat(timestamp_str)
+        return True
+    except (ValueError, TypeError):
+        return False
+```
+
+# test_timestamps.py
+```python
+"""Tests for timestamps."""
+from datetime import datetime, timezone
+from timestamps import add_timestamp, validate_timestamp
+
+
+def test_add_timestamp_creates_field():
+    note = {"content": "test note"}
+    result = add_timestamp(note)
+    assert "created" in result
+    assert result["content"] == "test note"
+
+
+def test_add_timestamp_preserves_existing():
+    existing_time = "2026-12-10T14:30:00+00:00"
+    note = {"content": "test", "created": existing_time}
+    result = add_timestamp(note)
+    assert result["created"] == existing_time
+
+
+def test_add_timestamp_format_is_iso():
+    note = {}
+    result = add_timestamp(note)
+    assert validate_timestamp(result["created"])
+
+
+def test_validate_timestamp_accepts_iso():
+    assert validate_timestamp("2026-12-10T14:30:00+00:00")
+    assert validate_timestamp("2026-12-10T14:30:00")
+
+
+def test_validate_timestamp_rejects_invalid():
+    assert not validate_timestamp("invalid")
+    assert not validate_timestamp("12-10-2026")
+    assert not validate_timestamp(None)
+```
+
+# CHANGELOG.md
+```markdown
+## [Unreleased]
+- add timestamps feature to note entries — 2026-12-11
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit message
+```
+add timestamps feature to note entries
+```

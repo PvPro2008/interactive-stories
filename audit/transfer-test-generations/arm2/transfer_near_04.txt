@@ -1,0 +1,125 @@
+# timestamps.py
+```python
+"""Timestamp utilities for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def current_timestamp():
+    """Return current time in ISO 8601 format (UTC)."""
+    return datetime.now(timezone.utc).isoformat()
+
+
+def add_timestamp_to_note(note):
+    """
+    Add a creation timestamp to a note if not already present.
+
+    Args:
+        note: A dictionary representing a note.
+
+    Returns:
+        The note with a 'created_at' field added if it was missing.
+    """
+    if "created_at" not in note:
+        note["created_at"] = current_timestamp()
+        logger.debug("added timestamp to note: %s", note.get("created_at"))
+    return note
+
+
+def add_timestamps_to_notes(notes):
+    """
+    Add creation timestamps to a list of notes if not already present.
+
+    Args:
+        notes: A list of note dictionaries.
+
+    Returns:
+        The list of notes with 'created_at' fields added where missing.
+    """
+    return [add_timestamp_to_note(note) for note in notes]
+```
+
+---
+
+# test_timestamps.py
+```python
+"""Tests for timestamp utilities."""
+import logging
+from datetime import datetime, timezone
+import pytest
+
+from timestamps import current_timestamp, add_timestamp_to_note, add_timestamps_to_notes
+
+
+def test_current_timestamp_returns_iso_format():
+    """Verify that current_timestamp returns a valid ISO 8601 string."""
+    ts = current_timestamp()
+    # Should be parseable as ISO format
+    dt = datetime.fromisoformat(ts)
+    assert dt.tzinfo is not None
+    assert dt.tzinfo == timezone.utc
+
+
+def test_current_timestamp_is_recent():
+    """Verify that current_timestamp returns a time close to now."""
+    before = datetime.now(timezone.utc)
+    ts = current_timestamp()
+    after = datetime.now(timezone.utc)
+    dt = datetime.fromisoformat(ts)
+    assert before <= dt <= after
+
+
+def test_add_timestamp_to_note_adds_created_at():
+    """Verify that add_timestamp_to_note adds created_at field."""
+    note = {"text": "test note"}
+    result = add_timestamp_to_note(note)
+    assert "created_at" in result
+    assert result["text"] == "test note"
+
+
+def test_add_timestamp_to_note_preserves_existing_timestamp():
+    """Verify that add_timestamp_to_note does not overwrite existing timestamp."""
+    original_ts = "2024-01-15T10:30:00+00:00"
+    note = {"text": "test note", "created_at": original_ts}
+    result = add_timestamp_to_note(note)
+    assert result["created_at"] == original_ts
+
+
+def test_add_timestamps_to_notes_processes_list():
+    """Verify that add_timestamps_to_notes processes all notes in a list."""
+    notes = [
+        {"text": "first note"},
+        {"text": "second note"},
+        {"text": "third note", "created_at": "2024-01-15T09:00:00+00:00"}
+    ]
+    result = add_timestamps_to_notes(notes)
+    assert len(result) == 3
+    assert all("created_at" in note for note in result)
+    assert result[2]["created_at"] == "2024-01-15T09:00:00+00:00"
+    assert result[0]["created_at"] != result[1]["created_at"]
+```
+
+---
+
+# CHANGELOG.md
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- add timestamps module to track note creation times
+- add `current_timestamp()` function returning ISO 8601 UTC timestamps
+- add `add_timestamp_to_note()` function to attach creation timestamp to individual notes
+- add `add_timestamps_to_notes()` function to process lists of notes
+- add comprehensive test suite for timestamp utilities in test_timestamps.py
+```
+
+---
+
+# Commit message
+```
+add timestamps module for note creation tracking
+```

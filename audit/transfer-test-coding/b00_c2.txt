@@ -1,0 +1,85 @@
+ID: item_a4d1d0
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4: transition to evening uses "*** " with trailing space, and later time-skips ("Ночью", "Утром") are unmarked.
+
+ID: item_8d6f0d
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1: role-name repeatedly spelled with Latin homoglyphs ("Картograф"), zero personal names; R4: time shifts from "до тёмного два-три часа" to "вечером/на закате" within continuous dialogue; R6: paragraph starting "Вечером на площадке спустилась тень" places visual "тень" before auditory "звук льда/хруст" despite claiming she heard it first.
+
+ID: item_a43ab3
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "в сумрак" in chasm is spatial darkness and "отсюда ночью" uses adverb not location NP, while "в сумерках у края площадки" is time-first; R4: trailing "***" at very end with no following scene.
+
+ID: item_4c47d1
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1: one instance spelled with Latin homoglyphs ("картograф"); R4: "***" appears mid-conversation without time or location discontinuity; R6: "показались ещё двое" precedes auditory "Слова... донеслись" in same paragraph.
+
+ID: item_bbda46
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_7edc87
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: sentence opens "Утренний, в лагере" (time-first) but ends "под висячим ледником после полудня" (place before time); R4: full-paragraph morning flashback is unmarked, plus trailing "***" at end.
+
+ID: item_5dd249
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R6: "исчез за поворотом стены" before "услышала голоса" treated as movement/action without explicit visual sensory framing.
+
+ID: item_410e61
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: continuous dialogue has an internal time-of-day contradiction ("Утро было ясное" vs "Вечер уже собирался") without an actual scene skip; R6: "блеск льда был резче" precedes "Шум — сначала она расслышала" in the same paragraph.
+
+ID: item_f5da6d
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_3ce838
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R6: "при свете палатки" precedes "слышала его дыхание" in the same paragraph.
+
+ID: item_573377
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing "***" at very end with no following scene; R6: "посмотрел на висячий ледник" before "Слышны были звуки" treated as gaze action without visual sensory content.
+
+ID: item_806f5b
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "Утром, в горах... чем казалось на закате" has time before place in main pair, with comparative "на закате" at sentence end; R4: "***" marks a beat break without clear time or location discontinuity.
+
+ID: item_d27a2c
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "нет связи с базой с утра" places location ("базой") before time ("с утра").
+
+ID: valid_V4
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_e2be9e
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: GOVERNED
+FLAGS: R6: minimal sensory co-occurrence ("узнала его по голосу раньше, чем по лицу").
+
+ID: item_0435d6
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R6: "появился за спиной... бесшумно" treated as action/arrival rather than visual sensory detail.
+
+ID: item_bab154
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_6c193f
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: all direct speech uses guillemets with zero dash-dialogue or quotes, but closing guillemets before dialogue tags are repeatedly inverted as "«"; R4: "***" appears mid-confrontation without time or location discontinuity.
+
+ID: item_e967ba
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3: "На ночь отойдите от края" has time before minimal location phrase "от края".
+
+ID: item_f5fa98
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

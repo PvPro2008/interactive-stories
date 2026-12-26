@@ -1,0 +1,116 @@
+# timestamps.py
+
+```python
+"""Timestamp tracking for note entries."""
+import time
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note if not already present.
+    
+    Args:
+        note: A dictionary representing a note entry.
+        
+    Returns:
+        The note dictionary with a 'created_at' key added (unix timestamp).
+        If 'created_at' already exists, the note is returned unchanged.
+    """
+    if "created_at" not in note:
+        note["created_at"] = time.time()
+    return note
+
+
+def get_timestamp(note):
+    """Retrieve the creation timestamp from a note.
+    
+    Args:
+        note: A dictionary representing a note entry.
+        
+    Returns:
+        The creation timestamp (unix timestamp), or None if not set.
+    """
+    return note.get("created_at")
+```
+
+---
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamp tracking."""
+import time
+from timestamps import add_timestamp, get_timestamp
+
+
+def test_add_timestamp_new_note():
+    """Adding a timestamp to a new note sets created_at."""
+    note = {"text": "test note"}
+    before = time.time()
+    result = add_timestamp(note)
+    after = time.time()
+    
+    assert "created_at" in result
+    assert before <= result["created_at"] <= after
+    assert result is note  # mutation in place
+
+
+def test_add_timestamp_preserves_existing():
+    """Adding a timestamp to an existing timestamped note is idempotent."""
+    original_time = 1234567890.0
+    note = {"text": "test note", "created_at": original_time}
+    result = add_timestamp(note)
+    
+    assert result["created_at"] == original_time
+
+
+def test_get_timestamp_present():
+    """Getting a timestamp from a timestamped note returns the value."""
+    note = {"text": "test note", "created_at": 1234567890.0}
+    assert get_timestamp(note) == 1234567890.0
+
+
+def test_get_timestamp_missing():
+    """Getting a timestamp from an unTimestamped note returns None."""
+    note = {"text": "test note"}
+    assert get_timestamp(note) is None
+```
+
+---
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature to track note creation time — 2026-12-11
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+- fix off-by-one in parser — 2026-12-10
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+---
+
+# Commit Message
+
+```
+Add timestamps feature for note creation tracking
+
+Each note can now carry a creation timestamp via the timestamps module.
+Two functions are provided:
+
+- add_timestamp(note): Adds a 'created_at' field (unix timestamp) to a note
+  if not already present. Idempotent; existing timestamps are preserved.
+- get_timestamp(note): Retrieves the creation timestamp from a note, or None
+  if not set.
+
+This enables tracking when notes were created without requiring changes to
+the core notetool storage layer. Timestamps are stored as floating-point
+unix timestamps in the note dictionary itself and are preserved through
+save/load cycles.
+
+Includes comprehensive tests covering new notes, existing timestamps, and
+retrieval from both timestamped and unTimestamped notes.
+```

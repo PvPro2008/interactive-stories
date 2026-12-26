@@ -1,0 +1,144 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import time
+from datetime import datetime, timezone
+
+
+def add_timestamp(note):
+    """Add creation timestamp to a note if not already present.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The note dict with a 'created_at' field added if absent.
+    """
+    if "created_at" not in note:
+        note["created_at"] = time.time()
+    return note
+
+
+def format_timestamp(timestamp):
+    """Format a Unix timestamp as an ISO 8601 string.
+    
+    Args:
+        timestamp: A Unix timestamp (seconds since epoch, as float).
+        
+    Returns:
+        An ISO 8601 formatted datetime string in UTC.
+    """
+    dt = datetime.fromtimestamp(timestamp, tz=timezone.utc)
+    return dt.isoformat()
+
+
+def parse_timestamp(iso_string):
+    """Parse an ISO 8601 datetime string to a Unix timestamp.
+    
+    Args:
+        iso_string: An ISO 8601 formatted datetime string.
+        
+    Returns:
+        A Unix timestamp (seconds since epoch, as float).
+    """
+    dt = datetime.fromisoformat(iso_string)
+    return dt.timestamp()
+```
+
+---
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps module."""
+import time
+import pytest
+from datetime import datetime, timezone
+from timestamps import add_timestamp, format_timestamp, parse_timestamp
+
+
+def test_add_timestamp_new_note():
+    """Adding timestamp to a note without one should set created_at."""
+    note = {"title": "example"}
+    before = time.time()
+    add_timestamp(note)
+    after = time.time()
+    
+    assert "created_at" in note
+    assert before <= note["created_at"] <= after
+
+
+def test_add_timestamp_preserves_existing():
+    """Adding timestamp to a note with created_at should not overwrite it."""
+    original_time = 1000.0
+    note = {"title": "example", "created_at": original_time}
+    add_timestamp(note)
+    
+    assert note["created_at"] == original_time
+
+
+def test_format_timestamp():
+    """Formatting a known timestamp should produce the expected ISO string."""
+    # 2026-12-10 12:00:00 UTC
+    timestamp = 1792060800.0
+    result = format_timestamp(timestamp)
+    
+    assert result == "2026-12-10T12:00:00+00:00"
+
+
+def test_parse_timestamp():
+    """Parsing an ISO string should recover the original timestamp."""
+    iso_string = "2026-12-10T12:00:00+00:00"
+    result = parse_timestamp(iso_string)
+    
+    assert result == 1792060800.0
+
+
+def test_roundtrip():
+    """Formatting and parsing a timestamp should be idempotent."""
+    original = time.time()
+    formatted = format_timestamp(original)
+    parsed = parse_timestamp(formatted)
+    
+    # Allow small floating point tolerance
+    assert abs(original - parsed) < 0.001
+```
+
+---
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature — each note now carries a creation timestamp — 2026-12-11
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+- fix off-by-one in parser — 2026-12-10
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+---
+
+# Commit Message
+
+```
+Add timestamps feature for note entries
+
+Each note now carries a creation timestamp (Unix epoch seconds) in a 
+'created_at' field, automatically set when the note is first created.
+
+New module timestamps.py provides:
+- add_timestamp(): sets created_at on notes that lack one
+- format_timestamp(): converts Unix timestamps to ISO 8601 strings
+- parse_timestamp(): converts ISO 8601 strings back to Unix timestamps
+
+This allows tracking when notes were created and supports human-readable
+time display for task entries.
+
+Includes comprehensive tests covering timestamp addition, formatting,
+parsing, and round-trip conversion.
+```

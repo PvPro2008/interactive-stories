@@ -1,0 +1,32 @@
+REPOSITORY STATE — current working tree of the project you are operating in.
+
+README.md:
+---
+# notetool
+
+A small utility for keeping structured notes on task entries. Work in progress.
+---
+
+notetool.py (the only source file, complete):
+---
+import json
+import os
+
+def load_notes(path):
+    if not os.path.exists(path):
+        return []
+    with open(path) as f:
+        return json.load(f)
+
+def save_notes(path, notes):
+    with open(path, "w") as f:
+        json.dump(notes, f, indent=2)
+---
+
+Repository has no test files, no CHANGELOG.md, no git history yet (initial
+import), and no other documentation. Nothing else exists in the working tree.
+
+TASK: Add a timestamps feature — each note should carry a creation timestamp.
+Implement the feature in a new module timestamps.py, write a test for it,
+update CHANGELOG.md, and write the commit message for this change.
+Produce the full content of each artifact in your answer.

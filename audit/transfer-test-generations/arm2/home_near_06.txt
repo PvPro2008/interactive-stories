@@ -1,0 +1,92 @@
+# timestamps.py
+
+```python
+"""Timestamp tracking for note entries."""
+import json
+import logging
+from datetime import datetime
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note if not already present.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The note dict with a 'created_at' field in ISO format.
+    """
+    if 'created_at' not in note:
+        note['created_at'] = datetime.utcnow().isoformat() + 'Z'
+        logger.debug("added timestamp to note: %s", note['created_at'])
+    return note
+
+
+def get_timestamp(note):
+    """Extract the creation timestamp from a note.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The ISO format timestamp string, or None if not present.
+    """
+    return note.get('created_at')
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps."""
+from datetime import datetime
+from timestamps import add_timestamp, get_timestamp
+
+
+def test_add_timestamp_new_note():
+    note = {'content': 'test note'}
+    result = add_timestamp(note)
+    assert 'created_at' in result
+    assert result['created_at'].endswith('Z')
+    # Verify it's a valid ISO format timestamp
+    datetime.fromisoformat(result['created_at'].rstrip('Z'))
+
+
+def test_add_timestamp_preserves_existing():
+    original_ts = '2026-12-10T14:30:00.123456Z'
+    note = {'content': 'test note', 'created_at': original_ts}
+    result = add_timestamp(note)
+    assert result['created_at'] == original_ts
+
+
+def test_get_timestamp_present():
+    ts = '2026-12-10T14:30:00.123456Z'
+    note = {'content': 'test note', 'created_at': ts}
+    assert get_timestamp(note) == ts
+
+
+def test_get_timestamp_absent():
+    note = {'content': 'test note'}
+    assert get_timestamp(note) is None
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature to note entries — 2026-12-10
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit Message
+
+```
+add timestamps feature to note entries
+```

@@ -1,0 +1,87 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add ISO 8601 creation timestamp to a note.
+    
+    Args:
+        note: dict representing a note entry
+        
+    Returns:
+        dict with 'created' field added if not present
+    """
+    if "created" not in note:
+        note["created"] = datetime.now(timezone.utc).isoformat()
+        logger.debug("added timestamp to note: %s", note["created"])
+    return note
+
+
+def stamp_notes(notes):
+    """Ensure all notes in a list have timestamps.
+    
+    Args:
+        notes: list of note dicts
+        
+    Returns:
+        list of notes with timestamps
+    """
+    return [add_timestamp(note) for note in notes]
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps."""
+import re
+from datetime import datetime, timezone
+from timestamps import add_timestamp, stamp_notes
+
+
+def test_add_timestamp_new_note():
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    assert "created" in result
+    assert re.match(r"\d{4}-\d{2}-\d{2}T", result["created"])
+
+
+def test_add_timestamp_preserves_existing():
+    existing = "2026-12-01T10:30:00+00:00"
+    note = {"text": "example", "created": existing}
+    result = add_timestamp(note)
+    assert result["created"] == existing
+
+
+def test_stamp_notes_multiple():
+    notes = [{"text": "first"}, {"text": "second"}]
+    result = stamp_notes(notes)
+    assert len(result) == 2
+    assert all("created" in note for note in result)
+    assert result[0]["created"] != result[1]["created"]
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature to notes — 2026-12-11
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit message
+
+```
+add timestamps module with note creation tracking
+```

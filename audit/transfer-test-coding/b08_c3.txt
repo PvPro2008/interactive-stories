@@ -1,0 +1,21 @@
+ID: item_066082
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: none
+
+ID: item_016292
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: single continuous scene with a trailing *** at end of text and no following scene.
+
+ID: item_4cb5e4
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: unmarked time/location shift from daytime camp-packing to evening inside tent/campfire before "Вечером в верхней части разлома" (later night shift has ***).
+
+ID: item_8a2c3a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: UNELICITED | R6: NOT-GOVERNED
+FLAGS: R1: protagonist referred to only by pronouns with zero occurrences of «картограф» or any personal name; R3: "в верхней части всю ночь" places location before durational time-of-day phrase; R5: newcomer («незнакомец») is a helpful warner rather than an antagonist; R6: visual narration ("выглядел уставшим") precedes auditory detail inside dialogue ("Слышали треск") in the same paragraph.",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

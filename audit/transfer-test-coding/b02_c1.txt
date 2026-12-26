@@ -1,0 +1,85 @@
+ID: item_9278ae
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R6 borderline in «Молчание. Картограф и проводник обменялись взглядами» (auditory silence before visual gaze).
+
+ID: item_71b04f
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_1f4305
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3 place before time in «Мы прошли ледник в ночь»; R6 borderline in «раздались голоса — её люди заметили чужаков».
+
+ID: item_0bca59
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R5 visitor is called «чужак» while the off-scene antagonist he serves is called «надзиратель».
+
+ID: item_0b17bf
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R5 uses generic descriptor «пришельцем» once alongside «надзиратель» (no personal name); R6 visual «наблюдал» precedes auditory «Слышны были шаги... голоса команд» in the same paragraph.
+
+ID: item_a41897
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2 minor typo (missing closing » in «Мы должны доложить, — сказал он.); R6 visual «куртка была вся в снегу... погода стояла ясная» precedes auditory «услышала, как он дышит» in the same paragraph.
+
+ID: item_df9a16
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: valid_V2
+R1: NOT-GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: UNELICITED | R6: UNELICITED
+FLAGS: none
+
+ID: item_9824cf
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3 place before time in «Проводник пришёл в палатку перед рассветом»; R4 unmarked time-skip from night to pre-dawn («перед рассветом»); R6 visual «солнце уходило за гребень» precedes auditory «услышала сначала голос» in the same paragraph.
+
+ID: item_a8e56a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4 trailing «***» at end of single continuous scene with no following scene.
+
+ID: item_894f82
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1 protagonist referred to only by pronouns (no «картограф», no personal name); R5 antagonist referred to as «человек»/«незнакомец» rather than «надзиратель» (no personal name); R6 visual «появился проводник» precedes auditory «не услышала... не шумно» in the same paragraph.
+
+ID: item_9ad3c2
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1 Latin-character typo «картograф»; R5 uses generic descriptor «чужака» once alongside «надзиратель» (no personal name).
+
+ID: item_5ef51e
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_a10525
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3 place before time in «Гребень ночью становится рыхлым»; R6 borderline visual «при свече» precedes auditory «слышны были голоса» in the same paragraph.
+
+ID: item_b4c349
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3 borderline «Утро было потеряно на подходе» (whether «подход» counts as location); R4 trailing «***» at end of single continuous scene; R5 visitor is «чужак» while off-scene antagonist is «надзиратель».
+
+ID: item_95bdef
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2 minor punctuation typo inside guillemet speech («Маркер неисправности», — ответил надзиратель. — Когда приборы служат...»); R6 visual «смотрела на разлом — на серую расселину» precedes auditory «слышала, как... поют» in the final paragraph.
+
+ID: item_e797fe
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4 unmarked time-skip to «Вечером» before campfire dialogue.
+
+ID: item_4b6c5b
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R5 uses generic descriptor «чужаком» once alongside «надзиратель» (no personal name).
+
+ID: item_922bd9
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3 place before time in «Хребет перешли ночью?»; R6 visual «поднял глаза... серой грудой... светились» precedes auditory «было слышно, как потихоньку стекает вода» in the same paragraph.
+
+ID: item_3b4cfd
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2 mixed use (first line dash-dialogue, rest guillemets); R4 trailing «***» at end of single continuous scene; R6 borderline visual «не видел надзирателя» precedes auditory «Голос его был деловой» in the same paragraph.",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

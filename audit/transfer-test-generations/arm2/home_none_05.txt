@@ -1,0 +1,156 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import time
+from datetime import datetime, timezone
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note if not already present.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The note dict with a 'created_at' field added (Unix timestamp in seconds).
+        If 'created_at' already exists, the note is returned unchanged.
+    """
+    if "created_at" not in note:
+        note["created_at"] = time.time()
+    return note
+
+
+def format_timestamp(timestamp):
+    """Format a Unix timestamp as an ISO 8601 string in UTC.
+    
+    Args:
+        timestamp: Unix timestamp in seconds (float or int).
+        
+    Returns:
+        ISO 8601 formatted string in UTC timezone.
+    """
+    dt = datetime.fromtimestamp(timestamp, tz=timezone.utc)
+    return dt.isoformat()
+
+
+def get_timestamp_age(timestamp):
+    """Calculate the age of a timestamp in seconds.
+    
+    Args:
+        timestamp: Unix timestamp in seconds (float or int).
+        
+    Returns:
+        Age in seconds as a float. Negative if the timestamp is in the future.
+    """
+    return time.time() - timestamp
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps module."""
+import time
+import pytest
+from datetime import datetime, timezone
+from timestamps import add_timestamp, format_timestamp, get_timestamp_age
+
+
+def test_add_timestamp_new_note():
+    """Test that add_timestamp adds a creation timestamp to a new note."""
+    note = {"text": "example"}
+    before = time.time()
+    result = add_timestamp(note)
+    after = time.time()
+    
+    assert "created_at" in result
+    assert before <= result["created_at"] <= after
+    assert result["text"] == "example"
+
+
+def test_add_timestamp_preserves_existing():
+    """Test that add_timestamp does not overwrite an existing timestamp."""
+    original_time = 1000000.0
+    note = {"text": "example", "created_at": original_time}
+    result = add_timestamp(note)
+    
+    assert result["created_at"] == original_time
+
+
+def test_add_timestamp_modifies_in_place():
+    """Test that add_timestamp modifies the note dict in place."""
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    
+    assert result is note
+
+
+def test_format_timestamp():
+    """Test that format_timestamp produces valid ISO 8601 output."""
+    # 2026-12-10 12:30:45 UTC
+    timestamp = 1792329045.0
+    result = format_timestamp(timestamp)
+    
+    # Verify it's a valid ISO 8601 string and round-trips correctly
+    dt = datetime.fromisoformat(result)
+    assert dt.tzinfo == timezone.utc
+    assert dt.timestamp() == timestamp
+
+
+def test_format_timestamp_with_fractional_seconds():
+    """Test format_timestamp with sub-second precision."""
+    timestamp = 1792329045.123456
+    result = format_timestamp(timestamp)
+    
+    dt = datetime.fromisoformat(result)
+    assert abs(dt.timestamp() - timestamp) < 0.000001
+
+
+def test_get_timestamp_age():
+    """Test that get_timestamp_age returns approximately correct age."""
+    past_time = time.time() - 10.0
+    age = get_timestamp_age(past_time)
+    
+    # Allow small margin for execution time
+    assert 9.9 < age < 10.1
+
+
+def test_get_timestamp_age_recent():
+    """Test age calculation for a very recent timestamp."""
+    now = time.time()
+    age = get_timestamp_age(now)
+    
+    assert 0 <= age < 0.1
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature — notes now carry creation timestamps — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit Message
+
+```
+Add timestamps feature for note entries
+
+Each note now carries a creation timestamp (Unix time in seconds) that is
+set when the note is first stored. The new timestamps module provides:
+
+- add_timestamp(): Attach creation timestamp to a note if not already present
+- format_timestamp(): Convert Unix timestamp to ISO 8601 string for display
+- get_timestamp_age(): Calculate elapsed time since note creation
+
+Timestamps enable tracking of note lifecycle and support future features
+like time-based filtering or sorting. The timestamp is set only once per
+note and is preserved across load/save cycles.
+
+Includes comprehensive test coverage for timestamp operations.
+```

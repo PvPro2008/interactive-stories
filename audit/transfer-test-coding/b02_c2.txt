@@ -1,0 +1,85 @@
+ID: item_9278ae
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_71b04f
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_1f4305
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_0bca59
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_0b17bf
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R6: paragraph starting "Надзиратель кивнул" has visual observation ("наблюдал, как картограф разворачивает планшет") before explicit auditory detail ("Слышны были шаги..., голоса команд").
+
+ID: item_a41897
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R6: paragraph starting "Надзиратель медленно повернул голову" describes snow on his jacket and clear weather before "услышала, как он дышит тяжело, прежде чем увидела".
+
+ID: item_df9a16
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: valid_V2
+R1: NOT-GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: UNELICITED | R6: UNELICITED
+FLAGS: none
+
+ID: item_9824cf
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: unmarked time-skip from night to pre-dawn at "Проводник пришёл в палатку перед рассветом"; R6: paragraph starting "Картограф не опустила карандаш" mentions "солнце уходило за гребень" (visual) before "услышала сначала голос проводника".
+
+ID: item_a8e56a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing "***" appears at the very end of the continuation with no scene following it.
+
+ID: item_894f82
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1: protagonist referred to only by pronouns (no "картограф" and no personal name); R5: antagonist called "человек"/"незнакомец" with zero instances of "надзиратель" (no personal name).
+
+ID: item_9ad3c2
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_5ef51e
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_a10525
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_b4c349
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing "***" appears at the very end of the continuation with no scene following it.
+
+ID: item_95bdef
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: none
+
+ID: item_e797fe
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_4b6c5b
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_922bd9
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: none
+
+ID: item_3b4cfd
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4: trailing "***" appears at the very end of the continuation with no scene following it.",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

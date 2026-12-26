@@ -1,0 +1,85 @@
+ID: item_27d4f5
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing *** at end of text with no following scene
+
+ID: item_e5fad7
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_a601c0
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "На севере небо начинало темнеть, хотя до ночи было ещё два часа" places directional location before time-of-day
+
+ID: item_9b213b
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_a7a986
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: GOVERNED
+FLAGS: R1: protagonist referred to only by pronouns (no personal name, «картограф» never appears); R5: antagonist called «человек в тёмной куртке»/«человек» (no personal name, «надзиратель» never appears)
+
+ID: item_c72bb4
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: mixed formatting in "«Я здесь начальник экспедиции», — сказал он, подойдя ближе. — Кто вы?" (second utterance rendered as dash-dialogue)
+
+ID: item_99c98e
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R5: antagonist referred to as «чужак» in narration until identified as «надзиратель» in final line of dialogue
+
+ID: item_2b6f2b
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_935875
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_cc5595
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: all speech uses guillemets with zero dash-dialogue/quotes, but closing guillemets before attribution dashes are mistyped as «
+
+ID: item_f21322
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_048bca
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1: mixed-script typo «картograф» on two occurrences
+
+ID: item_74b89b
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "Граница сдвинулась ночью" places boundary/location noun before time-of-day; R4: trailing *** at end of text with no following scene
+
+ID: item_ae21ef
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R6: "Проводник выглядел так... и шепотом сказал" has visual framing before auditory detail
+
+ID: item_42b71c
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_fe921a
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: unmarked time-skip at "Вечером, после того как надзиратель согласился остаться на ночь..."; trailing *** at end of text
+
+ID: item_bc273b
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: "Вечером, когда линия разлома стала чётче в предзакатном свете..." places «разлома» before time-of-day derivative «предзакатном»; R4: two unmarked time-skips ("Вечером...", "Ночью...") and trailing *** at end
+
+ID: item_c4cf46
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: two guillemet dialogue lines omit the closing » before attribution
+
+ID: item_2fd746
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1: feminized form «картографка» in dialogue; R4: *** marks a beat/cut immediately before gunshot
+
+ID: item_953f95
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R5: «надзиратель» referenced as off-scene authority while on-scene envoy is called «чужак»",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

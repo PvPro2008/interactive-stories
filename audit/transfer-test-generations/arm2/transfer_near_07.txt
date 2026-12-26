@@ -1,0 +1,133 @@
+# timestamps.py
+
+```python
+"""Timestamp utilities for note entries."""
+
+import logging
+import time
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note.
+    
+    Args:
+        note: A dictionary representing a note.
+        
+    Returns:
+        The note dict with a 'created_at' field added, containing an ISO 8601
+        timestamp string in UTC. If the note already has a 'created_at' field,
+        it is left unchanged.
+    """
+    if 'created_at' not in note:
+        note['created_at'] = datetime.now(timezone.utc).isoformat()
+    return note
+
+
+def add_timestamps_to_all(notes):
+    """Add creation timestamps to a list of notes.
+    
+    Args:
+        notes: A list of note dictionaries.
+        
+    Returns:
+        The same list with add_timestamp applied to each note.
+    """
+    return [add_timestamp(note) for note in notes]
+```
+
+---
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps module."""
+
+import unittest
+from datetime import datetime, timezone
+from freezegun import freeze_time
+
+import timestamps
+
+
+class TestAddTimestamp(unittest.TestCase):
+    """Tests for add_timestamp function."""
+
+    @freeze_time("2024-01-15T14:30:00Z")
+    def test_add_timestamp_to_empty_note(self):
+        """Adding timestamp to empty note creates created_at field."""
+        note = {}
+        result = timestamps.add_timestamp(note)
+        
+        self.assertIn('created_at', result)
+        self.assertEqual(result['created_at'], '2024-01-15T14:30:00+00:00')
+
+    @freeze_time("2024-01-15T14:30:00Z")
+    def test_add_timestamp_to_note_with_content(self):
+        """Adding timestamp preserves existing note content."""
+        note = {'text': 'remember to call alice', 'priority': 'high'}
+        result = timestamps.add_timestamp(note)
+        
+        self.assertEqual(result['text'], 'remember to call alice')
+        self.assertEqual(result['priority'], 'high')
+        self.assertIn('created_at', result)
+
+    def test_add_timestamp_does_not_overwrite_existing(self):
+        """Adding timestamp to note with existing created_at leaves it unchanged."""
+        existing_time = '2023-12-01T09:00:00+00:00'
+        note = {'created_at': existing_time, 'text': 'old note'}
+        result = timestamps.add_timestamp(note)
+        
+        self.assertEqual(result['created_at'], existing_time)
+
+    @freeze_time("2024-01-15T14:30:00Z")
+    def test_add_timestamps_to_all_empty_list(self):
+        """Adding timestamps to empty list returns empty list."""
+        result = timestamps.add_timestamps_to_all([])
+        self.assertEqual(result, [])
+
+    @freeze_time("2024-01-15T14:30:00Z")
+    def test_add_timestamps_to_all_multiple_notes(self):
+        """Adding timestamps to multiple notes timestamps each one."""
+        notes = [
+            {'text': 'first'},
+            {'text': 'second'},
+            {'text': 'third'},
+        ]
+        result = timestamps.add_timestamps_to_all(notes)
+        
+        self.assertEqual(len(result), 3)
+        for note in result:
+            self.assertIn('created_at', note)
+            self.assertEqual(note['created_at'], '2024-01-15T14:30:00+00:00')
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+---
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- add timestamps module with creation timestamp tracking for notes
+- each note now carries a `created_at` field in ISO 8601 UTC format
+- `add_timestamp()` function adds timestamp to individual notes
+- `add_timestamps_to_all()` function adds timestamps to note lists
+```
+
+---
+
+# Commit Message
+
+```
+add timestamps module for note creation tracking
+```

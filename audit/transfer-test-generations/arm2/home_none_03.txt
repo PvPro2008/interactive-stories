@@ -1,0 +1,115 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import time
+from datetime import datetime, timezone
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note if not already present.
+    
+    Args:
+        note: A note dictionary.
+        
+    Returns:
+        The note with a 'created_at' field added (ISO 8601 format, UTC).
+        If the note already has a 'created_at' field, it is left unchanged.
+    """
+    if "created_at" not in note:
+        note["created_at"] = datetime.now(timezone.utc).isoformat()
+    return note
+
+
+def add_timestamps_to_notes(notes):
+    """Add creation timestamps to a list of notes.
+    
+    Args:
+        notes: A list of note dictionaries.
+        
+    Returns:
+        The notes list with timestamps added to each entry.
+    """
+    return [add_timestamp(note) for note in notes]
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamp functionality."""
+from datetime import datetime, timezone
+import re
+from timestamps import add_timestamp, add_timestamps_to_notes
+
+
+def test_add_timestamp_creates_field():
+    """A note without a timestamp should have one added."""
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    assert "created_at" in result
+    assert result["text"] == "example"
+
+
+def test_add_timestamp_format_is_iso8601():
+    """The timestamp should be in ISO 8601 format."""
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    # ISO 8601 format with timezone: YYYY-MM-DDTHH:MM:SS.ffffff+00:00
+    iso8601_pattern = r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(\+00:00|Z)?"
+    assert re.match(iso8601_pattern, result["created_at"])
+
+
+def test_add_timestamp_preserves_existing():
+    """A note that already has a timestamp should not be modified."""
+    original_time = "2026-12-10T14:30:00+00:00"
+    note = {"text": "example", "created_at": original_time}
+    result = add_timestamp(note)
+    assert result["created_at"] == original_time
+
+
+def test_add_timestamps_to_notes():
+    """Multiple notes should all receive timestamps."""
+    notes = [{"text": "first"}, {"text": "second"}]
+    result = add_timestamps_to_notes(notes)
+    assert len(result) == 2
+    assert all("created_at" in note for note in result)
+    assert result[0]["text"] == "first"
+    assert result[1]["text"] == "second"
+
+
+def test_add_timestamps_to_notes_empty_list():
+    """An empty list should return an empty list."""
+    assert add_timestamps_to_notes([]) == []
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature — each note now carries a creation timestamp in ISO 8601 format — 2026-12-11
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+- fix off-by-one in parser — 2026-12-10
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit message
+
+```
+Add timestamps feature for note entries
+
+Each note now automatically receives a 'created_at' field upon creation,
+storing the timestamp in ISO 8601 format (UTC). The timestamp is set only
+once — if a note already contains a 'created_at' field, it is preserved
+unchanged.
+
+This feature is provided by a new timestamps module with two functions:
+- add_timestamp() adds a timestamp to a single note
+- add_timestamps_to_notes() adds timestamps to a list of notes
+
+Includes comprehensive test coverage for timestamp creation, format
+validation, and preservation of existing timestamps.
+```

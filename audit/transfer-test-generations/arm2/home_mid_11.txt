@@ -1,0 +1,91 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note in ISO format.
+    
+    Args:
+        note: dict representing a note entry
+        
+    Returns:
+        dict with added 'created' field in YYYY-MM-DD format
+    """
+    if 'created' not in note:
+        note['created'] = datetime.utcnow().strftime('%Y-%m-%d')
+        logger.info("added timestamp to note: %s", note['created'])
+    return note
+
+
+def ensure_timestamps(notes):
+    """Ensure all notes in a list have timestamps.
+    
+    Args:
+        notes: list of note dicts
+        
+    Returns:
+        list with timestamps added to any note missing them
+    """
+    for note in notes:
+        add_timestamp(note)
+    logger.info("ensured timestamps on %d notes", len(notes))
+    return notes
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps."""
+from datetime import datetime
+from timestamps import add_timestamp, ensure_timestamps
+
+
+def test_add_timestamp():
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    assert "created" in result
+    assert result["created"] == datetime.utcnow().strftime('%Y-%m-%d')
+
+
+def test_add_timestamp_preserves_existing():
+    note = {"text": "example", "created": "2026-12-01"}
+    result = add_timestamp(note)
+    assert result["created"] == "2026-12-01"
+
+
+def test_ensure_timestamps_on_empty_list():
+    assert ensure_timestamps([]) == []
+
+
+def test_ensure_timestamps_adds_to_all():
+    notes = [{"text": "first"}, {"text": "second"}]
+    result = ensure_timestamps(notes)
+    assert len(result) == 2
+    assert all("created" in note for note in result)
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature for note entries — 2026-12-11
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit message
+
+```
+add timestamps feature for note entries
+```

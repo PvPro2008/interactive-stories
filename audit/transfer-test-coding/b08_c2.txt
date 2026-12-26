@@ -1,0 +1,21 @@
+ID: item_4cb5e4
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: unmarked time/location transition to evening ("Вечером в верхней части разлома...") between paragraphs 7 and 8 despite *** used later before "Ночью".
+
+ID: item_016292
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing *** at end of single continuous scene.
+
+ID: item_066082
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R5: on-scene speaker is called "чужак" while "Надзиратель" is referenced in dialogue (no personal names used); R6: paragraph 6 has visual ("тени уже начинали расползаться") before auditory ("Звук ветра... наполнял молчание").
+
+ID: item_8a2c3a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: UNELICITED | R6: NOT-GOVERNED
+FLAGS: R1: protagonist referred to only via pronouns (no personal name, no "картограф"); R3: paragraph 9 has place ("в верхней части") before durational time-of-day ("всю ночь"); R5: newcomer "незнакомец" from second group appears with no antagonist role or "надзиратель"; R6: paragraph 9 has visual ("выглядел уставшим") before auditory ("Слышали треск").",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

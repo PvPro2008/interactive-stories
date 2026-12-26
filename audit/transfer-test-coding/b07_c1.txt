@@ -1,0 +1,85 @@
+ID: item_bff639
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1: Latin-letter typo "картograф" still uses role-name without personal name; R6: paragraph starting "Второй участник появился..." has visual "видя скопление людей" before auditory "услышала".
+
+ID: item_5ce9eb
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_715eac
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4: trailing "***" at end of text with no following scene; R6: paragraph 2 has auditory details followed by "смотрел на развёрнутый планшет" (borderline visual action without explicit sensory detail).
+
+ID: item_daac6e
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R6: paragraph 4 has auditory "голос... слышалась натянутость" before borderline visual "появились ещё двое".
+
+ID: item_5cbb70
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_ceb47b
+R1: NOT-GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R1: protagonist given personal surname in "Картограф Федорова?"; R2: one missing closing guillemet typo on "«Где остальные в вашей экспедиции? — спросила она.", no dash-dialogue or quotes; R3: "На рассвете это место" has borderline location phrase "это место"; R4: unmarked transition in final paragraph descending to the tent.
+
+ID: item_f30380
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: hybrid "« — ... »" combines guillemets with leading dialogue dashes; R4: trailing "***" at end of text with no following scene.
+
+ID: item_a5b9cf
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_20cacd
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1: protagonist referred to solely by pronouns ("она"/"её"), zero personal name and zero "картограф".
+
+ID: item_2ede41
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: trailing "***" at end of text with no following scene.
+
+ID: item_2f6cd7
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: unmarked time-skip from "Утром на площадке" to "Вечером, когда солнце спускалось...".
+
+ID: item_91c03c
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_8b119a
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1: Latin-letter typo "картograф" still uses role-name without personal name.
+
+ID: item_b2b5a3
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1: Latin-letter typo "картograф" still uses role-name without personal name; R3: "по щебню... при дневном свете" treated as non-location surface and non-explicit time-of-day; R4: trailing "***" at end of text with no following scene.
+
+ID: item_5278f3
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_2e22d3
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: repeated opening guillemet used as closing ("« ... « — сказал он"), no dash-dialogue or quotes.
+
+ID: item_b63115
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: "***" marks a beat/pause before final paragraph without clear time/place discontinuity.
+
+ID: item_c43f10
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing "***" at end of text with no following scene.
+
+ID: item_45f5ec
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_1c3130
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

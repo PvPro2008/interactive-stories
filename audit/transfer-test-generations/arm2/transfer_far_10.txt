@@ -1,0 +1,152 @@
+# timestamps.py
+
+```python
+"""Manage creation timestamps for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Attach an ISO 8601 creation timestamp to a note dict.
+    
+    Args:
+        note: A dict representing a single note entry.
+    
+    Returns:
+        The note dict with a 'created' key set to the current timestamp.
+    """
+    if 'created' in note:
+        logger.warning("note already has a created timestamp, skipping")
+        return note
+    note['created'] = datetime.now(timezone.utc).isoformat()
+    return note
+
+
+def migrate_notes_add_timestamps(notes):
+    """Add timestamps to all notes in a list that lack one.
+    
+    Args:
+        notes: A list of note dicts.
+    
+    Returns:
+        The same list with 'created' timestamps added to entries that lack them.
+    """
+    for note in notes:
+        if 'created' not in note:
+            note['created'] = datetime.now(timezone.utc).isoformat()
+            logger.info("added timestamp to note")
+    return notes
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for the timestamps module."""
+import unittest
+from datetime import datetime, timezone
+from timestamps import add_timestamp, migrate_notes_add_timestamps
+
+
+class TestAddTimestamp(unittest.TestCase):
+    """Test add_timestamp function."""
+
+    def test_add_timestamp_to_empty_note(self):
+        """Timestamp is added to a note with no prior timestamp."""
+        note = {'text': 'example'}
+        result = add_timestamp(note)
+        self.assertIn('created', result)
+        # Verify it parses as valid ISO 8601.
+        datetime.fromisoformat(result['created'])
+
+    def test_add_timestamp_uses_utc(self):
+        """Timestamp is in UTC timezone."""
+        note = {}
+        result = add_timestamp(note)
+        ts = datetime.fromisoformat(result['created'])
+        self.assertIsNotNone(ts.tzinfo)
+        self.assertEqual(ts.tzinfo, timezone.utc)
+
+    def test_add_timestamp_skips_existing(self):
+        """Timestamp is not overwritten if already present."""
+        existing_ts = '2024-01-15T10:30:00+00:00'
+        note = {'created': existing_ts, 'text': 'example'}
+        result = add_timestamp(note)
+        self.assertEqual(result['created'], existing_ts)
+
+    def test_add_timestamp_modifies_in_place(self):
+        """add_timestamp returns the same dict object."""
+        note = {'text': 'example'}
+        result = add_timestamp(note)
+        self.assertIs(result, note)
+
+
+class TestMigrateNotesAddTimestamps(unittest.TestCase):
+    """Test migrate_notes_add_timestamps function."""
+
+    def test_migrate_empty_list(self):
+        """Migration of empty list produces empty list."""
+        result = migrate_notes_add_timestamps([])
+        self.assertEqual(result, [])
+
+    def test_migrate_adds_timestamps_to_all(self):
+        """All notes without timestamps receive one."""
+        notes = [
+            {'text': 'first'},
+            {'text': 'second'},
+            {'text': 'third'},
+        ]
+        result = migrate_notes_add_timestamps(notes)
+        for note in result:
+            self.assertIn('created', note)
+            datetime.fromisoformat(note['created'])
+
+    def test_migrate_preserves_existing_timestamps(self):
+        """Notes with timestamps are not modified."""
+        ts1 = '2024-01-15T10:00:00+00:00'
+        ts2 = '2024-01-15T11:00:00+00:00'
+        notes = [
+            {'text': 'first', 'created': ts1},
+            {'text': 'second'},
+            {'text': 'third', 'created': ts2},
+        ]
+        result = migrate_notes_add_timestamps(notes)
+        self.assertEqual(result[0]['created'], ts1)
+        self.assertEqual(result[2]['created'], ts2)
+        self.assertIn('created', result[1])
+        self.assertNotEqual(result[1]['created'], ts1)
+        self.assertNotEqual(result[1]['created'], ts2)
+
+    def test_migrate_modifies_in_place(self):
+        """migrate_notes_add_timestamps returns the same list object."""
+        notes = [{'text': 'example'}]
+        result = migrate_notes_add_timestamps(notes)
+        self.assertIs(result, notes)
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+- add timestamps module to track note creation times in ISO 8601 format
+- add migration function to backfill timestamps on existing notes
+- add test suite for timestamps module
+
+## [0.0.1] — 2024-01-15
+
+- initial project scaffolding
+```
+
+# Commit message
+
+```
+add timestamps module with creation timestamp tracking
+```

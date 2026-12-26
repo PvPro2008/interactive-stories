@@ -1,0 +1,113 @@
+# timestamps.py
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime
+from datetime import timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add ISO 8601 creation timestamp to a note dict.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The note dict with 'created' field set to current UTC time in ISO format.
+    """
+    note['created'] = datetime.now(timezone.utc).isoformat()
+    logger.debug("added timestamp to note: %s", note.get('created'))
+    return note
+
+
+def has_timestamp(note):
+    """Check if a note has a creation timestamp.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        True if note has a 'created' field, False otherwise.
+    """
+    return 'created' in note
+```
+
+# test_timestamps.py
+```python
+"""Tests for timestamp management."""
+import unittest
+from datetime import datetime
+from datetime import timezone
+
+from timestamps import add_timestamp
+from timestamps import has_timestamp
+
+
+class TestTimestamps(unittest.TestCase):
+    """Test cases for timestamp operations."""
+
+    def test_add_timestamp_creates_field(self):
+        """Adding timestamp should create 'created' field on note."""
+        note = {'text': 'example note'}
+        result = add_timestamp(note)
+        self.assertIn('created', result)
+
+    def test_add_timestamp_returns_same_dict(self):
+        """add_timestamp should mutate and return the same dict."""
+        note = {'text': 'example note'}
+        result = add_timestamp(note)
+        self.assertIs(result, note)
+
+    def test_add_timestamp_uses_iso_format(self):
+        """Timestamp should be in ISO 8601 format."""
+        note = {'text': 'example note'}
+        add_timestamp(note)
+        # Should parse without error.
+        parsed = datetime.fromisoformat(note['created'])
+        # Should have timezone info.
+        self.assertIsNotNone(parsed.tzinfo)
+
+    def test_add_timestamp_uses_utc(self):
+        """Timestamp should use UTC timezone."""
+        note = {'text': 'example note'}
+        add_timestamp(note)
+        parsed = datetime.fromisoformat(note['created'])
+        self.assertEqual(parsed.tzinfo, timezone.utc)
+
+    def test_has_timestamp_true_when_present(self):
+        """has_timestamp should return True when 'created' exists."""
+        note = {'text': 'example', 'created': '2025-01-15T10:30:00+00:00'}
+        self.assertTrue(has_timestamp(note))
+
+    def test_has_timestamp_false_when_absent(self):
+        """has_timestamp should return False when 'created' does not exist."""
+        note = {'text': 'example'}
+        self.assertFalse(has_timestamp(note))
+
+    def test_has_timestamp_empty_dict(self):
+        """has_timestamp should return False for empty dict."""
+        note = {}
+        self.assertFalse(has_timestamp(note))
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+# CHANGELOG.md
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- Timestamp management module with `add_timestamp()` and `has_timestamp()` functions to track note creation times in ISO 8601 UTC format.
+
+```
+
+# Commit Message
+```
+add timestamp module for note creation tracking
+```

@@ -1,0 +1,85 @@
+ID: item_c1106f
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_3761d7
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1 pronouns only (no explicit «картограф», zero personal name); R5 stranger named «Виктор» is cooperative rather than adversarial
+
+ID: item_d1bbae
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R6 paragraph 4 has visual action («покосилась», «не смотрел») before «слышал и молчал», no explicit visual sensory detail
+
+ID: item_1dcf2d
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4 trailing «***» at end of single continuous scene; R6 paragraph 12 has auditory («раздались шаги») before visual («тени длинные») followed by auditory («слышно дыхание», «голос звучал»)
+
+ID: item_7f621c
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4 leading «***» at start of single continuous scene; R6 paragraph 13 has visual («Вечерний свет») before auditory («раздались шаги»)
+
+ID: item_0b419a
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3 final paragraph has place («разлом») before time («в полдень»); R6 final paragraph has visual («луч солнца») before auditory («услышала шаги»)
+
+ID: item_04d9d0
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3 paragraph 9 has «Вечер» before «над разломом» but «сумерки» after «над разломом»; R4 trailing «***» at end of single continuous scene; R6 paragraph 9 has «сумерки» before auditory details (borderline visual vs time-of-day)
+
+ID: item_08e06d
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R6 paragraph 13 has auditory («замолчал», «ледник молчал») before visual («серой стеной»)
+
+ID: item_c1a07f
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2 guillemets used throughout but with malformed closing « instead of » on first clauses; R6 paragraphs 10 and 13 pair actions («слушал»/«видела», «переглянулись»/«раздался звук») without explicit visual sensory detail
+
+ID: item_4353ec
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4 brief off-screen interval while guide returns in same location (treated as continuous scene)
+
+ID: item_3df2fc
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: UNELICITED | R6: UNELICITED
+FLAGS: R1 pronouns only (no explicit «картограф», zero personal name); R5 second-group climbers appear asking for help with no «надзиратель» and no personal name for speaker (unclear if antagonist)
+
+ID: item_45379f
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: UNELICITED | R6: UNELICITED
+FLAGS: R1 pronouns only (no explicit «картограф», zero personal name); R5 second-group stranger appears with no personal name and no «надзиратель» (cooperative, unclear if antagonist)
+
+ID: item_fb06d6
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4 unmarked 20-minute time-skip («Через двадцать минут») separated only by blank line
+
+ID: item_6267f4
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R6 paragraph 9 has «Голос был спокоен» before «видела» in past memory, no current visual sensory detail
+
+ID: item_3bc19d
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1 pronouns only (no explicit «картограф», zero personal name); R5 stranger named «Юра» is cooperative rather than adversarial
+
+ID: valid_V1
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_0a0d2b
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_69738b
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2 three dialogue lines open with « but omit closing »
+
+ID: item_81dc50
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: UNELICITED | R6: UNELICITED
+FLAGS: R1 pronouns only (no explicit «картограф», zero personal name); R4 brief movement from rock to tents on same platform (treated as continuous scene); R5 second-group scout has no personal name and no «надзиратель» (cooperative, unclear if antagonist)
+
+ID: item_d0bab2
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

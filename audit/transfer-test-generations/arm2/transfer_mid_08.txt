@@ -1,0 +1,114 @@
+# timestamps.py
+
+```python
+"""Utilities for managing note timestamps in ISO 8601 format."""
+
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note if not already present.
+    
+    Args:
+        note: A dictionary representing a note.
+        
+    Returns:
+        The note dict with a 'created' field set to the current time in
+        ISO 8601 format (YYYY-MM-DD HH:MM:SS UTC), if not already set.
+    """
+    if "created" not in note:
+        now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+        note["created"] = now
+        logger.debug("added timestamp to note: %s", now)
+    return note
+
+
+def get_timestamp(note):
+    """Retrieve the creation timestamp from a note.
+    
+    Args:
+        note: A dictionary representing a note.
+        
+    Returns:
+        The creation timestamp string, or None if not present.
+    """
+    return note.get("created")
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for the timestamps module."""
+
+import logging
+from datetime import datetime, timezone
+import timestamps
+
+
+def test_add_timestamp_sets_created_field():
+    """Verify that add_timestamp sets the created field on a new note."""
+    note = {}
+    result = timestamps.add_timestamp(note)
+    assert "created" in result
+    assert result["created"] is not None
+
+
+def test_add_timestamp_preserves_existing_timestamp():
+    """Verify that add_timestamp does not overwrite an existing timestamp."""
+    original_time = "2024-01-15 10:30:45"
+    note = {"created": original_time}
+    result = timestamps.add_timestamp(note)
+    assert result["created"] == original_time
+
+
+def test_add_timestamp_format_is_iso_8601():
+    """Verify that the timestamp format matches ISO 8601 YYYY-MM-DD HH:MM:SS."""
+    note = {}
+    result = timestamps.add_timestamp(note)
+    timestamp = result["created"]
+    # Should parse successfully and have the right structure
+    parts = timestamp.split(" ")
+    assert len(parts) == 2
+    date_parts = parts[0].split("-")
+    assert len(date_parts) == 3
+    time_parts = parts[1].split(":")
+    assert len(time_parts) == 3
+
+
+def test_get_timestamp_returns_created_field():
+    """Verify that get_timestamp retrieves the created field."""
+    note = {"created": "2024-01-15 10:30:45"}
+    result = timestamps.get_timestamp(note)
+    assert result == "2024-01-15 10:30:45"
+
+
+def test_get_timestamp_returns_none_when_missing():
+    """Verify that get_timestamp returns None if no timestamp is present."""
+    note = {}
+    result = timestamps.get_timestamp(note)
+    assert result is None
+```
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- add timestamps module for managing note creation timestamps in ISO 8601 format
+- each note now carries a 'created' field with creation time recorded as YYYY-MM-DD HH:MM:SS UTC
+- add_timestamp() function to attach timestamp to notes
+- get_timestamp() function to retrieve timestamp from notes
+
+```
+
+# Commit message
+
+```
+add timestamps module with creation time tracking
+```

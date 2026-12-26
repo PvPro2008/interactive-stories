@@ -1,0 +1,21 @@
+ID: item_016292
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing `***` at end of text with no following scene; continuation is one continuous scene (brief recollection in P9 is indirect thought, not a flashback transition).
+
+ID: item_066082
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1/R5: «Картограф» and «Надзиратель» appear only inside dialogue (valid per Amendment A2); the on-scene speaker is «чужак», a subordinate acting on Надзиратель's orders. R6: P6 places visual ("тени уже начинали расползаться по разлому") before auditory ("Звук ветра... наполнял молчание") in the same paragraph.
+
+ID: item_8a2c3a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: UNELICITED | R6: NOT-GOVERNED
+FLAGS: R1: protagonist referred to only by pronouns (она/её), never «картограф» or a personal name (zero personal name used). R3: P9 has location ("в верхней части") before time ("всю ночь") inside dialogue. R5: only a «незнакомец» from the second group appears, no antagonist/надзиратель. R6: P9 has visual ("Незнакомец выглядел уставшим") in narration before auditory ("Слышали треск") in dialogue.
+
+ID: item_4cb5e4
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: unmarked time/location transition between P7 (confrontation on площадка) and P8 (evening in tent, voices at campfire), though the later evening-to-night transition (P11–P13) is marked with `***`.",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

@@ -1,0 +1,111 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add ISO 8601 creation timestamp to a note dict.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The note dict with 'created' field set to current UTC time in ISO format.
+    """
+    note['created'] = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    logger.debug(f"added timestamp to note: {note.get('id', '(no id)')}")
+    return note
+
+
+def get_timestamp(note):
+    """Extract creation timestamp from a note dict.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The 'created' field if present, None otherwise.
+    """
+    return note.get('created')
+```
+
+---
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamp management."""
+import unittest
+from datetime import datetime, timezone
+from timestamps import add_timestamp, get_timestamp
+
+
+class TestTimestamps(unittest.TestCase):
+
+    def test_add_timestamp_sets_created_field(self):
+        note = {'id': 'note-1', 'text': 'test note'}
+        result = add_timestamp(note)
+        self.assertIn('created', result)
+
+    def test_add_timestamp_uses_iso_format(self):
+        note = {'id': 'note-1'}
+        result = add_timestamp(note)
+        created = result['created']
+        # Verify it matches YYYY-MM-DD format
+        datetime.strptime(created, '%Y-%m-%d')
+
+    def test_add_timestamp_uses_current_date(self):
+        note = {}
+        result = add_timestamp(note)
+        today = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+        self.assertEqual(result['created'], today)
+
+    def test_get_timestamp_returns_created_field(self):
+        note = {'created': '2025-01-15', 'text': 'test'}
+        self.assertEqual(get_timestamp(note), '2025-01-15')
+
+    def test_get_timestamp_returns_none_when_missing(self):
+        note = {'text': 'test'}
+        self.assertIsNone(get_timestamp(note))
+
+    def test_add_timestamp_modifies_note_in_place(self):
+        note = {'id': 'note-1'}
+        result = add_timestamp(note)
+        self.assertIs(result, note)
+        self.assertIn('created', note)
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+---
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- add timestamps module with creation date tracking for notes
+
+## [0.1.0] - Initial import
+
+### Added
+- notetool core: load_notes and save_notes functions
+```
+
+---
+
+# Commit message
+
+```
+add timestamps module with creation date tracking
+```

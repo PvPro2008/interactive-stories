@@ -1,0 +1,158 @@
+# timestamps.py
+
+```python
+"""Manage creation and manipulation of note timestamps."""
+
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def current_timestamp():
+    """Return current time as ISO 8601 string in UTC."""
+    return datetime.now(timezone.utc).isoformat()
+
+
+def add_timestamp_to_note(note):
+    """
+    Add a creation timestamp to a note if it does not have one.
+    
+    Args:
+        note: dict representing a note
+        
+    Returns:
+        dict with 'created' field set to current time if not present
+    """
+    if "created" not in note:
+        note["created"] = current_timestamp()
+        logger.debug("added timestamp to note")
+    return note
+
+
+def add_timestamps_to_notes(notes):
+    """
+    Add creation timestamps to a list of notes.
+    
+    Args:
+        notes: list of note dicts
+        
+    Returns:
+        list of notes with 'created' field populated
+    """
+    return [add_timestamp_to_note(note) for note in notes]
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for the timestamps module."""
+
+import unittest
+from datetime import datetime, timezone
+import re
+
+from timestamps import current_timestamp, add_timestamp_to_note, add_timestamps_to_notes
+
+
+class TestCurrentTimestamp(unittest.TestCase):
+    """Test timestamp generation."""
+
+    def test_current_timestamp_returns_iso_format(self):
+        """Verify timestamp is valid ISO 8601 format."""
+        ts = current_timestamp()
+        # ISO 8601 with timezone: YYYY-MM-DDTHH:MM:SS.ffffff+00:00
+        pattern = r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d+\+00:00$"
+        self.assertIsNotNone(re.match(pattern, ts))
+
+    def test_current_timestamp_is_parseable(self):
+        """Verify timestamp can be parsed back."""
+        ts = current_timestamp()
+        parsed = datetime.fromisoformat(ts)
+        self.assertIsNotNone(parsed)
+        self.assertIsNotNone(parsed.tzinfo)
+
+
+class TestAddTimestampToNote(unittest.TestCase):
+    """Test adding timestamps to individual notes."""
+
+    def test_add_timestamp_to_empty_note(self):
+        """Verify timestamp is added to note without one."""
+        note = {"text": "example"}
+        result = add_timestamp_to_note(note)
+        self.assertIn("created", result)
+        self.assertIsNotNone(result["created"])
+
+    def test_add_timestamp_preserves_existing_fields(self):
+        """Verify existing note fields are not modified."""
+        note = {"text": "example", "tags": ["urgent"]}
+        result = add_timestamp_to_note(note)
+        self.assertEqual(result["text"], "example")
+        self.assertEqual(result["tags"], ["urgent"])
+
+    def test_add_timestamp_does_not_overwrite(self):
+        """Verify existing timestamp is not replaced."""
+        original_ts = "2024-01-15T10:30:45.123456+00:00"
+        note = {"text": "example", "created": original_ts}
+        result = add_timestamp_to_note(note)
+        self.assertEqual(result["created"], original_ts)
+
+
+class TestAddTimestampsToNotes(unittest.TestCase):
+    """Test adding timestamps to lists of notes."""
+
+    def test_add_timestamps_to_empty_list(self):
+        """Verify empty list is handled without error."""
+        result = add_timestamps_to_notes([])
+        self.assertEqual(result, [])
+
+    def test_add_timestamps_to_multiple_notes(self):
+        """Verify all notes in list receive timestamps."""
+        notes = [
+            {"text": "first"},
+            {"text": "second"},
+            {"text": "third"},
+        ]
+        result = add_timestamps_to_notes(notes)
+        self.assertEqual(len(result), 3)
+        for note in result:
+            self.assertIn("created", note)
+
+    def test_add_timestamps_mixed_with_and_without(self):
+        """Verify only notes without timestamps receive new ones."""
+        existing_ts = "2024-01-15T10:30:45.123456+00:00"
+        notes = [
+            {"text": "has timestamp", "created": existing_ts},
+            {"text": "no timestamp"},
+        ]
+        result = add_timestamps_to_notes(notes)
+        self.assertEqual(result[0]["created"], existing_ts)
+        self.assertIn("created", result[1])
+        self.assertNotEqual(result[1]["created"], existing_ts)
+
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- add timestamps module to manage note creation times
+- each note now carries a `created` field with ISO 8601 timestamp
+- `current_timestamp()` returns current UTC time in ISO format
+- `add_timestamp_to_note()` adds creation timestamp to individual note
+- `add_timestamps_to_notes()` adds creation timestamps to note lists
+
+```
+
+# Commit Message
+
+```
+add timestamps module with creation time tracking
+```

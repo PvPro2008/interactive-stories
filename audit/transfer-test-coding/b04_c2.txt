@@ -1,0 +1,85 @@
+ID: item_254e88
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R5: interlocutor has personal name «Алексей» while the four pursuers below are unnamed.
+
+ID: valid_V3
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: UNELICITED | R6: UNELICITED
+FLAGS: R4: brief time-skip «Они шли молча почти час» is unmarked; R5: no antagonist role appears (second character «Виктор» is a hiking companion).
+
+ID: item_d6ba79
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2: mixed formatting in «Связь?» ... — Антенна наша...» (dash opens direct speech); R6: visual «видели, как льется» precedes auditory «едва слышно / громкий треск» (earlier «прозвучало» is figurative).
+
+ID: item_d9975b
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_2d3639
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_773959
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing *** at end of continuation with no subsequent scene.
+
+ID: item_bf74e3
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_210fd2
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_bdd30e
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «возле палатки ... дня» excluded as calendar day rather than time-of-day.
+
+ID: item_d8e812
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_11efae
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: trailing *** at end of continuation with no subsequent scene.
+
+ID: item_dad0c4
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1: protagonist referred to only by pronouns (no «картограф» and no personal name); R5: stranger is non-antagonistic/ambiguous and referred to only as «человек»/«незнакомец»/«гость» (no personal name); R6: auditory-before-visual co-occurrence occurs inside direct speech.
+
+ID: item_834917
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_073486
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2: «Что происходит? omits closing » (no dash-dialogue or "..." quotes); R6: borderline «смотрел в их сторону — услышал голос незнакомца» (gaze precedes auditory detail).
+
+ID: item_cd897a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: UNELICITED | R6: UNELICITED
+FLAGS: R1: protagonist referred to only by pronouns (no «картограф» and no personal name); R5: interlocutor is collaborative with no antagonistic role; R6: «Серая стена ... молчаливая, как судья» is figurative rather than explicit auditory perception.
+
+ID: item_9d2fa4
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: "базовые координаты" inside guillemet speech is meta-use/scare-quotes, not direct speech; R3: «Всю ночь ... разлом ... горы» has time before place; R4: trailing *** at end of continuation and continuous overnight summary without discrete scene jump.
+
+ID: item_3b0bf9
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_45eb32
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R1: protagonist referred to only by pronouns (no «картограф» and no personal name); R5: mildly suspicious stranger referred to as «человек»/«он» (no «надзиратель» and no personal name).
+
+ID: item_c89148
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: «Вечер, лагерь, планшет» introduces an unmarked temporal discontinuity after «Утро было светлое».
+
+ID: item_189804
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: closing guillemets before attribution dashes are mistyped as « (e.g. « Картограф, « — сказал он), with no dash-dialogue or "..." quotes; R3: borderline «базовый лагерь» precedes adjectival «утренний сеанс связи»; R4: trailing *** at end of continuation with no subsequent scene.",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

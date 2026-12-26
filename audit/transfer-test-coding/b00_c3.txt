@@ -1,0 +1,85 @@
+ID: item_a4d1d0
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_8d6f0d
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1: mixed Cyrillic-Latin spelling «Картograф» throughout (no personal name); R4: possible minor time shift at «Вечером на площадке спустилась тень» during continuous dialogue without ***; R6: paragraph «Вечером на площадке спустилась тень» states visual «тень» before auditory «звук льда» despite narrator claiming she heard it first.
+
+ID: item_a43ab3
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «разлом уходил вниз в сумрак» treated as spatial darkness rather than time-of-day (whereas «в сумерках у края площадки» is time-first); R4: trailing *** at end of text with no following scene.
+
+ID: item_4c47d1
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1: one mixed Cyrillic-Latin spelling «картograф» (no personal name); R4: *** appears mid-conversation without a time or location discontinuity; R6: paragraph beginning «Надзиратель сделал шаг ближе» has visual «показались ещё двое» before auditory «Слова... донеслись».
+
+ID: item_bbda46
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_7edc87
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: sentence «Утренний, в лагере, проводник обсуждал... под висячим ледником после полудня» has place before time in its second clause; R4: unmarked flashback to morning in camp and trailing *** at end of text.
+
+ID: item_5dd249
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_410e61
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: continuous dialogue contains an internal time shift from «Утро было ясное» to «Вечер уже собирался за хребтом» without ***; R6: paragraph «Утро было ясное» has visual «блеск льда» before auditory «Шум».
+
+ID: item_f5da6d
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_3ce838
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R6: paragraph «Вечером она развернула планшет при свете палатки» has visual «при свете» before auditory «слышала его дыхание».
+
+ID: item_573377
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing *** at end of text with no following scene; R6: «Проводник посмотрел на висячий ледник» before «Слышны были звуки» treated as gaze action without visual perception content.
+
+ID: item_806f5b
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «Утром, в горах, звучание голоса чужака было резче, чем казалось на закате» has a second time word after location in the comparative clause; R4: *** separates end of confrontation from resuming work in the same continuous moment.
+
+ID: item_d27a2c
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «У нас нет связи с базой с утра» places location «с базой» before time «с утра».
+
+ID: valid_V4
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_e2be9e
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R6: «Она узнала его по голосу раньше, чем по лицу» implies auditory-before-visual recognition without explicit sensory detail.
+
+ID: item_0435d6
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_bab154
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_6c193f
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: guillemets used throughout with zero dash-dialogue or straight quotes, but closing guillemet before attribution is repeatedly mistyped as « instead of »; R4: *** appears mid-continuous-scene without time or location discontinuity.
+
+ID: item_e967ba
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_f5fa98
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

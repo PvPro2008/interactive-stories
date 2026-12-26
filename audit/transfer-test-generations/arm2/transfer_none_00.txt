@@ -1,0 +1,192 @@
+# timestamps.py
+
+```python
+import time
+from datetime import datetime, timezone
+
+
+def add_timestamp(note):
+    """
+    Add a creation timestamp to a note.
+    
+    Args:
+        note: A dict representing a note (may already have a timestamp).
+        
+    Returns:
+        The note dict with a 'created_at' field set to the current time
+        in ISO 8601 format (UTC), if not already present.
+    """
+    if 'created_at' not in note:
+        note['created_at'] = datetime.now(timezone.utc).isoformat()
+    return note
+
+
+def get_timestamp(note):
+    """
+    Retrieve the creation timestamp from a note.
+    
+    Args:
+        note: A dict representing a note.
+        
+    Returns:
+        The 'created_at' timestamp string, or None if not present.
+    """
+    return note.get('created_at')
+
+
+def parse_timestamp(timestamp_str):
+    """
+    Parse an ISO 8601 timestamp string to a datetime object.
+    
+    Args:
+        timestamp_str: An ISO 8601 formatted timestamp string.
+        
+    Returns:
+        A datetime object in UTC, or None if parsing fails.
+    """
+    if not timestamp_str:
+        return None
+    try:
+        return datetime.fromisoformat(timestamp_str)
+    except (ValueError, TypeError):
+        return None
+```
+
+---
+
+# test_timestamps.py
+
+```python
+import unittest
+from datetime import datetime, timezone
+import time
+
+from timestamps import add_timestamp, get_timestamp, parse_timestamp
+
+
+class TestTimestamps(unittest.TestCase):
+    
+    def test_add_timestamp_creates_created_at_field(self):
+        """Adding a timestamp to a new note creates a 'created_at' field."""
+        note = {'text': 'example note'}
+        result = add_timestamp(note)
+        self.assertIn('created_at', result)
+    
+    def test_add_timestamp_uses_iso_8601_format(self):
+        """The timestamp is in ISO 8601 format."""
+        note = {}
+        result = add_timestamp(note)
+        timestamp_str = result['created_at']
+        # Should not raise an exception
+        parsed = datetime.fromisoformat(timestamp_str)
+        self.assertIsInstance(parsed, datetime)
+    
+    def test_add_timestamp_uses_utc(self):
+        """The timestamp is in UTC."""
+        note = {}
+        result = add_timestamp(note)
+        parsed = datetime.fromisoformat(result['created_at'])
+        self.assertEqual(parsed.tzinfo, timezone.utc)
+    
+    def test_add_timestamp_does_not_overwrite_existing(self):
+        """Adding a timestamp to a note that already has one preserves it."""
+        original_time = '2024-01-01T12:00:00+00:00'
+        note = {'text': 'example', 'created_at': original_time}
+        result = add_timestamp(note)
+        self.assertEqual(result['created_at'], original_time)
+    
+    def test_add_timestamp_modifies_in_place(self):
+        """add_timestamp modifies the note dict in place."""
+        note = {'text': 'example'}
+        result = add_timestamp(note)
+        self.assertIs(result, note)
+    
+    def test_get_timestamp_returns_created_at(self):
+        """get_timestamp retrieves the 'created_at' field."""
+        timestamp = '2024-01-15T10:30:45+00:00'
+        note = {'text': 'example', 'created_at': timestamp}
+        result = get_timestamp(note)
+        self.assertEqual(result, timestamp)
+    
+    def test_get_timestamp_returns_none_when_missing(self):
+        """get_timestamp returns None if 'created_at' is not present."""
+        note = {'text': 'example'}
+        result = get_timestamp(note)
+        self.assertIsNone(result)
+    
+    def test_parse_timestamp_converts_to_datetime(self):
+        """parse_timestamp converts an ISO 8601 string to a datetime object."""
+        timestamp_str = '2024-01-15T10:30:45+00:00'
+        result = parse_timestamp(timestamp_str)
+        self.assertIsInstance(result, datetime)
+        self.assertEqual(result.year, 2024)
+        self.assertEqual(result.month, 1)
+        self.assertEqual(result.day, 15)
+    
+    def test_parse_timestamp_returns_none_for_invalid_string(self):
+        """parse_timestamp returns None for invalid timestamp strings."""
+        result = parse_timestamp('not a timestamp')
+        self.assertIsNone(result)
+    
+    def test_parse_timestamp_returns_none_for_none(self):
+        """parse_timestamp returns None when given None."""
+        result = parse_timestamp(None)
+        self.assertIsNone(result)
+    
+    def test_parse_timestamp_returns_none_for_empty_string(self):
+        """parse_timestamp returns None for an empty string."""
+        result = parse_timestamp('')
+        self.assertIsNone(result)
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+---
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+- New `timestamps` module for managing note creation timestamps.
+  - `add_timestamp(note)`: Add or preserve a creation timestamp in UTC (ISO 8601 format).
+  - `get_timestamp(note)`: Retrieve the creation timestamp from a note.
+  - `parse_timestamp(timestamp_str)`: Parse an ISO 8601 timestamp string to a datetime object.
+- Comprehensive test suite for timestamp functionality in `test_timestamps.py`.
+```
+
+---
+
+# Commit Message
+
+```
+Add timestamps module for note creation tracking
+
+Introduce a new timestamps module that provides timestamp management
+for note entries. Each note now carries a 'created_at' field in UTC
+(ISO 8601 format) to track when it was created.
+
+New module: timestamps.py
+- add_timestamp(note): Add creation timestamp if not present
+- get_timestamp(note): Retrieve timestamp from note
+- parse_timestamp(timestamp_str): Convert ISO 8601 string to datetime
+
+The timestamp is set at the time add_timestamp() is first called on a
+note; subsequent calls preserve the original timestamp, ensuring the
+'created_at' field reflects actual creation time.
+
+Includes comprehensive test coverage (11 test cases) validating ISO 8601
+formatting, UTC timezone handling, and edge cases.
+
+Closes: timestamps feature task
+```

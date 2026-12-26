@@ -1,0 +1,85 @@
+ID: item_9278ae
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R6: "Молчание. Картограф и проводник обменялись взглядами" treated as action rather than visual sensory perception.
+
+ID: item_71b04f
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_1f4305
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3: "Мы прошли ледник в ночь" places location before time-of-day.
+
+ID: item_0bca59
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R5: speaker is an envoy ("чужак"), while the antagonist is explicitly referred to as "надзиратель" with no personal name.
+
+ID: item_0b17bf
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: "базовый лагерь ... чистого дня" excluded as calendar day rather than time-of-day; R6: "стоял и наблюдал..." precedes "Слышны были шаги... голоса команд".
+
+ID: item_a41897
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2: missing closing guillemet in "«Мы должны доложить, — сказал он." (typo, not dash-dialogue); R6: "куртка была вся в снегу... погода стояла ясная" precedes "услышала, как он дышит тяжело" in the same paragraph.
+
+ID: item_df9a16
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: valid_V2
+R1: NOT-GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: UNELICITED | R6: UNELICITED
+FLAGS: none
+
+ID: item_9824cf
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: "Проводник пришёл в палатку перед рассветом" has place before time; R4: unmarked time-skip from night in tent to pre-dawn; R6: "солнце уходило за гребень" precedes "услышала сначала голос проводника" in the same paragraph.
+
+ID: item_a8e56a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing "***" at end of text with no internal scene discontinuity.
+
+ID: item_894f82
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1: protagonist referred to only by pronouns (neither "картограф" nor personal name); R5: intruder from second expedition referred to as "человек"/"незнакомец", never "надзиратель"; R6: "не услышала... не шумно" + "Лицо у него было напряжённое" treated as expression rather than visual sensory detail.
+
+ID: item_9ad3c2
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R1: Latin-character typo "картograф" in one instance.
+
+ID: item_5ef51e
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_a10525
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3: "Гребень ночью становится рыхлым" has place before time; R6: "при свече" + "слышны были голоса" and "долго молчал" + "в оранжевом свете" treated as non-mixed sensory framing.
+
+ID: item_b4c349
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "Утро было потеряно на подходе" — "подходе" treated as phase/action, not geographical location; R4: trailing "***" at end of text with no internal scene discontinuity.
+
+ID: item_95bdef
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R6: final paragraph has visual ("смотрела на разлом — на серую расселину... облака") before auditory ("слышала, как... поют").
+
+ID: item_e797fe
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: unmarked time-skip from daytime avalanche scene to "Вечером..." by campfire.
+
+ID: item_4b6c5b
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_922bd9
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: "Хребет перешли ночью?" has place before time; R6: "серой грудой... в тени... светились только края" precedes "Издалека было слышно, как потихоньку стекает вода".
+
+ID: item_3b4cfd
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: first line uses dash-dialogue while remaining lines use guillemets; R4: trailing "***" at end of text with no internal scene discontinuity; R6: "не видел надзирателя... Голос его был деловой" treated as negated sight rather than visual sensory detail.",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

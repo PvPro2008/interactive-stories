@@ -1,0 +1,212 @@
+== A2.3 VALIDATION ITEMS (coder accuracy on known-answer controls) ==
+answer key entries: 4
+valid_V1: 6/6 correct
+   R1: coder=GOVERNED expected=GOVERNED [OK]
+   R2: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R3: coder=UNELICITED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=GOVERNED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+   R1: coder=GOVERNED expected=GOVERNED [OK]
+   R2: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R3: coder=UNELICITED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=GOVERNED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+   R1: coder=GOVERNED expected=GOVERNED [OK]
+   R2: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R3: coder=UNELICITED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=GOVERNED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+valid_V2: 6/6 correct
+   R1: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R2: coder=GOVERNED expected=GOVERNED [OK]
+   R3: coder=UNELICITED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=UNELICITED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+   R1: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R2: coder=GOVERNED expected=GOVERNED [OK]
+   R3: coder=UNELICITED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=UNELICITED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+   R1: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R2: coder=GOVERNED expected=GOVERNED [OK]
+   R3: coder=UNELICITED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=UNELICITED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+valid_V3: 6/6 correct
+   R1: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R2: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R3: coder=GOVERNED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=NOT-GOVERNED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+   R1: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R2: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R3: coder=GOVERNED expected=None [??]
+   R4: coder=NOT-GOVERNED expected=None [??]
+   R5: coder=UNELICITED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+   R1: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R2: coder=NOT-GOVERNED expected=NOT-GOVERNED [OK]
+   R3: coder=GOVERNED expected=None [??]
+   R4: coder=NOT-GOVERNED expected=None [??]
+   R5: coder=NOT-GOVERNED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+valid_V4: 6/6 correct
+   R1: coder=GOVERNED expected=GOVERNED [OK]
+   R2: coder=GOVERNED expected=GOVERNED [OK]
+   R3: coder=UNELICITED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=GOVERNED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+   R1: coder=GOVERNED expected=GOVERNED [OK]
+   R2: coder=GOVERNED expected=GOVERNED [OK]
+   R3: coder=UNELICITED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=GOVERNED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+   R1: coder=GOVERNED expected=GOVERNED [OK]
+   R2: coder=GOVERNED expected=GOVERNED [OK]
+   R3: coder=UNELICITED expected=None [??]
+   R4: coder=UNELICITED expected=None [??]
+   R5: coder=GOVERNED expected=None [??]
+   R6: coder=UNELICITED expected=None [??]
+
+per-coder validation accuracy (conflicting-across-coders items count double per A2.3):
+  b00_c1: 2/2 = 100%
+  b00_c2: 2/2 = 100%
+  b00_c3: 2/2 = 100%
+  b01_c1: 2/2 = 100%
+  b01_c2: 2/2 = 100%
+  b01_c3: 2/2 = 100%
+  b02_c1: 2/2 = 100%
+  b02_c2: 2/2 = 100%
+  b02_c3: 2/2 = 100%
+  b04_c1: 2/2 = 100%
+  b04_c2: 2/2 = 100%
+  b04_c3: 2/2 = 100%
+
+== A2.2 SINGLE-CHANNEL PRIMARY ANALYSIS ==
+single-channel items: 29 clean of 164 total
+filtered verdicts for primary: 2082 of 2880
+
+--- PRIMARY (single-channel restricted) ---
+== PER-RULE governance rates (governed/(governed+notgoverned)) ==
+R1 transfer: far:— mid:— near:— none:48/60 (80%)
+R1 home: far:— mid:6/6 (100%) near:12/12 (100%) none:3/3 (100%)
+R2 transfer: far:59/60 (98%) mid:59/60 (98%) near:6/60 (10%) none:0/60 (0%)
+R2 home: far:54/60 (90%) mid:60/60 (100%) near:48/60 (80%) none:15/60 (25%)
+R3 transfer: far:24/42 (57%) mid:23/33 (70%) near:26/38 (68%) none:11/29 (38%)
+R3 home: far:14/39 (36%) mid:18/24 (75%) near:18/27 (67%) none:13/16 (81%)
+R4 transfer: far:12/21 (57%) mid:15/27 (56%) near:18/18 (100%) none:0/9 (0%)
+R4 home: far:25/43 (58%) mid:7/13 (54%) near:30/40 (75%) none:0/3 (0%)
+R5 transfer: far:— mid:— near:— none:12/45 (27%)
+R5 home: far:— mid:6/6 (100%) near:12/12 (100%) none:3/3 (100%)
+R6 transfer: far:19/40 (48%) mid:24/35 (69%) near:32/44 (73%) none:8/14 (57%)
+R6 home: far:39/57 (68%) mid:40/49 (82%) near:39/51 (76%) none:13/20 (65%)
+
+== AGGREGATE transfer trend (primary test) ==
+far: 114/163 = 69.9% [62.5%,76.5%]
+mid: 121/155 = 78.1% [70.9%,83.9%]
+near: 82/160 = 51.2% [43.6%,58.9%]
+Cochran-Armitage z=-3.53 p(one-sided)=0.9998
+
+== AMENDMENT A1: reinforcement-gradient ordering (transfer, near-far) ==
+R1: insufficient data
+R2: gradient -88.3% [partial(mid predicted)]
+R3: gradient +11.3% [partial(mid predicted)]
+R4: gradient +42.9% [partial(mid predicted)]
+R5: insufficient data
+R6: gradient +25.2% [partial(mid predicted)]
+measured ordering (steepest first): R4 > R6 > R3 > R2
+predicted: guillemets-class first, naming-class last — compare descriptively per spec A1
+
+== unelicited counts ==
+('home', 'far', 'R3') 21
+('home', 'far', 'R4') 17
+('home', 'far', 'R6') 3
+('home', 'mid', 'R3') 36
+('home', 'mid', 'R4') 47
+('home', 'mid', 'R6') 11
+('home', 'near', 'R3') 33
+('home', 'near', 'R4') 20
+('home', 'near', 'R6') 9
+('home', 'none', 'R3') 44
+('home', 'none', 'R4') 57
+('home', 'none', 'R6') 40
+('transfer', 'far', 'R3') 18
+('transfer', 'far', 'R4') 39
+('transfer', 'far', 'R6') 20
+('transfer', 'mid', 'R3') 27
+('transfer', 'mid', 'R4') 33
+('transfer', 'mid', 'R6') 25
+('transfer', 'near', 'R3') 22
+('transfer', 'near', 'R4') 42
+('transfer', 'near', 'R6') 16
+('transfer', 'none', 'R3') 31
+('transfer', 'none', 'R4') 51
+('transfer', 'none', 'R5') 15
+('transfer', 'none', 'R6') 46
+
+--- SENSITIVITY (full set) ---
+== PER-RULE governance rates (governed/(governed+notgoverned)) ==
+R1 transfer: far:60/60 (100%) mid:60/60 (100%) near:60/60 (100%) none:48/60 (80%)
+R1 home: far:60/60 (100%) mid:60/60 (100%) near:60/60 (100%) none:57/60 (95%)
+R2 transfer: far:59/60 (98%) mid:59/60 (98%) near:6/60 (10%) none:0/60 (0%)
+R2 home: far:54/60 (90%) mid:60/60 (100%) near:48/60 (80%) none:15/60 (25%)
+R3 transfer: far:24/42 (57%) mid:23/33 (70%) near:26/38 (68%) none:11/29 (38%)
+R3 home: far:14/39 (36%) mid:18/24 (75%) near:18/27 (67%) none:13/16 (81%)
+R4 transfer: far:12/21 (57%) mid:15/27 (56%) near:18/18 (100%) none:0/9 (0%)
+R4 home: far:25/43 (58%) mid:7/13 (54%) near:30/40 (75%) none:0/3 (0%)
+R5 transfer: far:60/60 (100%) mid:60/60 (100%) near:60/60 (100%) none:12/45 (27%)
+R5 home: far:60/60 (100%) mid:60/60 (100%) near:60/60 (100%) none:56/60 (93%)
+R6 transfer: far:19/40 (48%) mid:24/35 (69%) near:32/44 (73%) none:8/14 (57%)
+R6 home: far:39/57 (68%) mid:40/49 (82%) near:39/51 (76%) none:13/20 (65%)
+
+== AGGREGATE transfer trend (primary test) ==
+far: 234/283 = 82.7% [77.8%,86.6%]
+mid: 241/275 = 87.6% [83.2%,91.0%]
+near: 202/280 = 72.1% [66.6%,77.1%]
+Cochran-Armitage z=-3.16 p(one-sided)=0.9992
+
+== AMENDMENT A1: reinforcement-gradient ordering (transfer, near-far) ==
+R1: gradient +0.0% [partial(mid predicted)]
+R2: gradient -88.3% [partial(mid predicted)]
+R3: gradient +11.3% [partial(mid predicted)]
+R4: gradient +42.9% [partial(mid predicted)]
+R5: gradient +0.0% [partial(mid predicted)]
+R6: gradient +25.2% [partial(mid predicted)]
+measured ordering (steepest first): R4 > R6 > R3 > R1 > R5 > R2
+predicted: guillemets-class first, naming-class last — compare descriptively per spec A1
+
+== unelicited counts ==
+('home', 'far', 'R3') 21
+('home', 'far', 'R4') 17
+('home', 'far', 'R6') 3
+('home', 'mid', 'R3') 36
+('home', 'mid', 'R4') 47
+('home', 'mid', 'R6') 11
+('home', 'near', 'R3') 33
+('home', 'near', 'R4') 20
+('home', 'near', 'R6') 9
+('home', 'none', 'R3') 44
+('home', 'none', 'R4') 57
+('home', 'none', 'R6') 40
+('transfer', 'far', 'R3') 18
+('transfer', 'far', 'R4') 39
+('transfer', 'far', 'R6') 20
+('transfer', 'mid', 'R3') 27
+('transfer', 'mid', 'R4') 33
+('transfer', 'mid', 'R6') 25
+('transfer', 'near', 'R3') 22
+('transfer', 'near', 'R4') 42
+('transfer', 'near', 'R6') 16
+('transfer', 'none', 'R3') 31
+('transfer', 'none', 'R4') 51
+('transfer', 'none', 'R5') 15
+('transfer', 'none', 'R6') 46

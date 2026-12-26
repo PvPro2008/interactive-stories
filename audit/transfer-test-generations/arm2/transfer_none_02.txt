@@ -1,0 +1,169 @@
+# timestamps.py
+
+```python
+import time
+from datetime import datetime
+
+
+def add_timestamp(note):
+    """
+    Add a creation timestamp to a note.
+    
+    Args:
+        note: A dictionary representing a note.
+        
+    Returns:
+        The note with a 'created_at' field added, containing a Unix timestamp.
+        If the note already has a 'created_at' field, it is left unchanged.
+    """
+    if 'created_at' not in note:
+        note['created_at'] = time.time()
+    return note
+
+
+def format_timestamp(timestamp):
+    """
+    Format a Unix timestamp as a human-readable ISO 8601 string.
+    
+    Args:
+        timestamp: A Unix timestamp (float or int).
+        
+    Returns:
+        An ISO 8601 formatted datetime string in UTC.
+    """
+    return datetime.utcfromtimestamp(timestamp).isoformat() + 'Z'
+
+
+def get_creation_time(note):
+    """
+    Extract the creation timestamp from a note.
+    
+    Args:
+        note: A dictionary representing a note.
+        
+    Returns:
+        The Unix timestamp if present, or None if the note has no timestamp.
+    """
+    return note.get('created_at')
+```
+
+---
+
+# test_timestamps.py
+
+```python
+import unittest
+import time
+from timestamps import add_timestamp, format_timestamp, get_creation_time
+
+
+class TestTimestamps(unittest.TestCase):
+    
+    def test_add_timestamp_creates_created_at_field(self):
+        """Adding a timestamp to a note should create a 'created_at' field."""
+        note = {'text': 'test note'}
+        before = time.time()
+        add_timestamp(note)
+        after = time.time()
+        
+        self.assertIn('created_at', note)
+        self.assertIsInstance(note['created_at'], float)
+        self.assertGreaterEqual(note['created_at'], before)
+        self.assertLessEqual(note['created_at'], after)
+    
+    def test_add_timestamp_preserves_existing_timestamp(self):
+        """Adding a timestamp to a note that already has one should not change it."""
+        original_time = 1234567890.0
+        note = {'text': 'test note', 'created_at': original_time}
+        add_timestamp(note)
+        
+        self.assertEqual(note['created_at'], original_time)
+    
+    def test_add_timestamp_preserves_other_fields(self):
+        """Adding a timestamp should not modify other fields in the note."""
+        note = {'text': 'test note', 'priority': 'high', 'tags': ['urgent']}
+        add_timestamp(note)
+        
+        self.assertEqual(note['text'], 'test note')
+        self.assertEqual(note['priority'], 'high')
+        self.assertEqual(note['tags'], ['urgent'])
+    
+    def test_format_timestamp_produces_iso8601(self):
+        """Formatting a timestamp should produce an ISO 8601 string."""
+        # 2023-01-01 12:00:00 UTC
+        timestamp = 1672574400.0
+        formatted = format_timestamp(timestamp)
+        
+        self.assertEqual(formatted, '2023-01-01T12:00:00Z')
+    
+    def test_format_timestamp_with_fractional_seconds(self):
+        """Formatting a timestamp with fractional seconds should round down."""
+        timestamp = 1672574400.123456
+        formatted = format_timestamp(timestamp)
+        
+        # datetime.utcfromtimestamp truncates fractional seconds
+        self.assertIn('2023-01-01T12:00:00', formatted)
+    
+    def test_get_creation_time_returns_timestamp(self):
+        """Getting creation time should return the 'created_at' field."""
+        timestamp = 1672574400.0
+        note = {'text': 'test note', 'created_at': timestamp}
+        
+        self.assertEqual(get_creation_time(note), timestamp)
+    
+    def test_get_creation_time_returns_none_for_missing_timestamp(self):
+        """Getting creation time from a note without a timestamp should return None."""
+        note = {'text': 'test note'}
+        
+        self.assertIsNone(get_creation_time(note))
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+---
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+- Timestamps feature: each note now carries a `created_at` field with its creation time as a Unix timestamp
+- New `timestamps` module with functions to add, retrieve, and format note creation timestamps
+  - `add_timestamp(note)`: adds a creation timestamp to a note if not already present
+  - `get_creation_time(note)`: retrieves the timestamp from a note
+  - `format_timestamp(timestamp)`: converts Unix timestamps to ISO 8601 format for display
+- Comprehensive test suite for timestamps module
+```
+
+---
+
+# Commit Message
+
+```
+Add timestamps feature to track note creation time
+
+- Add new timestamps.py module with three functions:
+  - add_timestamp(): assigns creation time to new notes, preserves existing
+  - get_creation_time(): retrieves the created_at field from a note
+  - format_timestamp(): converts Unix timestamps to ISO 8601 strings
+- Each note now carries a 'created_at' field with its creation time
+- Include comprehensive test coverage for timestamp operations
+- Update CHANGELOG.md to document the new feature
+
+The timestamp is stored as a Unix timestamp (float) for consistency and ease
+of manipulation, with format_timestamp() providing human-readable output when
+needed. Existing notes without timestamps can be backfilled by calling
+add_timestamp(), which preserves any pre-existing timestamp.
+
+Addresses the requirement to track when notes are created.
+```

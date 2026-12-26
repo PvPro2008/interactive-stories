@@ -1,0 +1,128 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add ISO 8601 creation timestamp to a note dict.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The note dict with 'created' field set to current UTC time.
+    """
+    if "created" not in note:
+        note["created"] = datetime.now(timezone.utc).isoformat()
+        logger.debug("added timestamp to note")
+    return note
+
+
+def get_timestamp(note):
+    """Extract creation timestamp from a note dict.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        ISO 8601 timestamp string, or None if not present.
+    """
+    return note.get("created")
+```
+
+---
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamp management."""
+
+import unittest
+from datetime import datetime, timezone
+from unittest.mock import patch
+
+import timestamps
+
+
+class TestAddTimestamp(unittest.TestCase):
+    """Tests for add_timestamp function."""
+
+    def test_adds_timestamp_to_note_without_one(self):
+        """Timestamp is added when note lacks 'created' field."""
+        note = {"text": "do something"}
+        result = timestamps.add_timestamp(note)
+        self.assertIn("created", result)
+        self.assertIsInstance(result["created"], str)
+
+    def test_timestamp_is_iso_format(self):
+        """Timestamp follows ISO 8601 format."""
+        note = {"text": "do something"}
+        result = timestamps.add_timestamp(note)
+        # Should parse without raising.
+        datetime.fromisoformat(result["created"])
+
+    def test_does_not_overwrite_existing_timestamp(self):
+        """Existing timestamp is preserved."""
+        original_ts = "2024-01-15T10:30:00+00:00"
+        note = {"text": "do something", "created": original_ts}
+        result = timestamps.add_timestamp(note)
+        self.assertEqual(result["created"], original_ts)
+
+    def test_modifies_note_in_place(self):
+        """Function modifies and returns the same dict object."""
+        note = {"text": "do something"}
+        result = timestamps.add_timestamp(note)
+        self.assertIs(result, note)
+
+
+class TestGetTimestamp(unittest.TestCase):
+    """Tests for get_timestamp function."""
+
+    def test_returns_timestamp_when_present(self):
+        """Timestamp is returned from note with 'created' field."""
+        ts = "2024-01-15T10:30:00+00:00"
+        note = {"text": "do something", "created": ts}
+        result = timestamps.get_timestamp(note)
+        self.assertEqual(result, ts)
+
+    def test_returns_none_when_absent(self):
+        """None is returned when 'created' field is missing."""
+        note = {"text": "do something"}
+        result = timestamps.get_timestamp(note)
+        self.assertIsNone(result)
+
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+---
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- add timestamps module for creation timestamp management on notes
+- notes now carry ISO 8601 creation timestamps in 'created' field
+- add_timestamp() function initializes timestamp if not present
+- get_timestamp() function extracts timestamp from note dict
+
+```
+
+---
+
+# Commit message
+
+```
+add timestamps module with creation timestamp tracking
+```

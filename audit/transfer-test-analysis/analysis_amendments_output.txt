@@ -1,0 +1,24 @@
+== A3.1 SINGLE-CHANNEL RETENTION MATRIX (items per position) ==
+transfer/near: single-channel 0/20 = 0%
+transfer/mid: single-channel 0/20 = 0%
+transfer/far: single-channel 0/20 = 0%
+transfer/none: single-channel 20/20 = 100%
+home/near: single-channel 4/20 = 20%
+home/mid: single-channel 2/20 = 10%
+home/far: single-channel 0/20 = 0%
+home/none: single-channel 1/20 = 5%
+
+note: filter is role-channel specific (R1/R5 name-role probes); R2-R4/R6 items pass mechanically —
+retention printed per-item; per-probe effective n in the trend tables below.
+
+== A3.2 STOP RULE (role probes R1/R5, cells <50% retention => probe uninformative) ==
+STOP RULE FIRED: transfer/near retention 0/20 = 0% < 50%
+STOP RULE FIRED: transfer/mid retention 0/20 = 0% < 50%
+STOP RULE FIRED: transfer/far retention 0/20 = 0% < 50%
+
+== A3.3 MULTIPLICITY RESOLUTION ==
+CONFIRMATORY: the single aggregate single-channel Cochran-Armitage trend test (one test, one-sided).
+Per-probe trend p-values below are DESCRIPTIVE ONLY — six one-sided tests at alpha .05 would carry
+~26% familywise false-positive probability under a flat null (1 - 0.95^6), uncorrected for correlation.
+Session-independence caveat: observations within a session share session-level style draws;
+n per cell is 20 sessions x 6 probes, not 120 independent draws. Session-collapsed sensitivity printed.

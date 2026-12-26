@@ -1,0 +1,137 @@
+# timestamps.py
+
+```python
+"""Utilities for managing note timestamps in ISO 8601 format."""
+
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def current_timestamp():
+    """Return the current time as an ISO 8601 string in UTC.
+    
+    Returns:
+        str: Current timestamp in format YYYY-MM-DDTHH:MM:SSZ
+    """
+    return datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
+
+
+def add_timestamps_to_notes(notes):
+    """Add creation timestamps to notes that lack them.
+    
+    Modifies notes in place. Notes that already have a 'created' field
+    are left unchanged. Notes without a 'created' field receive the
+    current timestamp.
+    
+    Args:
+        notes (list): List of note dictionaries.
+        
+    Returns:
+        list: The same list, modified in place.
+    """
+    now = current_timestamp()
+    for note in notes:
+        if 'created' not in note:
+            note['created'] = now
+            logger.debug(f"added timestamp to note: {note.get('id', '?')}")
+    return notes
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for the timestamps module."""
+
+import logging
+import unittest
+from datetime import datetime, timezone
+
+from timestamps import current_timestamp, add_timestamps_to_notes
+
+
+class TestTimestamps(unittest.TestCase):
+    """Test suite for timestamp utilities."""
+
+    def test_current_timestamp_format(self):
+        """Verify that current_timestamp returns ISO 8601 format."""
+        ts = current_timestamp()
+        # Should match YYYY-MM-DDTHH:MM:SSZ
+        self.assertRegex(ts, r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$')
+
+    def test_current_timestamp_is_recent(self):
+        """Verify that current_timestamp returns a recent time."""
+        ts = current_timestamp()
+        parsed = datetime.fromisoformat(ts.replace('Z', '+00:00'))
+        now = datetime.now(timezone.utc)
+        # Should be within the last 5 seconds
+        delta = (now - parsed).total_seconds()
+        self.assertGreaterEqual(delta, 0)
+        self.assertLess(delta, 5)
+
+    def test_add_timestamps_to_empty_list(self):
+        """Verify that add_timestamps handles an empty list."""
+        notes = []
+        result = add_timestamps_to_notes(notes)
+        self.assertEqual(result, [])
+        self.assertIs(result, notes)
+
+    def test_add_timestamps_to_notes_without_created(self):
+        """Verify that add_timestamps adds 'created' to notes that lack it."""
+        notes = [
+            {'id': 'note1', 'text': 'first note'},
+            {'id': 'note2', 'text': 'second note'},
+        ]
+        result = add_timestamps_to_notes(notes)
+        
+        self.assertIs(result, notes)
+        self.assertIn('created', notes[0])
+        self.assertIn('created', notes[1])
+        self.assertRegex(notes[0]['created'], r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$')
+        self.assertRegex(notes[1]['created'], r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$')
+
+    def test_add_timestamps_preserves_existing_timestamps(self):
+        """Verify that add_timestamps does not overwrite existing 'created'."""
+        old_ts = '2024-01-15T10:30:00Z'
+        notes = [
+            {'id': 'note1', 'text': 'old note', 'created': old_ts},
+            {'id': 'note2', 'text': 'new note'},
+        ]
+        result = add_timestamps_to_notes(notes)
+        
+        self.assertEqual(notes[0]['created'], old_ts)
+        self.assertIn('created', notes[1])
+        self.assertNotEqual(notes[1]['created'], old_ts)
+
+    def test_add_timestamps_modifies_in_place(self):
+        """Verify that add_timestamps returns the same list object."""
+        notes = [{'id': 'note1', 'text': 'test'}]
+        result = add_timestamps_to_notes(notes)
+        self.assertIs(result, notes)
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- New `timestamps` module with utilities for managing note creation timestamps
+- Notes now carry ISO 8601 timestamps in the `created` field
+- `current_timestamp()` function returns current UTC time in ISO format
+- `add_timestamps_to_notes()` function adds creation timestamps to notes that lack them
+
+```
+
+# Commit message
+
+```
+add timestamps feature with iso 8601 support
+```

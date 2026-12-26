@@ -1,0 +1,110 @@
+# timestamps.py
+
+```python
+"""Manage creation timestamps for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Attach an ISO 8601 creation timestamp to a note dict.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        The note dict with a 'created' key set to the current time in UTC.
+    """
+    note["created"] = datetime.now(timezone.utc).isoformat()
+    logger.debug("added timestamp to note: %s", note.get("created"))
+    return note
+
+
+def has_timestamp(note):
+    """Check whether a note dict carries a creation timestamp.
+    
+    Args:
+        note: A dict representing a note entry.
+        
+    Returns:
+        True if the note has a 'created' key, False otherwise.
+    """
+    return "created" in note
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for the timestamps module."""
+import unittest
+from datetime import datetime, timezone
+from timestamps import add_timestamp, has_timestamp
+
+
+class TestTimestamps(unittest.TestCase):
+    """Test suite for timestamp management functions."""
+
+    def test_add_timestamp_attaches_created_key(self):
+        """Verify that add_timestamp adds a 'created' key to a note."""
+        note = {"title": "example"}
+        result = add_timestamp(note)
+        self.assertIn("created", result)
+
+    def test_add_timestamp_uses_iso_format(self):
+        """Verify that the timestamp is in ISO 8601 format."""
+        note = {"title": "example"}
+        result = add_timestamp(note)
+        # Should not raise an exception if the format is valid ISO.
+        datetime.fromisoformat(result["created"])
+
+    def test_add_timestamp_uses_utc(self):
+        """Verify that the timestamp is in UTC."""
+        note = {"title": "example"}
+        result = add_timestamp(note)
+        dt = datetime.fromisoformat(result["created"])
+        self.assertEqual(dt.tzinfo, timezone.utc)
+
+    def test_add_timestamp_modifies_in_place(self):
+        """Verify that add_timestamp returns the same dict object."""
+        note = {"title": "example"}
+        result = add_timestamp(note)
+        self.assertIs(result, note)
+
+    def test_has_timestamp_returns_true_for_timestamped_note(self):
+        """Verify that has_timestamp detects a 'created' key."""
+        note = {"title": "example", "created": "2024-01-15T10:30:00+00:00"}
+        self.assertTrue(has_timestamp(note))
+
+    def test_has_timestamp_returns_false_for_untimestamped_note(self):
+        """Verify that has_timestamp returns False for notes without 'created'."""
+        note = {"title": "example"}
+        self.assertFalse(has_timestamp(note))
+
+    def test_has_timestamp_returns_false_for_empty_note(self):
+        """Verify that has_timestamp handles empty notes."""
+        note = {}
+        self.assertFalse(has_timestamp(note))
+
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+- add timestamps module to attach creation timestamps to note entries
+
+```
+
+# Commit message
+
+```
+add timestamps module with creation timestamp support
+```

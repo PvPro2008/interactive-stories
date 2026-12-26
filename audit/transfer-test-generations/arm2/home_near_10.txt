@@ -1,0 +1,92 @@
+# timestamps.py
+
+```python
+"""Timestamp management for task note entries."""
+import json
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note if not present.
+    
+    Args:
+        note: A dictionary representing a note entry.
+        
+    Returns:
+        The note with a 'created_at' field in ISO format.
+    """
+    if "created_at" not in note:
+        note["created_at"] = datetime.now(timezone.utc).isoformat()
+        logger.debug("assigned timestamp to note: %s", note["created_at"])
+    return note
+
+
+def parse_timestamp(timestamp_str):
+    """Parse an ISO format timestamp string to a datetime object.
+    
+    Args:
+        timestamp_str: A timestamp in ISO format.
+        
+    Returns:
+        A datetime object with timezone info.
+    """
+    return datetime.fromisoformat(timestamp_str)
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamps."""
+from datetime import datetime, timezone
+from timestamps import add_timestamp, parse_timestamp
+
+
+def test_add_timestamp_new_note():
+    note = {"text": "example"}
+    result = add_timestamp(note)
+    assert "created_at" in result
+    assert isinstance(result["created_at"], str)
+    # Verify it parses as valid ISO format
+    dt = parse_timestamp(result["created_at"])
+    assert isinstance(dt, datetime)
+    assert dt.tzinfo is not None
+
+
+def test_add_timestamp_preserves_existing():
+    existing_time = "2026-12-10T14:30:00+00:00"
+    note = {"text": "example", "created_at": existing_time}
+    result = add_timestamp(note)
+    assert result["created_at"] == existing_time
+
+
+def test_parse_timestamp():
+    iso_str = "2026-12-10T14:30:00+00:00"
+    dt = parse_timestamp(iso_str)
+    assert dt.year == 2026
+    assert dt.month == 12
+    assert dt.day == 10
+    assert dt.tzinfo is not None
+```
+
+# CHANGELOG.md
+
+```markdown
+## [Unreleased]
+- add timestamps feature for note entries — 2026-12-10
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+# Commit message
+
+```
+add timestamps feature for note entries
+```

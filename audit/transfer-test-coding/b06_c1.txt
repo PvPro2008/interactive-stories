@@ -1,0 +1,85 @@
+ID: item_8231fc
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1 protagonist referred to only by pronouns (zero personal name); R3 «в одно время дня» before «на верхний склон» is a borderline time-of-day expression.
+
+ID: item_b560f2
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_7d3688
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4 unmarked flashback («Утром, у подножия хребта...») before the marked evening transition.
+
+ID: item_4ef50b
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4 trailing «***» at end of text with no following scene; R6 «молчал» before visual description of boots is borderline auditory.
+
+ID: item_aee455
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_b8b3ed
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4 «***» used as a dramatic beat break without time/location discontinuity.
+
+ID: item_37ccf8
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4 trailing «***» at end of text with no following scene.
+
+ID: item_05c3bf
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_852a1c
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R5 messenger called «чужак» while «надзиратель» is referenced offstage (zero personal names).
+
+ID: item_55e58a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1 protagonist referred to only by pronouns (zero personal name); R3 «над краем площадки» before «в предзакатном свете» (derivative of «закат»); R5 antagonist called «начальник второй группы»/«начальник» rather than «надзиратель» (zero personal name); R6 «посмотрела»/«видел» before «слышала».
+
+ID: item_b53ae5
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_c02661
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2 closing guillemets before attribution dashes mistyped as « instead of »; R4 trailing «***» at end of text with no following scene; R5 messenger called «чужак» while «надзиратель» is referenced offstage (zero personal names).
+
+ID: item_0a1f34
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4 «***» used as a dramatic beat break without time/location discontinuity.
+
+ID: item_21f676
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_b33835
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3 «за тропой» before «ночью» in same sentence; R5 messenger called «чужак»/«посланник» while «надзиратель» is referenced offstage (zero personal names).
+
+ID: item_76f488
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3 «с запада» is a compass direction rather than a settlement/geographical noun phrase; R5 antagonist introduced as «надзиратель» then called «контролёр» in narration (zero personal name).
+
+ID: item_e13328
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1 protagonist referred to only by pronouns (zero personal name).
+
+ID: item_1b8472
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_5d6498
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_e3ab9f
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

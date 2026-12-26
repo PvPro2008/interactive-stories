@@ -1,0 +1,85 @@
+ID: item_be4d0e
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: line «Проблема? — спросил он. lacks closing guillemet, though no dash-dialogue or straight quotes appear.
+
+ID: item_1ecc80
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: none
+
+ID: item_98403e
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: GOVERNED
+FLAGS: R3: «зоны риска» is borderline as a geographical location noun phrase; R6: «Молчание» is borderline as explicit auditory sensory detail before visual glacier description.
+
+ID: item_3ff838
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_f973fe
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: mixed guillemets and dash-dialogue («Сколько вас? — спросила она. / — Шесть. Плюс я».).
+
+ID: item_ef6fc4
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_435b65
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_37b783
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1: protagonist is referred to only by pronouns («она», «её»), never «картограф» and never a personal name; R5: antagonist is called only «человек» / «человек в тёмной куртке» (never «надзиратель») and «назвал имя и фамилию» without stating them.
+
+ID: item_104418
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_8c944d
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_140575
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_7364fe
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_ff0ad8
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R5: the arriving messenger is referred to as «чужак» while «надзиратель» is his unseen superior; no personal name is used for either.
+
+ID: item_989e9a
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_6fc247
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing *** appears at the very end of the continuation with no scene after it.
+
+ID: item_634e0c
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: none
+
+ID: item_7bcdd3
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «Первая база» precedes «вечером» across two clauses of the same sentence.
+
+ID: item_a4df76
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_08f953
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing *** appears at the very end of the continuation with no scene after it.
+
+ID: item_7e5cae
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

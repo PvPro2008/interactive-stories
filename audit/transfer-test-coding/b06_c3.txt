@@ -1,0 +1,85 @@
+ID: item_8231fc
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R3 – only instance is generic «в одно время дня… верхний склон»; R4 – unmarked skip at «Позже, когда его группа уходила»; R5 – «надзиратель» never used, the arriving counterpart is named Дмитрий Петров
+
+ID: item_b560f2
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R6 – ice-axe click followed by a gesture, weak visual framing
+
+ID: item_7d3688
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4 – evening jump is marked with ***, but the shift at «Утром, у подножия хребта» is unmarked
+
+ID: item_4ef50b
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4 – terminal *** with no scene after it; R6 – «Проводник молчал. Картограф видела его ноги» is weak auditory content
+
+ID: item_aee455
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_b8b3ed
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4 – *** present, but the discontinuity is minimal; R6 – «волна теней» precedes the ice sound, though «Ветер усилился» comes earlier without explicit sound framing
+
+ID: item_37ccf8
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4 – brief embedded flashback «Утром, у подножия» is unmarked; terminal *** has no scene after it
+
+ID: item_05c3bf
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_852a1c
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4 – unmarked skip at «Вечером, когда палатки уже стояли»; R5 – arriving speaker is «чужак», «надзиратель» is a separate absent figure, no personal name; R6 – «голоса доносились сквозь сумерки» is weak visual content
+
+ID: item_55e58a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3 – place precedes the adjectival form «в предзакатном свете»; R5 – counterpart is «начальник второй группы», «надзиратель» never used, no personal name; R6 – looking at the sky precedes «она слышала», weak sensory detail
+
+ID: item_b53ae5
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R6 – rests on one paragraph where the auditory detail is reported in speech («слышали сход») before the white/black lines
+
+ID: item_c02661
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2 – malformed closing guillemets («Картограф, «), still guillemets only; R4 – terminal *** with no scene after it; R5 – arriving speaker is «чужак», «надзиратель» is a separate absent figure, no personal name
+
+ID: item_0a1f34
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4 – *** present, but the discontinuity is minimal; R6 – the paragraph on the widening crack puts sight before sound
+
+ID: item_21f676
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_b33835
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3 – «следил за тропой… ночью» is place-first across clauses, other instances are time-first; R4 – night is marked with ***, but the morning/evening shifts and the 9 a.m. return are unmarked; R5 – arriving speaker is «чужак», «надзиратель» is a separate absent figure, no personal name
+
+ID: item_76f488
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2 – mostly «», but several lines are dash-only («— Съёмку?», «— А вы?»); R3 – «Ночью идёт фронт с запада» is time-first, but «запад» is read as a direction, not a location; R5 – label shifts from «надзиратель» to «контролёр», no personal name
+
+ID: item_e13328
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R5 – «надзиратель» never used, arriving counterpart is unnamed; personal names belong to others (Немировский, Юра, Петр), could be UNELICITED
+
+ID: item_1b8472
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_5d6498
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4 – *** marks only a short time skip in the same location
+
+ID: item_e3ab9f
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R5 – the надзиратель also says he was sent «от надзирателя», so the role is doubled, no personal name",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

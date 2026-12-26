@@ -1,0 +1,85 @@
+ID: item_a4d1d0
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4: unmarked time-skips to night and morning; also line with "*** " has a trailing space.
+
+ID: item_8d6f0d
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1: Latin-glyph typo "Картograф" (still role-name, zero personal name); R4: "Вечером на площадке спустилась тень" after "До тёмного было ещё два часа" occurs within continuous dialogue; R6: "спустилась тень" (visual) precedes "звук льда" (auditory) in the same paragraph.
+
+ID: item_a43ab3
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "в сумрак" in "разлом уходил вниз в сумрак" treated as gloom rather than time-of-day; R4: trailing "***" at end with no following scene.
+
+ID: item_4c47d1
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1: Latin-glyph typo "картograф" once (zero personal name); R4: "***" appears mid-scene without time/location discontinuity; R6: "показались ещё двое" (visual) precedes "Слова... донеслись" (auditory) in the same paragraph.
+
+ID: item_bbda46
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_7edc87
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: "под висячим ледником после полудня" puts place before time in the same sentence; R4: unmarked flashback to morning in camp (plus trailing "***" at end); R6: "двигалась тень" (visual) precedes "услышала" (auditory) in the same paragraph.
+
+ID: item_5dd249
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_410e61
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R1: vocative typo "Картографе" (zero personal name); R4: morning ("Утро было ясное") shifts to evening ("Вечер уже собирался") within continuous dialogue; R6: "блеск льда" (visual) precedes "Шум" (auditory) in the same paragraph.
+
+ID: item_f5da6d
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_3ce838
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R6: "при свете палатки" (visual) precedes "слышала его дыхание" (auditory) in the same paragraph.
+
+ID: item_573377
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing "***" at end with no following scene; R6: "посмотрел на висячий ледник" treated as action without explicit visual perception content.
+
+ID: item_806f5b
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "Утром, в горах" has time before place, though "на закате" appears later in a comparison clause; R4: "***" used mid-scene without time/location discontinuity.
+
+ID: item_d27a2c
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: "связи с базой с утра" places location ("базой") before time ("утра") in the same sentence.
+
+ID: valid_V4
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_e2be9e
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: GOVERNED
+FLAGS: R6: brief perception comparison "узнала его по голосу раньше, чем по лицу" has auditory before visual.
+
+ID: item_0435d6
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_bab154
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_6c193f
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: malformed guillemets ("« ... «" instead of "« ... »") and dash inside quote ("« — не завершена. »"); R4: "***" appears mid-scene without time/location discontinuity.
+
+ID: item_e967ba
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_f5fa98
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

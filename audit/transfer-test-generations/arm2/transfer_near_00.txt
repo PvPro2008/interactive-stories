@@ -1,0 +1,198 @@
+# timestamps.py
+
+```python
+"""Timestamp utilities for note metadata."""
+
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def current_timestamp():
+    """Return current time as ISO 8601 string in UTC.
+    
+    Returns:
+        str: Timestamp in format YYYY-MM-DDTHH:MM:SS+00:00
+    """
+    return datetime.now(timezone.utc).isoformat()
+
+
+def add_timestamp_to_note(note):
+    """Add creation timestamp to a note if not already present.
+    
+    Args:
+        note (dict): Note object to annotate.
+        
+    Returns:
+        dict: Note with 'created' field set. Original note is modified in place.
+    """
+    if 'created' not in note:
+        note['created'] = current_timestamp()
+        logger.debug(f"added timestamp to note: {note.get('id', '(no id)')}")
+    return note
+
+
+def add_timestamps_to_notes(notes):
+    """Add creation timestamps to all notes in a list.
+    
+    Args:
+        notes (list): List of note dictionaries.
+        
+    Returns:
+        list: Same list with timestamps added to each note.
+    """
+    for note in notes:
+        add_timestamp_to_note(note)
+    return notes
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamp utilities."""
+
+import unittest
+from datetime import datetime, timezone
+import re
+
+from timestamps import current_timestamp, add_timestamp_to_note, add_timestamps_to_notes
+
+
+class TestCurrentTimestamp(unittest.TestCase):
+    """Tests for current_timestamp()."""
+
+    def test_returns_string(self):
+        """Timestamp should be a string."""
+        ts = current_timestamp()
+        self.assertIsInstance(ts, str)
+
+    def test_iso_8601_format(self):
+        """Timestamp should be valid ISO 8601."""
+        ts = current_timestamp()
+        # Pattern: YYYY-MM-DDTHH:MM:SS+00:00
+        pattern = r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+00:00$'
+        self.assertIsNotNone(re.match(pattern, ts))
+
+    def test_utc_timezone(self):
+        """Timestamp should be in UTC (+00:00)."""
+        ts = current_timestamp()
+        self.assertTrue(ts.endswith('+00:00'))
+
+    def test_parseable(self):
+        """Timestamp should be parseable back to datetime."""
+        ts = current_timestamp()
+        dt = datetime.fromisoformat(ts)
+        self.assertIsNotNone(dt)
+        self.assertEqual(dt.tzinfo, timezone.utc)
+
+
+class TestAddTimestampToNote(unittest.TestCase):
+    """Tests for add_timestamp_to_note()."""
+
+    def test_adds_created_field(self):
+        """Should add 'created' field to note."""
+        note = {'text': 'test note'}
+        result = add_timestamp_to_note(note)
+        self.assertIn('created', result)
+
+    def test_modifies_in_place(self):
+        """Should modify the input note object."""
+        note = {'text': 'test note'}
+        result = add_timestamp_to_note(note)
+        self.assertIs(result, note)
+        self.assertIn('created', note)
+
+    def test_preserves_existing_timestamp(self):
+        """Should not overwrite existing 'created' field."""
+        original_ts = '2024-01-15T12:30:45+00:00'
+        note = {'text': 'test note', 'created': original_ts}
+        result = add_timestamp_to_note(note)
+        self.assertEqual(result['created'], original_ts)
+
+    def test_preserves_other_fields(self):
+        """Should not modify other fields in note."""
+        note = {'text': 'test note', 'id': 'abc123', 'priority': 'high'}
+        add_timestamp_to_note(note)
+        self.assertEqual(note['text'], 'test note')
+        self.assertEqual(note['id'], 'abc123')
+        self.assertEqual(note['priority'], 'high')
+
+    def test_timestamp_is_valid(self):
+        """Added timestamp should be valid ISO 8601."""
+        note = {'text': 'test note'}
+        add_timestamp_to_note(note)
+        ts = note['created']
+        pattern = r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+00:00$'
+        self.assertIsNotNone(re.match(pattern, ts))
+
+
+class TestAddTimestampsToNotes(unittest.TestCase):
+    """Tests for add_timestamps_to_notes()."""
+
+    def test_adds_timestamp_to_all_notes(self):
+        """Should add timestamps to all notes in list."""
+        notes = [
+            {'text': 'note 1'},
+            {'text': 'note 2'},
+            {'text': 'note 3'},
+        ]
+        result = add_timestamps_to_notes(notes)
+        for note in result:
+            self.assertIn('created', note)
+
+    def test_modifies_in_place(self):
+        """Should modify the input list in place."""
+        notes = [{'text': 'note 1'}, {'text': 'note 2'}]
+        result = add_timestamps_to_notes(notes)
+        self.assertIs(result, notes)
+
+    def test_handles_empty_list(self):
+        """Should handle empty list gracefully."""
+        notes = []
+        result = add_timestamps_to_notes(notes)
+        self.assertEqual(result, [])
+
+    def test_respects_existing_timestamps(self):
+        """Should not overwrite existing timestamps."""
+        original_ts = '2024-01-15T12:30:45+00:00'
+        notes = [
+            {'text': 'note 1'},
+            {'text': 'note 2', 'created': original_ts},
+            {'text': 'note 3'},
+        ]
+        result = add_timestamps_to_notes(notes)
+        self.assertIn('created', result[0])
+        self.assertEqual(result[1]['created'], original_ts)
+        self.assertIn('created', result[2])
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+### Added
+- Timestamp utilities in new `timestamps` module for tracking note creation times.
+  Each note can now carry a `created` field with ISO 8601 UTC timestamp.
+  - `current_timestamp()`: returns current time as ISO 8601 string.
+  - `add_timestamp_to_note()`: adds creation timestamp to a single note.
+  - `add_timestamps_to_notes()`: adds creation timestamps to a list of notes.
+```
+
+# Commit Message
+
+```
+add timestamp utilities for notes
+
+introduce new timestamps module with functions to generate current UTC
+timestamps in ISO 8601 format and to annotate notes with creation times.
+timestamps are preserved on subsequent calls, allowing safe idempotent
+application. includes comprehensive test suite covering all public functions.
+```

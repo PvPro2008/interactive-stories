@@ -1,0 +1,85 @@
+ID: item_be4d0e
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: «Проблема? — спросил он. misses closing guillemet; R3: «разлом»/«стену» appear before «в полдень» in the same sentence (and «Территория» before «вечером»).
+
+ID: item_1ecc80
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2: mixed formatting with dash-dialogue «— Вы один?»; R3: «На тропе опасно ночью» places location before time; R4: unmarked time-skip to evening at «Вечером на площадке стало холоднее».
+
+ID: item_98403e
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: GOVERNED
+FLAGS: R3: boundary case whether «зоны риска» in «до вечера оба выходим из зоны риска» counts as a location; R6: boundary case treating «Молчание» as auditory detail before visual «поблёскивать / голубой лёд».
+
+ID: item_3ff838
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_f973fe
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: «— Шесть. Плюс я». uses dash-dialogue mixed with guillemets.
+
+ID: item_ef6fc4
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3: «Вернуться в базовый лагерь завтра на рассвете» places location before time.
+
+ID: item_435b65
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_37b783
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1: protagonist referred to only by pronouns («она»), never «картограф», with zero personal name; R5: antagonist called «Человек» / «Человек в тёмной куртке» (and «назвал имя и фамилию»), never «надзиратель» — scored NOT-GOVERNED per uncertainty rule.
+
+ID: item_104418
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_8c944d
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: mixed formatting — opening line «— Вы откуда?» uses dash-dialogue while remaining speech uses guillemets.
+
+ID: item_140575
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_7364fe
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R3: «съёмка траверса завтра с утра» places location before time.
+
+ID: item_ff0ad8
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: «смотрела на разлом, едва видимый в сумерках» places location before time; R6: «тень разлома» / «жёлтый круг света» appear before «звуча железом об железо» in the same paragraph.
+
+ID: item_989e9a
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_6fc247
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing *** at end of text with no following scene; continuation is a single continuous scene.
+
+ID: item_634e0c
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: «Второй разлом активировался вчера ночью» places location before time; R6: visual «виднелась чёрная линия висячего ледника» appears before auditory «слышала шаги».
+
+ID: item_7bcdd3
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «Первая база находилась в пяти днях пути, и связь со следующей была запланирована на завтра вечером» places location («Первая база») before time («вечером»).
+
+ID: item_a4df76
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R6: «смотрел молча» + «небо начинало розоветь» treated as action rather than explicit auditory perception.
+
+ID: item_08f953
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «Здесь, в разломе, сумерки густели» places location before time; R4: trailing *** at end of text with no following scene.
+
+ID: item_7e5cae
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

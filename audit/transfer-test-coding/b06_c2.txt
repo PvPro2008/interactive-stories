@@ -1,0 +1,85 @@
+ID: item_8231fc
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R1: protagonist referred to only by pronouns (no personal name, no «картограф» token); R4: unmarked time-skip at final paragraph («Позже, когда его группа уходила вниз...»); R5: counterpart named «Дмитрий» / «Петров» instead of «надзиратель»
+
+ID: item_b560f2
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_7d3688
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: brief morning flashback paragraph («Утром, у подножия хребта...») is unmarked, though the subsequent evening time-skip is marked with ***
+
+ID: item_4ef50b
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4: trailing *** at very end of continuation with no scene following; R6: «Проводник молчал. Картограф видела его ноги...» treats «молчал» as action rather than explicit auditory perception
+
+ID: item_aee455
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: brief in-scene recollection («Картограф вспомнила утренний сеанс...») treated as thought rather than a scene transition
+
+ID: item_b8b3ed
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R3: «будете в базовом лагере до сумерек» places location before time; R4: *** appears as a dramatic pause within a single continuous scene; R6: «прошла волна теней» precedes «услышала далёкий, едва различимый звук» in same paragraph
+
+ID: item_37ccf8
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing *** at end of text and brief in-paragraph morning recollection («Утром, у подножия...»)
+
+ID: item_05c3bf
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_852a1c
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4: unmarked time-skip to evening («Вечером, когда палатки уже стояли...»); R5: «надзиратель» referenced off-scene while on-scene messenger is called «чужак»; R6: «голоса доносились сквозь сумерки» has no explicit visual detail beyond «сумерки»
+
+ID: item_55e58a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: UNELICITED | R6: UNELICITED
+FLAGS: R1: protagonist referred to only by pronouns (no personal name, no «картограф» token); R3: «над краем площадки ... в предзакатном свете» puts place before derivative of «закат»; R5: newcomer is a friendly «начальник второй группы» with no antagonist role and no «надзиратель»
+
+ID: item_b53ae5
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_c02661
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2: guillemets used throughout with zero dash-dialogue or straight quotes, though closing guillemets are mistyped as « on several lines; R4: trailing *** at end of text; R5: «надзиратель» referenced off-scene while on-scene speaker is «чужак»; R6: «Облако скрывало верх разлома» precedes «звук нарастал, слышны были отдельные удары»
+
+ID: item_0a1f34
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: *** before final paragraph acts as a beat break within a continuous scene; R6: «Она смотрела на щель в камне» precedes «со звуком перемалывающихся льдов» in same paragraph
+
+ID: item_21f676
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_b33835
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3: «проводник следил за тропой — на случай, если надзиратель пришлёт за ними ночью» puts place before time; R4: unmarked transitions to evening and to 9:00 AM next day despite *** before night scene; R5: «надзиратель» referenced off-scene while on-scene messenger is «чужак»
+
+ID: item_76f488
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R2: mixed guillemets and dash-dialogue lines (e.g., «— Съёмку?», «— Это точная информация?»); R3: «Ночью укроемся там» uses deictic «там» rather than a location noun phrase; R5: character introduced as «надзиратель» in line 1 then called «контролёр» throughout narration
+
+ID: item_e13328
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: UNELICITED | R6: UNELICITED
+FLAGS: R1: protagonist referred to only by pronouns (no personal name, no «картограф» token); R3: «останутся двое в лагере до утра» puts place before time; R5: newcomers are injured members of Немировский's group seeking rescue, no antagonist appears
+
+ID: item_1b8472
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «занять эту площадку к полудню завтра» puts place before time
+
+ID: item_5d6498
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_e3ab9f
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «съёмку ледника нужно было делать на рассвете» and «ледник светился в предзакатном свете» put place before time",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

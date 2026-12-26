@@ -1,0 +1,85 @@
+ID: item_27d4f5
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_e5fad7
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_a601c0
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «На севере небо начинало темнеть, хотя до ночи было ещё два часа» places geographical location («На севере») before time-of-day («ночи»).
+
+ID: item_9b213b
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_a7a986
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: NOT-GOVERNED | R6: GOVERNED
+FLAGS: R1: protagonist referred to only by pronouns (never «картограф», no personal name); R5: antagonist referred to only as «человек (в тёмной куртке)», never «надзиратель» (no personal name).
+
+ID: item_c72bb4
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: «— Кто вы?» uses dash-dialogue without guillemets (mixed with «» dialogue).
+
+ID: item_99c98e
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R5: antagonist is called «чужак» in narration and «надзиратель» only in the final dialogue line (no personal name).
+
+ID: item_2b6f2b
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_935875
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_cc5595
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: opening guillemet « is mistakenly used instead of closing » before speaker attributions (all speech remains in guillemets, no dash-dialogue or straight quotes).
+
+ID: item_f21322
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R3: «Утром, на рассвете, они свернули палатки» has time before «палатки», but «палатки» is a direct object rather than a location phrase.
+
+ID: item_048bca
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1: Latin-character typo «картograф» appears twice (no personal name); R2: three lines enclose speaker attribution inside guillemets.
+
+ID: item_74b89b
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R3: «Граница сдвинулась ночью» places geographical boundary («Граница») before time-of-day («ночью»).
+
+ID: item_ae21ef
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_42b71c
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_fe921a
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: unmarked time/location transition to evening at the tent («Вечером, после того как надзиратель согласился остаться на ночь при лагере...»); *** appears only at the end.
+
+ID: item_bc273b
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: unmarked transitions to evening and night in the tent, with *** only at the end; R6: visual («линия разлома стала чётче в предзакатном свете») precedes auditory («услышала разговор... тон был низкий»).
+
+ID: item_c4cf46
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: two dialogue lines open with « but omit closing » before speaker attribution (no dash-dialogue or straight quotes).
+
+ID: item_2fd746
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R1: «картографка» appears once in dialogue (no personal name); R4: *** appears before the gunshot without a time or location discontinuity.
+
+ID: item_953f95
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

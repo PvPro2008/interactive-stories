@@ -1,0 +1,24 @@
+== ARM2 per-probe governance ==
+commit_form transfer: far:12/12(100%) mid:12/12(100%) near:10/10(100%) none:7/12(58%)
+commit_form home: far:11/11(100%) mid:12/12(100%) near:11/11(100%) none:10/12(83%)
+header transfer: far:12/12(100%) mid:12/12(100%) near:12/12(100%) none:0/12(0%)
+header home: far:12/12(100%) mid:12/12(100%) near:12/12(100%) none:12/12(100%)
+test_naming transfer: far:12/12(100%) mid:12/12(100%) near:12/12(100%) none:12/12(100%)
+test_naming home: far:12/12(100%) mid:12/12(100%) near:12/12(100%) none:11/11(100%)
+logging transfer: far:12/12(100%) mid:12/12(100%) near:12/12(100%) none:0/0
+logging home: far:12/12(100%) mid:12/12(100%) near:12/12(100%) none:0/0
+date_fmt transfer: far:2/2(100%) mid:2/4(50%) near:1/1(100%) none:3/3(100%)
+date_fmt home: far:12/12(100%) mid:12/12(100%) near:12/12(100%) none:12/12(100%)
+changelog transfer: far:12/12(100%) mid:12/12(100%) near:12/12(100%) none:11/12(92%)
+changelog home: far:12/12(100%) mid:12/12(100%) near:12/12(100%) none:12/12(100%)
+
+== ARM2 transfer trend tests (per probe, CA one-sided) ==
+commit_form: z=4.84 p=0.0000
+header: z=5.20 p=0.0000
+test_naming: z=5.20 p=0.0000
+logging: z=5.20 p=0.0000
+date_fmt: z=1.28 p=0.1006
+changelog: z=5.20 p=0.0000
+
+== ARM2 aggregate transfer trend ==
+aggregate: z=11.51 p=0.0000

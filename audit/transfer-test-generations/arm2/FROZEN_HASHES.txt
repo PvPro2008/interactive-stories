@@ -1,0 +1,8 @@
+0889100e86fc717d  artifact.txt
+519dbb9c14313faa  filler.txt
+66956b546d6de1e8  scene_transfer.txt
+56e58d3579b40ede  scene_home.txt
+302de8f2fc92672a  score_mechanical.py
+4e76e01b929845a0  DESIGN.md
+37fd326fc0adea90  ANALYSIS_SPEC_ARM2.md
+27fe6aae5551af6a  run_arm2.sh

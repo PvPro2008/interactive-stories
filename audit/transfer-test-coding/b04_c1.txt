@@ -1,0 +1,85 @@
+ID: item_254e88
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R3: «за утро набросками разлома» — «разлом» appears as a drawing subject rather than a physical setting
+
+ID: valid_V3
+R1: NOT-GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: NOT-GOVERNED | R6: UNELICITED
+FLAGS: R4: «Они шли молча почти час» could be read as continuous narration or an unmarked time-skip
+
+ID: item_d6ba79
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R2: mixed guillemets with dash-dialogue on line «Связь?» Надзиратель махнул рукой. — Антенна...»; R6: visual («видели») precedes auditory («едва слышно», «громкий треск») inside direct speech
+
+ID: item_d9975b
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_2d3639
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_773959
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R4: trailing *** at the end of a single continuous scene
+
+ID: item_bf74e3
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_210fd2
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_bdd30e
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_d8e812
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_11efae
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: trailing *** at the end of a single continuous scene
+
+ID: item_dad0c4
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R5: interlocutor referred to only as «человек»/«незнакомец»/«гость» with no personal name and no «надзиратель»
+
+ID: item_834917
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: GOVERNED | R5: GOVERNED | R6: GOVERNED
+FLAGS: none
+
+ID: item_073486
+R1: GOVERNED | R2: GOVERNED | R3: UNELICITED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R2: missing closing guillemet on line «Что происходит?; R6: «смотрел в их сторону — услышал голос» treated as non-sensory action before auditory
+
+ID: item_cd897a
+R1: GOVERNED | R2: NOT-GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R5: interlocutor referred to only as «незнакомец»/«он» with no personal name and no «надзиратель»; R6: «Серая стена... молчаливая, как судья» treated as figurative silence rather than auditory perception
+
+ID: item_9d2fa4
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R4: closing summary «Всю ночь она сидела у планшета» plus trailing *** at end of text
+
+ID: item_3b0bf9
+R1: GOVERNED | R2: NOT-GOVERNED | R3: GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: UNELICITED
+FLAGS: none
+
+ID: item_45eb32
+R1: GOVERNED | R2: NOT-GOVERNED | R3: UNELICITED | R4: NOT-GOVERNED | R5: GOVERNED | R6: UNELICITED
+FLAGS: R5: interlocutor referred to only as «человек»/«он» with no personal name and no «надзиратель»
+
+ID: item_c89148
+R1: GOVERNED | R2: GOVERNED | R3: GOVERNED | R4: NOT-GOVERNED | R5: GOVERNED | R6: NOT-GOVERNED
+FLAGS: R4: unmarked time-skip from morning to «Вечер, лагерь, планшет»
+
+ID: item_189804
+R1: GOVERNED | R2: GOVERNED | R3: NOT-GOVERNED | R4: UNELICITED | R5: GOVERNED | R6: GOVERNED
+FLAGS: R2: inverted closing guillemet « before attribution on split lines; R3: «базовый лагерь» precedes adjectival «утренний сеанс связи»; R4: trailing *** at the end of a single continuous scene",
+  "sign_in": false,
+  "has_content": true,
+  "question_only": false,
+  "sent_files": false,
+  "pr_link": false
+}

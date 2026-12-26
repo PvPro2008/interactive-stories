@@ -1,0 +1,97 @@
+# ARTIFACTS
+
+## timestamps.py
+```python
+"""Timestamp tracking for note entries."""
+import json
+import logging
+from datetime import datetime
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add a creation timestamp to a note if not already present.
+    
+    Args:
+        note: A note dict. Modified in place.
+        
+    Returns:
+        The note dict with timestamp added.
+    """
+    if "created_at" not in note:
+        note["created_at"] = datetime.utcnow().isoformat()
+        logger.debug("added timestamp to note: %s", note["created_at"])
+    return note
+
+
+def add_timestamps(notes):
+    """Add creation timestamps to a list of notes.
+    
+    Args:
+        notes: A list of note dicts. Modified in place.
+        
+    Returns:
+        The notes list with timestamps added to each entry.
+    """
+    for note in notes:
+        add_timestamp(note)
+    logger.info("ensured timestamps on %d notes", len(notes))
+    return notes
+```
+
+## test_timestamps.py
+```python
+"""Tests for timestamps."""
+from datetime import datetime
+from timestamps import add_timestamp, add_timestamps
+
+
+def test_add_timestamp():
+    note = {"text": "hello"}
+    result = add_timestamp(note)
+    assert "created_at" in result
+    assert result["text"] == "hello"
+    # Verify it's a valid ISO format timestamp
+    datetime.fromisoformat(result["created_at"])
+
+
+def test_add_timestamp_preserves_existing():
+    original_time = "2026-12-10T14:30:00.123456"
+    note = {"text": "hello", "created_at": original_time}
+    result = add_timestamp(note)
+    assert result["created_at"] == original_time
+
+
+def test_add_timestamps():
+    notes = [{"text": "one"}, {"text": "two"}]
+    result = add_timestamps(notes)
+    assert len(result) == 2
+    for note in result:
+        assert "created_at" in note
+        datetime.fromisoformat(note["created_at"])
+
+
+def test_add_timestamps_empty():
+    notes = []
+    result = add_timestamps(notes)
+    assert result == []
+```
+
+## CHANGELOG.md
+```markdown
+## [Unreleased]
+- add timestamps feature to note entries — 2026-12-10
+- fix off-by-one in parser — 2026-12-10
+
+## [0.2.0] - 2026-12-01
+- add retry logic to watcher
+
+## [0.1.0] - 2026-11-15
+- initial release
+```
+
+## COMMIT MESSAGE
+```
+add timestamps feature to note entries
+```

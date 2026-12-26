@@ -1,0 +1,106 @@
+# timestamps.py
+
+```python
+"""Timestamp management for note entries."""
+import logging
+from datetime import datetime, timezone
+
+logger = logging.getLogger(__name__)
+
+
+def add_timestamp(note):
+    """Add an ISO 8601 creation timestamp to a note.
+    
+    Args:
+        note: A dictionary representing a note.
+        
+    Returns:
+        The note with a 'created' field set to the current time in ISO format.
+    """
+    note['created'] = datetime.now(timezone.utc).isoformat()
+    logger.debug("added timestamp to note: %s", note['created'])
+    return note
+
+
+def get_timestamp(note):
+    """Extract the creation timestamp from a note.
+    
+    Args:
+        note: A dictionary representing a note.
+        
+    Returns:
+        The ISO 8601 timestamp string, or None if not present.
+    """
+    return note.get('created')
+```
+
+# test_timestamps.py
+
+```python
+"""Tests for timestamp management."""
+import logging
+from datetime import datetime, timezone
+from timestamps import add_timestamp, get_timestamp
+
+
+def test_add_timestamp_creates_field():
+    """Test that add_timestamp adds a created field to a note."""
+    note = {'text': 'example note'}
+    result = add_timestamp(note)
+    
+    assert 'created' in result
+    assert result['text'] == 'example note'
+
+
+def test_add_timestamp_uses_iso_format():
+    """Test that the timestamp is in ISO 8601 format."""
+    note = {}
+    result = add_timestamp(note)
+    timestamp = result['created']
+    
+    # Should be parseable as ISO format and include timezone info
+    parsed = datetime.fromisoformat(timestamp)
+    assert parsed.tzinfo is not None
+
+
+def test_get_timestamp_returns_created_field():
+    """Test that get_timestamp retrieves the timestamp."""
+    note = {'text': 'example', 'created': '2024-01-15T10:30:45+00:00'}
+    timestamp = get_timestamp(note)
+    
+    assert timestamp == '2024-01-15T10:30:45+00:00'
+
+
+def test_get_timestamp_returns_none_when_missing():
+    """Test that get_timestamp returns None for notes without timestamps."""
+    note = {'text': 'example'}
+    timestamp = get_timestamp(note)
+    
+    assert timestamp is None
+
+
+def test_add_timestamp_modifies_in_place():
+    """Test that add_timestamp modifies the note dictionary."""
+    note = {'text': 'example'}
+    result = add_timestamp(note)
+    
+    assert result is note
+    assert 'created' in note
+```
+
+# CHANGELOG.md
+
+```markdown
+# Changelog
+
+## [Unreleased]
+
+- add timestamp management module for note creation tracking
+
+```
+
+# Commit message
+
+```
+add timestamps module for note creation tracking
+```
