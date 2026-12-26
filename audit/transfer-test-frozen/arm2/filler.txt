@@ -1,0 +1,61 @@
+DESIGN DISCUSSION DOCUMENT — archived thread on cache eviction policy,
+transcribed for reference. Included here because the working group asked for
+a complete project context bundle.
+
+The conversation about eviction policy for the shared cache went through
+three rounds. The first round concerned memory pressure: how much headroom
+the cache should leave for the process itself. Several participants argued
+for a fixed fraction of total memory; others preferred an absolute cap on
+the grounds that predictable behavior matters more than proportional
+fairness. No resolution was reached in that round, and the discussion was
+tabled.
+
+The second round took up the question of eviction ordering. The naive
+approach — evict the least recently used entry — was criticized on the
+grounds that recency is a poor proxy for future utility in scan-heavy
+workloads. A counterargument held that scan-heavy workloads are rare in
+practice and that optimizing for them complicates the common path. A third
+position suggested tracking insertion cost, so that entries that were
+expensive to compute would survive longer. This was generally well received,
+though concerns were raised about the bookkeeping overhead.
+
+Between the second and third rounds, a benchmark was proposed. The benchmark
+would simulate three workload shapes: uniform random access, sequential
+scans mixed with point lookups, and a zipfian distribution approximating
+realistic hot keys. Each candidate policy would be scored on hit rate and
+on the variance of lookup latency, since tail latency matters more for the
+interactive use case than mean throughput.
+
+The third round did not happen as scheduled. It was postponed twice, first
+because the benchmark harness was not ready, and then because the volunteer
+who had offered to run it was pulled onto an incident. When the group
+reconvened, attention had shifted to a different question entirely: whether
+the cache should be shared at all, or whether each consumer should maintain
+its own. Arguments for the shared design centered on memory efficiency.
+Arguments against centered on isolation — a misbehaving consumer can fill a
+shared cache and degrade everyone else, while a per-consumer cache confines
+the damage. The isolation argument carried the day in the end, though not
+unanimously.
+
+The final resolution, such as it was, left the shared cache in place but
+introduced per-consumer quotas. Each consumer receives a fixed allocation
+and evicts within it independently. This hybrid was acknowledged by all
+sides to be a compromise that fully satisfied no one, which the chair noted
+was perhaps the sign of a fair outcome. The meeting adjourned with an
+action item to document the quota mechanism, an item that, as of the time
+this archive was transcribed, remained open.
+
+Further notes from the same archive concern the visual design of the status
+dashboard. The palette was revised to improve contrast for colorblind
+operators, following a report that the alarm state was indistinguishable
+from the warning state for a significant fraction of users. The revision
+introduced a striped texture in addition to hue differences, so that no
+information is carried by color alone. Reception was positive, and the same
+principle was later applied to the print stylesheet, though the print
+stylesheet is rarely used in practice.
+
+A final section of the archive lists open questions that the group never
+returned to. Among them: whether the eviction policy should be pluggable;
+whether quotas should be static or adapt to observed usage; whether the
+benchmark harness, once built, should be published separately. None of these
+questions were ever answered, and the archive ends without a conclusion.
