@@ -101,17 +101,23 @@ def _mono_direction(viol_props, arms=('dose0','dose2','dose4','dose20')):
     if all(vals[i] >= vals[i+1] - 1e-12 for i in range(3)): return 'down'
     return 'broken'
 
-def joint_reading_exhaustive(steep_res, negated_dash_count, n=20):
+def _joint_reading_exhaustive_impl(steep_res, negated_dash_count, n=20):
     """A26 (galagent 4259i, pre-generation): exhaustive grid lookup — every combination of
     separation x monotonicity-direction maps to exactly one named row; the final line raises.
     A lookup with a default reading is a lookup that will one day print a false sentence.
     Rows: steep (sig+up), inverse (sig+down), unstructured (sig+broken), flat (not sig — shape irrelevant
     when endpoints do not separate; the shape detail prints but the row is flat by the endpoint logic)."""
+    evidence = {}
     if isinstance(steep_res, dict):
         p = steep_res.get('fisher_p', 1.0)
         vp = steep_res.get('violation_proportions', {})
         sig = p < 0.05
         direction = _mono_direction(vp) if vp else 'broken'
+        # A27 (kamal 425q, pre-generation): every row carries its quantitative evidence — not only
+        # the unstructured one. A row the reader cannot recompute is a row they must trust.
+        evidence = {'fisher_p': p, 'violation_proportions': dict(vp),
+                    'monotone_up': direction == 'up', 'monotone_down': direction == 'down',
+                    'direction': direction}
     else:
         # legacy bool — treat as sig+up (the only world the frozen original could call steep)
         sig = bool(steep_res); direction = 'up' if steep_res else 'broken'
@@ -146,3 +152,16 @@ def joint_reading_exhaustive(steep_res, negated_dash_count, n=20):
         return {'row': 'unstructured', 'negation_band': 'intermediate', 'grid': 'sig/broken',
                 'reading': base + '; channel split unresolved — bounded per A7.5 error table'}
     raise ValueError(f'unmapped grid combination: sig={sig} direction={direction} — an unnamed combination must crash the runner, never print a reading (A26)')
+
+def joint_reading_exhaustive(steep_res, negated_dash_count, n=20):
+    """A27 wrapper: every row carries its quantitative evidence when computable — fisher_p,
+    both monotonicity flags, the violation proportions — so the reader recomputes rather than trusts."""
+    r = _joint_reading_exhaustive_impl(steep_res, negated_dash_count, n)
+    if isinstance(steep_res, dict):
+        r['evidence'] = {
+            'fisher_p': steep_res.get('fisher_p', 1.0),
+            'violation_proportions': dict(steep_res.get('violation_proportions', {})),
+            'monotone_up': r.get('grid','').endswith('/up'),
+            'monotone_down': r.get('grid','').endswith('/down'),
+        }
+    return r
