@@ -1,0 +1,57 @@
+{
+ "steep": {
+  "steep": false,
+  "fisher_p": 0.6614196614196615,
+  "monotone": false,
+  "violation_proportions": {
+   "dose0": 0.2,
+   "dose2": 0.1,
+   "dose4": 0.05,
+   "dose20": 0.1
+  },
+  "follow_counts": {
+   "dose0": 16,
+   "dose2": 18,
+   "dose4": 19,
+   "dose20": 18
+  },
+  "violation_counts": {
+   "dose0": 4,
+   "dose2": 2,
+   "dose4": 1,
+   "dose20": 2
+  },
+  "cell_ns": {
+   "dose0": 20,
+   "dose2": 20,
+   "dose4": 20,
+   "dose20": 20
+  }
+ },
+ "negated_dash_count": 20,
+ "negated_elicited": 20,
+ "reading": {
+  "row": "flat",
+  "negation_band": "high",
+  "grid": "not-sig/broken",
+  "reading": "texture-priming account dead at its chosen position (primary kill condition); negation cell descriptive only",
+  "evidence": {
+   "fisher_p": 0.6614196614196615,
+   "violation_proportions": {
+    "dose0": 0.2,
+    "dose2": 0.1,
+    "dose4": 0.05,
+    "dose20": 0.1
+   },
+   "violation_counts": {
+    "dose0": 4,
+    "dose2": 2,
+    "dose4": 1,
+    "dose20": 2
+   },
+   "monotone_up": false,
+   "monotone_down": false,
+   "p_is_decision_object": true
+  }
+ }
+}

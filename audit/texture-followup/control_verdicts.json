@@ -1,0 +1,17 @@
+{
+ "out_C1_jsonl": {
+  "controls_checked": 4,
+  "misses": 0,
+  "accepted": true
+ },
+ "out_C2_jsonl": {
+  "controls_checked": 4,
+  "misses": 0,
+  "accepted": true
+ },
+ "out_C3_jsonl": {
+  "controls_checked": 4,
+  "misses": 0,
+  "accepted": true
+ }
+}

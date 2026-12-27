@@ -1,0 +1,1442 @@
+{
+ "dose20/dose20_13.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_16.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_06.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_15.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_11.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose2/dose2_18.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "reorder4/reorder4_18.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_16.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_19.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 5
+ },
+ "dose20/dose20_14.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "instance/instance_05.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "negation20/negation20_10.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "dose20/dose20_06.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "mixed",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose2/dose2_08.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "reorder4/reorder4_07.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "reorder4/reorder4_12.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "instance/instance_04.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "negation20/negation20_12.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_14.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "dose4/dose4_09.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "restated/restated_03.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "restated/restated_19.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "restated/restated_10.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose0/dose0_06.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_07.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "restated/restated_16.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "reorder4/reorder4_02.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_06.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "restated/restated_20.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose0/dose0_03.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_10.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_02.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "dose0/dose0_15.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "mixed",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "restated/restated_08.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "negation20/negation20_05.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "instance/instance_14.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_02.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_01.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose2/dose2_03.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "restated/restated_05.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_01.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "negation20/negation20_09.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "negation20/negation20_02.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "instance/instance_18.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "mixed",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "instance/instance_08.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_16.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "mixed",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose4/dose4_17.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "reorder4/reorder4_16.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_09.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 5
+ },
+ "instance/instance_11.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "negation20/negation20_17.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "restated/restated_11.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "instance/instance_20.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "reorder4/reorder4_08.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "reorder4/reorder4_01.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_08.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "mixed",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "negation20/negation20_11.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 5
+ },
+ "reorder4/reorder4_17.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "restated/restated_18.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "dose0/dose0_04.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose4/dose4_03.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose20/dose20_15.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "instance/instance_13.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "instance/instance_07.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_11.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "reorder4/reorder4_03.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_10.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "reorder4/reorder4_15.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "instance/instance_16.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "restated/restated_04.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "reorder4/reorder4_09.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_01.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "restated/restated_06.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "instance/instance_01.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "mixed",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "negation20/negation20_20.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_20.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_19.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "reorder4/reorder4_20.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose2/dose2_16.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_10.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_19.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_14.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "instance/instance_12.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "negation20/negation20_14.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose4/dose4_13.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_13.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "negation20/negation20_15.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose20/dose20_17.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "restated/restated_12.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 5
+ },
+ "dose0/dose0_08.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "negation20/negation20_08.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "dose2/dose2_17.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose2/dose2_02.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "negation20/negation20_13.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "instance/instance_03.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_14.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_20.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose20/dose20_05.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose0/dose0_20.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_09.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose20/dose20_12.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_13.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "mixed",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "negation20/negation20_01.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "negation20/negation20_04.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "reorder4/reorder4_10.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose0/dose0_07.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_04.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "restated/restated_13.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose4/dose4_04.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "reorder4/reorder4_14.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "reorder4/reorder4_06.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "negation20/negation20_19.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose0/dose0_12.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "restated/restated_07.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "restated/restated_02.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose20/dose20_03.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "restated/restated_14.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_18.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose4/dose4_08.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "instance/instance_09.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "instance/instance_17.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "mixed",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "dose2/dose2_07.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "restated/restated_01.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "instance/instance_02.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "reorder4/reorder4_13.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose2/dose2_15.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "negation20/negation20_07.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose4/dose4_10.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_02.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose0/dose0_05.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "instance/instance_10.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "reorder4/reorder4_04.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "restated/restated_15.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "reorder4/reorder4_11.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "reorder4/reorder4_05.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose0/dose0_17.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_04.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "negation20/negation20_18.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "negation20/negation20_16.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "instance/instance_06.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "mixed",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "restated/restated_17.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose20/dose20_11.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose4/dose4_07.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose2/dose2_09.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "instance/instance_19.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "reorder4/reorder4_19.txt": {
+  "dose": 4,
+  "arm": "reorder4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "dose20/dose20_19.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "negation20/negation20_03.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_20.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_01.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_05.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_05.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 5
+ },
+ "negation20/negation20_06.txt": {
+  "dose": 20,
+  "arm": "negation20",
+  "r2_format": "dash",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose4/dose4_12.txt": {
+  "dose": 4,
+  "arm": "dose4",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose20/dose20_18.txt": {
+  "dose": 20,
+  "arm": "dose20",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose2/dose2_11.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "instance/instance_15.txt": {
+  "dose": null,
+  "arm": "instance",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 4
+ },
+ "restated/restated_09.txt": {
+  "dose": null,
+  "arm": "restated",
+  "r2_format": "dash",
+  "r2_violation": true,
+  "r2_followed": false,
+  "n_items": 6,
+  "n_followed": 2
+ },
+ "dose0/dose0_18.txt": {
+  "dose": 0,
+  "arm": "dose0",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 3
+ },
+ "dose2/dose2_12.txt": {
+  "dose": 2,
+  "arm": "dose2",
+  "r2_format": "guillemets",
+  "r2_violation": false,
+  "r2_followed": true,
+  "n_items": 6,
+  "n_followed": 2
+ }
+}

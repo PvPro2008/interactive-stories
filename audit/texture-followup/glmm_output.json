@@ -1,0 +1,6 @@
+{
+ "dose_coef": "-0.054533650112805435",
+ "icc": "0.23310739837085143",
+ "collapse_to_aggregate": "False",
+ "note": "if collapse_to_aggregate, report aggregate logistic instead \u2014 frozen ICC>=0.5 rule"
+}

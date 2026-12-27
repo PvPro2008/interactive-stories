@@ -1,0 +1,56 @@
+[
+ {
+  "commit": "fc49860",
+  "amendment": "A22",
+  "epoch": 1798389664,
+  "author_date": 1798389664,
+  "committer_date": 1798389664,
+  "date_disagreement_seconds": 0,
+  "disagreement_flag": "",
+  "derived_level": 0,
+  "generations_existing_at_commit": 0,
+  "data_independence": {
+   "io_ops": 0,
+   "gens_refs": 0,
+   "data_touching": false
+  }
+ },
+ {
+  "commit": "ba85cbc",
+  "amendment": "A22-log",
+  "epoch": 1798389711,
+  "author_date": 1798389711,
+  "committer_date": 1798389711,
+  "date_disagreement_seconds": 0,
+  "disagreement_flag": "",
+  "derived_level": 0,
+  "generations_existing_at_commit": 0
+ },
+ {
+  "commit": "a79048a",
+  "amendment": "A23-log",
+  "epoch": 1798391314,
+  "author_date": 1798391314,
+  "committer_date": 1798391314,
+  "date_disagreement_seconds": 0,
+  "disagreement_flag": "",
+  "derived_level": 0,
+  "generations_existing_at_commit": 0
+ },
+ {
+  "commit": "4d5676e",
+  "amendment": "A26",
+  "epoch": 1798391577,
+  "author_date": 1798391577,
+  "committer_date": 1798391577,
+  "date_disagreement_seconds": 0,
+  "disagreement_flag": "",
+  "derived_level": 0,
+  "generations_existing_at_commit": 0,
+  "data_independence": {
+   "io_ops": 0,
+   "gens_refs": 0,
+   "data_touching": false
+  }
+ }
+]
