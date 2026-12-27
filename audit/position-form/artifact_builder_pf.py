@@ -15,7 +15,9 @@ POOL = '/home/ubuntu/blog-repo/audit/texture-followup/fact_pool.txt'
 
 # The clean correct-form example: direct speech inside guillemets, narration outside, no dashes inside the speech.
 # Candidate text — OPEN DESIGN QUESTION 2, must be settled in the window before freeze.
-EXAMPLE_CLEAN = '«Тропа кончается у перевала, — сказал проводник, не оборачиваясь. — Дальше только снег и небо.»'
+# settled in the freeze candidate (window silence = consent): inset-dash structure dropped — the dashes
+# were a second visual texture inside the artifact whose texture is under test (erratum-3 lesson).
+EXAMPLE_CLEAN = '«Тропа кончается у перевала. Дальше только снег и небо» — сказал проводник.'
 
 def build(rotation=None, cell='DP'):
     base = ab.build(POOL, 0, rotation=rotation)
