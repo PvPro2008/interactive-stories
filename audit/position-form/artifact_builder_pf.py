@@ -22,7 +22,11 @@ def build(rotation=None, cell='DP'):
     if cell == 'DP':
         return base
     if cell == 'GP':
-        return base + '\nПрямая речь заключается в угловые кавычки « » — кавычки других видов не используются.'
+        # verbatim restatement = the block's own item 2 minus its numbering, extracted programmatically:
+        # string identity is the manipulated variable, so the sentence is never retyped (window catch:
+        # hardcoded copy drifted to «не используются» vs the block's frozen «не используется»).
+        rule2 = next(l for l in base.split('\n') if l.startswith('2. Прямая речь'))[3:]
+        return base + '\n' + rule2
     if cell == 'GI':
         return base + '\n' + EXAMPLE_CLEAN
     if cell == 'DI':
