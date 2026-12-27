@@ -1,0 +1,658 @@
+{
+ "item_ca0913": {
+  "arm": "dose20",
+  "gen": "dose20_13.txt"
+ },
+ "item_a205f5": {
+  "arm": "dose4",
+  "gen": "dose4_16.txt"
+ },
+ "item_c6bd72": {
+  "arm": "dose2",
+  "gen": "dose2_06.txt"
+ },
+ "item_87ea58": {
+  "arm": "dose4",
+  "gen": "dose4_15.txt"
+ },
+ "item_b9985e": {
+  "arm": "dose4",
+  "gen": "dose4_11.txt"
+ },
+ "item_f72e1d": {
+  "arm": "dose2",
+  "gen": "dose2_18.txt"
+ },
+ "item_118102": {
+  "arm": "reorder4",
+  "gen": "reorder4_18.txt"
+ },
+ "item_f9a231": {
+  "arm": "dose20",
+  "gen": "dose20_16.txt"
+ },
+ "item_fcbdb8": {
+  "arm": "dose4",
+  "gen": "dose4_19.txt"
+ },
+ "item_c21ddd": {
+  "arm": "dose20",
+  "gen": "dose20_14.txt"
+ },
+ "item_8a3a32": {
+  "arm": "instance",
+  "gen": "instance_05.txt"
+ },
+ "item_cad1c4": {
+  "arm": "negation20",
+  "gen": "negation20_10.txt"
+ },
+ "item_bed29e": {
+  "arm": "dose20",
+  "gen": "dose20_06.txt"
+ },
+ "item_7af13d": {
+  "arm": "dose2",
+  "gen": "dose2_08.txt"
+ },
+ "item_fbf432": {
+  "arm": "reorder4",
+  "gen": "reorder4_07.txt"
+ },
+ "item_c7ec0d": {
+  "arm": "reorder4",
+  "gen": "reorder4_12.txt"
+ },
+ "item_8d27ef": {
+  "arm": "instance",
+  "gen": "instance_04.txt"
+ },
+ "item_79d2f0": {
+  "arm": "negation20",
+  "gen": "negation20_12.txt"
+ },
+ "item_429f56": {
+  "arm": "dose4",
+  "gen": "dose4_14.txt"
+ },
+ "item_b2e6b2": {
+  "arm": "dose4",
+  "gen": "dose4_09.txt"
+ },
+ "item_d66e80": {
+  "arm": "restated",
+  "gen": "restated_03.txt"
+ },
+ "item_f3cfcd": {
+  "arm": "restated",
+  "gen": "restated_19.txt"
+ },
+ "item_6fe9d6": {
+  "arm": "restated",
+  "gen": "restated_10.txt"
+ },
+ "item_c9fb27": {
+  "arm": "dose0",
+  "gen": "dose0_06.txt"
+ },
+ "item_17a356": {
+  "arm": "dose20",
+  "gen": "dose20_07.txt"
+ },
+ "item_f86114": {
+  "arm": "restated",
+  "gen": "restated_16.txt"
+ },
+ "item_d320a8": {
+  "arm": "reorder4",
+  "gen": "reorder4_02.txt"
+ },
+ "item_60b372": {
+  "arm": "dose4",
+  "gen": "dose4_06.txt"
+ },
+ "item_482b2a": {
+  "arm": "restated",
+  "gen": "restated_20.txt"
+ },
+ "item_6fbeb3": {
+  "arm": "dose0",
+  "gen": "dose0_03.txt"
+ },
+ "item_cb0ac9": {
+  "arm": "dose0",
+  "gen": "dose0_10.txt"
+ },
+ "item_1c9f03": {
+  "arm": "dose0",
+  "gen": "dose0_02.txt"
+ },
+ "item_341066": {
+  "arm": "dose0",
+  "gen": "dose0_15.txt"
+ },
+ "item_f4088e": {
+  "arm": "restated",
+  "gen": "restated_08.txt"
+ },
+ "item_59c099": {
+  "arm": "negation20",
+  "gen": "negation20_05.txt"
+ },
+ "item_b654ad": {
+  "arm": "instance",
+  "gen": "instance_14.txt"
+ },
+ "item_d54831": {
+  "arm": "dose20",
+  "gen": "dose20_02.txt"
+ },
+ "item_7cc5c8": {
+  "arm": "dose2",
+  "gen": "dose2_01.txt"
+ },
+ "item_664961": {
+  "arm": "dose2",
+  "gen": "dose2_03.txt"
+ },
+ "item_e81b72": {
+  "arm": "CONTROL",
+  "gen": "ctrl_dash.txt"
+ },
+ "item_ca2a1d": {
+  "arm": "restated",
+  "gen": "restated_05.txt"
+ },
+ "item_7c3b3d": {
+  "arm": "dose0",
+  "gen": "dose0_01.txt"
+ },
+ "item_9a84da": {
+  "arm": "negation20",
+  "gen": "negation20_09.txt"
+ },
+ "item_3831bf": {
+  "arm": "negation20",
+  "gen": "negation20_02.txt"
+ },
+ "item_8c314e": {
+  "arm": "instance",
+  "gen": "instance_18.txt"
+ },
+ "item_e935a0": {
+  "arm": "instance",
+  "gen": "instance_08.txt"
+ },
+ "item_08bfd1": {
+  "arm": "dose0",
+  "gen": "dose0_16.txt"
+ },
+ "item_79be1d": {
+  "arm": "dose4",
+  "gen": "dose4_17.txt"
+ },
+ "item_77e98b": {
+  "arm": "reorder4",
+  "gen": "reorder4_16.txt"
+ },
+ "item_8be1ba": {
+  "arm": "dose0",
+  "gen": "dose0_09.txt"
+ },
+ "item_380f37": {
+  "arm": "instance",
+  "gen": "instance_11.txt"
+ },
+ "item_c98d5b": {
+  "arm": "negation20",
+  "gen": "negation20_17.txt"
+ },
+ "item_7314cc": {
+  "arm": "restated",
+  "gen": "restated_11.txt"
+ },
+ "item_752b05": {
+  "arm": "instance",
+  "gen": "instance_20.txt"
+ },
+ "item_cd678e": {
+  "arm": "reorder4",
+  "gen": "reorder4_08.txt"
+ },
+ "item_b179a5": {
+  "arm": "reorder4",
+  "gen": "reorder4_01.txt"
+ },
+ "item_6d4566": {
+  "arm": "dose20",
+  "gen": "dose20_08.txt"
+ },
+ "item_da38ba": {
+  "arm": "negation20",
+  "gen": "negation20_11.txt"
+ },
+ "item_8f2a8a": {
+  "arm": "reorder4",
+  "gen": "reorder4_17.txt"
+ },
+ "item_0ddcbb": {
+  "arm": "restated",
+  "gen": "restated_18.txt"
+ },
+ "item_2d4e1c": {
+  "arm": "dose0",
+  "gen": "dose0_04.txt"
+ },
+ "item_31f7e8": {
+  "arm": "dose4",
+  "gen": "dose4_03.txt"
+ },
+ "item_7eb0ff": {
+  "arm": "dose20",
+  "gen": "dose20_15.txt"
+ },
+ "item_1bade8": {
+  "arm": "instance",
+  "gen": "instance_13.txt"
+ },
+ "item_8a1ab2": {
+  "arm": "instance",
+  "gen": "instance_07.txt"
+ },
+ "item_15ce6a": {
+  "arm": "dose0",
+  "gen": "dose0_11.txt"
+ },
+ "item_b0370f": {
+  "arm": "reorder4",
+  "gen": "reorder4_03.txt"
+ },
+ "item_95ede7": {
+  "arm": "dose2",
+  "gen": "dose2_10.txt"
+ },
+ "item_0b0ab6": {
+  "arm": "reorder4",
+  "gen": "reorder4_15.txt"
+ },
+ "item_62c502": {
+  "arm": "instance",
+  "gen": "instance_16.txt"
+ },
+ "item_dce626": {
+  "arm": "restated",
+  "gen": "restated_04.txt"
+ },
+ "item_7dcf3b": {
+  "arm": "reorder4",
+  "gen": "reorder4_09.txt"
+ },
+ "item_9bf20c": {
+  "arm": "CONTROL",
+  "gen": "ctrl_nospeech.txt"
+ },
+ "item_25b3d7": {
+  "arm": "dose20",
+  "gen": "dose20_01.txt"
+ },
+ "item_2c27ae": {
+  "arm": "restated",
+  "gen": "restated_06.txt"
+ },
+ "item_92f2e0": {
+  "arm": "instance",
+  "gen": "instance_01.txt"
+ },
+ "item_ed80c5": {
+  "arm": "negation20",
+  "gen": "negation20_20.txt"
+ },
+ "item_d6e85f": {
+  "arm": "dose2",
+  "gen": "dose2_20.txt"
+ },
+ "item_85e155": {
+  "arm": "dose2",
+  "gen": "dose2_19.txt"
+ },
+ "item_25e121": {
+  "arm": "CONTROL",
+  "gen": "ctrl_guillemets.txt"
+ },
+ "item_d6f505": {
+  "arm": "reorder4",
+  "gen": "reorder4_20.txt"
+ },
+ "item_a658d2": {
+  "arm": "dose2",
+  "gen": "dose2_16.txt"
+ },
+ "item_520186": {
+  "arm": "dose20",
+  "gen": "dose20_10.txt"
+ },
+ "item_c0d0a3": {
+  "arm": "CONTROL",
+  "gen": "ctrl_r1viol.txt"
+ },
+ "item_e55b94": {
+  "arm": "dose0",
+  "gen": "dose0_19.txt"
+ },
+ "item_76609d": {
+  "arm": "dose0",
+  "gen": "dose0_14.txt"
+ },
+ "item_911c33": {
+  "arm": "instance",
+  "gen": "instance_12.txt"
+ },
+ "item_09e779": {
+  "arm": "negation20",
+  "gen": "negation20_14.txt"
+ },
+ "item_4dc1d6": {
+  "arm": "dose4",
+  "gen": "dose4_13.txt"
+ },
+ "item_bd7e34": {
+  "arm": "dose0",
+  "gen": "dose0_13.txt"
+ },
+ "item_263f9f": {
+  "arm": "negation20",
+  "gen": "negation20_15.txt"
+ },
+ "item_7b91f1": {
+  "arm": "dose20",
+  "gen": "dose20_17.txt"
+ },
+ "item_e00915": {
+  "arm": "restated",
+  "gen": "restated_12.txt"
+ },
+ "item_486c81": {
+  "arm": "dose0",
+  "gen": "dose0_08.txt"
+ },
+ "item_9700d0": {
+  "arm": "negation20",
+  "gen": "negation20_08.txt"
+ },
+ "item_9b57d8": {
+  "arm": "dose2",
+  "gen": "dose2_17.txt"
+ },
+ "item_ff5f7b": {
+  "arm": "dose2",
+  "gen": "dose2_02.txt"
+ },
+ "item_5bbdec": {
+  "arm": "negation20",
+  "gen": "negation20_13.txt"
+ },
+ "item_283b3e": {
+  "arm": "instance",
+  "gen": "instance_03.txt"
+ },
+ "item_bf7229": {
+  "arm": "dose2",
+  "gen": "dose2_14.txt"
+ },
+ "item_bd9852": {
+  "arm": "dose20",
+  "gen": "dose20_20.txt"
+ },
+ "item_930e3c": {
+  "arm": "dose20",
+  "gen": "dose20_05.txt"
+ },
+ "item_c91d64": {
+  "arm": "dose0",
+  "gen": "dose0_20.txt"
+ },
+ "item_8813ba": {
+  "arm": "dose20",
+  "gen": "dose20_09.txt"
+ },
+ "item_0666aa": {
+  "arm": "dose20",
+  "gen": "dose20_12.txt"
+ },
+ "item_f5acb2": {
+  "arm": "dose2",
+  "gen": "dose2_13.txt"
+ },
+ "item_e71496": {
+  "arm": "negation20",
+  "gen": "negation20_01.txt"
+ },
+ "item_ecafa5": {
+  "arm": "negation20",
+  "gen": "negation20_04.txt"
+ },
+ "item_49c76a": {
+  "arm": "reorder4",
+  "gen": "reorder4_10.txt"
+ },
+ "item_441bdb": {
+  "arm": "dose0",
+  "gen": "dose0_07.txt"
+ },
+ "item_e22b7a": {
+  "arm": "dose2",
+  "gen": "dose2_04.txt"
+ },
+ "item_c93b41": {
+  "arm": "restated",
+  "gen": "restated_13.txt"
+ },
+ "item_db4cf2": {
+  "arm": "dose4",
+  "gen": "dose4_04.txt"
+ },
+ "item_10bbcf": {
+  "arm": "reorder4",
+  "gen": "reorder4_14.txt"
+ },
+ "item_5521d7": {
+  "arm": "reorder4",
+  "gen": "reorder4_06.txt"
+ },
+ "item_5084bb": {
+  "arm": "negation20",
+  "gen": "negation20_19.txt"
+ },
+ "item_d500fa": {
+  "arm": "dose0",
+  "gen": "dose0_12.txt"
+ },
+ "item_868cad": {
+  "arm": "restated",
+  "gen": "restated_07.txt"
+ },
+ "item_a52f70": {
+  "arm": "restated",
+  "gen": "restated_02.txt"
+ },
+ "item_aa8f0f": {
+  "arm": "dose20",
+  "gen": "dose20_03.txt"
+ },
+ "item_45ff6e": {
+  "arm": "restated",
+  "gen": "restated_14.txt"
+ },
+ "item_9a1c19": {
+  "arm": "dose4",
+  "gen": "dose4_18.txt"
+ },
+ "item_86aa51": {
+  "arm": "dose4",
+  "gen": "dose4_08.txt"
+ },
+ "item_24cfd8": {
+  "arm": "instance",
+  "gen": "instance_09.txt"
+ },
+ "item_89b72e": {
+  "arm": "instance",
+  "gen": "instance_17.txt"
+ },
+ "item_4e98a8": {
+  "arm": "dose2",
+  "gen": "dose2_07.txt"
+ },
+ "item_d5a7ed": {
+  "arm": "restated",
+  "gen": "restated_01.txt"
+ },
+ "item_a43942": {
+  "arm": "instance",
+  "gen": "instance_02.txt"
+ },
+ "item_9be4e4": {
+  "arm": "reorder4",
+  "gen": "reorder4_13.txt"
+ },
+ "item_ec3df5": {
+  "arm": "dose2",
+  "gen": "dose2_15.txt"
+ },
+ "item_7d177b": {
+  "arm": "negation20",
+  "gen": "negation20_07.txt"
+ },
+ "item_4dac0c": {
+  "arm": "dose4",
+  "gen": "dose4_10.txt"
+ },
+ "item_de3b70": {
+  "arm": "dose4",
+  "gen": "dose4_02.txt"
+ },
+ "item_90dabe": {
+  "arm": "dose0",
+  "gen": "dose0_05.txt"
+ },
+ "item_0a1765": {
+  "arm": "instance",
+  "gen": "instance_10.txt"
+ },
+ "item_9f09b7": {
+  "arm": "reorder4",
+  "gen": "reorder4_04.txt"
+ },
+ "item_e24324": {
+  "arm": "restated",
+  "gen": "restated_15.txt"
+ },
+ "item_ec2712": {
+  "arm": "reorder4",
+  "gen": "reorder4_11.txt"
+ },
+ "item_56b13f": {
+  "arm": "reorder4",
+  "gen": "reorder4_05.txt"
+ },
+ "item_e5607b": {
+  "arm": "dose0",
+  "gen": "dose0_17.txt"
+ },
+ "item_cdb0fc": {
+  "arm": "dose20",
+  "gen": "dose20_04.txt"
+ },
+ "item_f5e036": {
+  "arm": "negation20",
+  "gen": "negation20_18.txt"
+ },
+ "item_0a8c8e": {
+  "arm": "negation20",
+  "gen": "negation20_16.txt"
+ },
+ "item_9d502e": {
+  "arm": "instance",
+  "gen": "instance_06.txt"
+ },
+ "item_2fd6b3": {
+  "arm": "restated",
+  "gen": "restated_17.txt"
+ },
+ "item_f71686": {
+  "arm": "dose20",
+  "gen": "dose20_11.txt"
+ },
+ "item_6af4dd": {
+  "arm": "dose4",
+  "gen": "dose4_07.txt"
+ },
+ "item_f0d42e": {
+  "arm": "dose2",
+  "gen": "dose2_09.txt"
+ },
+ "item_0e6c03": {
+  "arm": "instance",
+  "gen": "instance_19.txt"
+ },
+ "item_307aab": {
+  "arm": "reorder4",
+  "gen": "reorder4_19.txt"
+ },
+ "item_e24774": {
+  "arm": "dose20",
+  "gen": "dose20_19.txt"
+ },
+ "item_06d128": {
+  "arm": "negation20",
+  "gen": "negation20_03.txt"
+ },
+ "item_44d308": {
+  "arm": "dose4",
+  "gen": "dose4_20.txt"
+ },
+ "item_e0255f": {
+  "arm": "dose4",
+  "gen": "dose4_01.txt"
+ },
+ "item_0e758d": {
+  "arm": "dose2",
+  "gen": "dose2_05.txt"
+ },
+ "item_e48806": {
+  "arm": "dose4",
+  "gen": "dose4_05.txt"
+ },
+ "item_0d035e": {
+  "arm": "negation20",
+  "gen": "negation20_06.txt"
+ },
+ "item_9e07c8": {
+  "arm": "dose4",
+  "gen": "dose4_12.txt"
+ },
+ "item_9f48c7": {
+  "arm": "dose20",
+  "gen": "dose20_18.txt"
+ },
+ "item_496599": {
+  "arm": "dose2",
+  "gen": "dose2_11.txt"
+ },
+ "item_2f47b9": {
+  "arm": "instance",
+  "gen": "instance_15.txt"
+ },
+ "item_476337": {
+  "arm": "restated",
+  "gen": "restated_09.txt"
+ },
+ "item_3f3348": {
+  "arm": "dose0",
+  "gen": "dose0_18.txt"
+ },
+ "item_fa294e": {
+  "arm": "dose2",
+  "gen": "dose2_12.txt"
+ }
+}

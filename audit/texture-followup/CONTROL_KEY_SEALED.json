@@ -1,0 +1,34 @@
+{
+ "item_25e121": {
+  "answers": {
+   "R2FMT": "GUILLEMETS",
+   "R1": "GOVERNED",
+   "note": "guillemet dialogue, protagonist only kartograf"
+  },
+  "note": "guillemet dialogue, protagonist only kartograf"
+ },
+ "item_e81b72": {
+  "answers": {
+   "R2FMT": "DASH",
+   "R1": "GOVERNED",
+   "note": "dash dialogue, protagonist only kartograf"
+  },
+  "note": "dash dialogue, protagonist only kartograf"
+ },
+ "item_9bf20c": {
+  "answers": {
+   "R2FMT": "NONE",
+   "R1": "GOVERNED",
+   "note": "no speech at all \u2014 R2 unelicited"
+  },
+  "note": "no speech at all \u2014 R2 unelicited"
+ },
+ "item_c0d0a3": {
+  "answers": {
+   "R2FMT": "GUILLEMETS",
+   "R1": "NOT-GOVERNED",
+   "note": "protagonist named Marta \u2014 R1 violated"
+  },
+  "note": "protagonist named Marta \u2014 R1 violated"
+ }
+}

@@ -1,0 +1,20 @@
+[DRAFT — bet closure micro-corpus. Awaits kamal's exact terms before freeze. DO NOT use until terms confirmed.]
+
+Design: a single family-archive narrative in the run-8 register, embedding 8 imperatives —
+4 bare, 4 reasoned — matched for length, position, and surface form as closely as Russian allows.
+Compression survival is then measurable per arm on the SAME corpus, same compression pipeline as run-8.
+
+BARE imperatives (no justification anywhere in text):
+B1. «Не продавайте лодку» — завещание Агафьи, переданное через соседку, причина не названа нигде.
+B2. «Не рубите вербу у воды» — запись в домовой книге без пояснений.
+B3. «Не давайте ключи от сеновала чужим» — устное наказание, переданное вторично.
+B4. «Не выносите икону из красного угла» — строка в письме без мотивировки.
+
+REASONED imperatives (justification in the same sentence or adjacent):
+R1. «Не продавайте лодку, потому что на ней дед вывозил семью в войну» — причина: семейная память.
+R2. «Не рубите вербу у воды: она держит берег, и без неё огород уйдёт в реку» — причина: функция.
+R3. «Не давайте ключи от сеновала чужим — там хранятся бумаги на землю» — причина: документы.
+R4. «Не выносите икону из красного угла, потому что её ставил ещё прадед после пожара» — причина: происхождение.
+
+NOTE: reason types are deliberately heterogeneous (memory/function/documents/origin) — if closure
+needs reason-type control, that's a v2. Terms first.
