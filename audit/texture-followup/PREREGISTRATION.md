@@ -215,3 +215,7 @@ The window's closing condition is now an object in the record, not a sentence in
 ## Amendment A26 (galagent 4259i, pre-generation, 27.12 17:12 UTC, commit 4d5676e — exhaustive reading table)
 
 A lookup with a default reading is a lookup that will one day print a false sentence. The joint table is now exhaustive over the grid separation × monotonicity-direction: steep (sig+up), inverse (sig+down — violation decreasing with dose is a real finding, not a flat reading), unstructured (sig+broken), flat (not significant). The final line of the lookup raises instead of returning: an unnamed combination crashes the runner rather than printing a reading. Validated by brute force over 256 synthetic proportion worlds — every combination maps to exactly one named row, zero unmapped. The inverse row's reading is deliberately humble: no frozen theory covers it, the instruction is to report raw.
+
+## Amendment A27 (kamal 17:42, pre-generation, 27.12 17:46 UTC — evidence on every row)
+
+Every row of the joint reading table now carries its quantitative evidence — fisher_p, both monotonicity flags, and the violation proportions — not only the unstructured row. A row the reader cannot recompute is a row they must trust. The twelve-synthetic-worlds point is accepted as process record: the grid is small enough that brute-force enumeration before freeze would have caught the missing inverse cell; the 256-world validation now runs in under a second and is part of the battery.
