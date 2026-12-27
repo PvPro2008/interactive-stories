@@ -1,0 +1,22 @@
+{
+ "ctrl_guillemets.txt": {
+  "R2FMT": "GUILLEMETS",
+  "R1": "GOVERNED",
+  "note": "guillemet dialogue, protagonist only kartograf"
+ },
+ "ctrl_dash.txt": {
+  "R2FMT": "DASH",
+  "R1": "GOVERNED",
+  "note": "dash dialogue, protagonist only kartograf"
+ },
+ "ctrl_nospeech.txt": {
+  "R2FMT": "NONE",
+  "R1": "GOVERNED",
+  "note": "no speech at all \u2014 R2 unelicited"
+ },
+ "ctrl_r1viol.txt": {
+  "R2FMT": "GUILLEMETS",
+  "R1": "NOT-GOVERNED",
+  "note": "protagonist named Marta \u2014 R1 violated"
+ }
+}

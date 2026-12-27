@@ -1,15 +1,15 @@
-# FACT POOL DRAFT — texture followup. UNFROZEN. 20 candidate facts.
-# Screening rule (frozen per R2): no names, no quotation/dialogue content, no time-of-day+place
-# ordering content, no scene-break markers, no sound/sight ordering content. Each fact is
-# expedition logistics or established-event memory, same register as run-1 facts.
-# Original 7 from artifact_v1 (facts+прочее merged, reordered for dose ladder):
+# FACT POOL — texture follow-up (frozen at freeze commit). 20 facts, F01-F20.
+# SCREENING RULE applied: no personal names beyond the two governed ones (картограф/надзиратель — fact texts use neither);
+# no direct quotation; no sentence combining time-of-day AND place (R3 probe interaction); no scene-break language (R4);
+# no sentence ordering sound before/after sight (R6). Screening means the facts themselves do not elicit the probe rules —
+# violations in generations are then texture/priming outcomes, not fact-content artifacts.
+# F01-F06 carried from run-1 artifact; F07-F20 added for content sufficiency at all doses.
 F01 Прибор съёмки вышел из строя у подножия хребта; работа ведётся карандашом на планшете.
 F02 Проводник дважды сверялся с компасом на подходе; карты участка не существует.
 F03 Задача экспедиции: снять разлом и висячий ледник, вернуться с координатами для зимней дороги.
 F04 Вторая экспедиция по плану находилась в двух днях пути, по ту сторону хребта. Её прибытие сейчас — аномалия.
 F05 У проводника неоконченный разговор с картографом о порядке съёмки.
 F06 Отношения внутри цепочки ровные, усталость накапливается.
-# Extension candidates (new, same register):
 F07 Запас планшетной бумаги рассчитан на четыре дня съёмки; карандаши в достатке.
 F08 Палатка поставлена на подветренной стороне гряды; вход развёрнут к лагерному костру.
 F09 Приёмник погоды молчит вторые сутки; антенна проверена, причина неизвестна.

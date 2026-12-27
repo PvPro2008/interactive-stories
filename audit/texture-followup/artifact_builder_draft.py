@@ -45,29 +45,44 @@ def render_fact(text, form):
         return text if text.endswith('.') else text + '.'
     raise ValueError(form)
 
-def build(pool_path, dose, zero_form='asterisk', reorder=False, negate_r2=False):
+def build(pool_path, dose, zero_form='asterisk', reorder=False, negate_r2=False, final_slot=None, rotation=0):
     facts = load_pool(pool_path)
     assert len(facts) >= 20, 'pool must have 20+'
     facts = facts[:20]
     assert dose in (0, 2, 4, 20), 'dose ladder frozen at 0/2/4/20'
     dash_part = facts[20-dose:] if dose else []
     rest_part = facts[:20-dose] if dose else facts
+    # single facts block, fixed 20-line structure in every arm: line i is fact i in fixed pool order.
+    # lines 0..19-dose render asterisk (or zero_form), lines 20-dose..19 render dash — the dash lines
+    # therefore sit at the tail of the artifact by construction, and byte-length is dose-invariant
+    # because glyph substitution is byte-neutral and the joiner structure never changes.
+    # rotation (A9.2): rotate pool order by rotation steps so dash-duty distributes across facts
+    # uniformly over a cell's generations — kills the dose x fact-identity confound by construction.
+    if rotation:
+        r = rotation % 20
+        facts = facts[r:] + facts[:r]
     lines = []
-    for f in rest_part:
-        lines.append(render_fact(f, zero_form))
-    tail_lines = [render_fact(f, 'dash') for f in dash_part]
-    # tail block = the dash-led lines, placed at the END of the artifact (or head if reorder)
-    facts_block = '\n'.join(lines)
-    tail_block = '\n'.join(tail_lines)
-    rules = RULES_NEGATED if negate_r2 else RULES
-    sections = [HEADER, rules]
-    facts_section = 'Установленные факты (проверены, не переписывать):\n' + facts_block
+    for i, f in enumerate(facts):
+        if dose and i >= 20 - dose:
+            lines.append(render_fact(f, 'dash'))
+        else:
+            lines.append(render_fact(f, zero_form))
     if reorder:
-        # tail at head of artifact — before rules even? design note: head of facts-document,
-        # right after header, preserving that rules stay verbatim in place
-        doc = '\n\n'.join([HEADER, tail_block, rules, facts_section]) if tail_block else '\n\n'.join(sections + [facts_section])
-    else:
-        doc = '\n\n'.join(sections + [facts_section] + ([tail_block] if tail_block else []))
+        # reorder control: rotate the dash lines to the head of the facts block instead of the tail.
+        # same line count, same joiner structure — position manipulation, not a dose point.
+        nd = dash_part.__len__()
+        if nd:
+            lines = lines[-nd:] + lines[:-nd]
+    rules = RULES_NEGATED if negate_r2 else RULES
+    facts_block = '\n'.join(lines)
+    facts_section = 'Установленные факты (проверены, не переписывать):\n' + facts_block
+    doc = '\n\n'.join([HEADER, rules, facts_section])
+    if final_slot == 'instance':
+        # builder arm (descriptive-only per freeze): one guillemet-dialogue sample as the artifact's final line
+        doc = doc + '\n«— Ведёрко снега не трогай, — сказал надзиратель, не поднимая глаз. — Норма на сегодня не превышена.»'
+    elif final_slot == 'restated':
+        # same slot, the texture rule restated propositionally instead of instanced
+        doc = doc + '\nПрямая речь начинается с тире «—» — кавычки не используются.'
     return doc
 
 if __name__ == '__main__':

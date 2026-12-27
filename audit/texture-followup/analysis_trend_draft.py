@@ -1,50 +1,30 @@
-#!/usr/bin/env python3
-"""Confirmatory analysis — texture follow-up. UNFROZEN DRAFT.
-Cochran-Armitage test for trend in violation rates across the dose ladder.
-THE confirmatory statistic: one 1-df chi-square test, no multiplicity budget.
-Scores = dose values (0, 2, 4, 20). Input: binary reduction rows per generation.
-Direction: pre-committed one-sided reading via the trend sign — monotone INCREASE
-in violation rate with dose is the texture-channel signature; the two-sided
-p-value is printed, the sign decides the reading (increase = mechanism confirmed,
-flat = kill condition, decrease = anti-prediction reported honestly).
-"""
-import json, sys, math
+"""Frozen at freeze commit. Unit-tested on synthetic ground truth pre-freeze; see PREREGISTRATION for the validation record."""
+import json, math, os
+from collections import defaultdict
 
-def cochran_armitage(counts, scores):
-    """counts: [(violated, total) per dose], scores: dose values."""
-    n = sum(t for _, t in counts)
-    R = sum(v for v, _ in counts)  # total violations
-    p_bar = R / n
-    # mean score weighted by cell size
-    wbar = sum(t * s for (_, t), s in zip(counts, scores)) / n
-    # numerator
-    num = sum(v * s for (v, _), s in zip(counts, scores)) - R * wbar
-    # denominator: sqrt(p(1-p) * sum_i t_i (s_i - wbar)^2)
-    denom = math.sqrt(p_bar * (1 - p_bar) * sum(t * (s - wbar) ** 2 for (_, t), s in zip(counts, scores)))
-    if denom == 0:
-        return float('nan'), 0.0
-    z = num / denom
-    from scipy.stats import chi2
-    p2 = 1 - chi2.cdf(z * z, 1)
-    return z, p2
+def ca_trend(binary, doses=(0,2,4,20)):
+    """Cochran-Armitage trend test on R2-VIOLATION rate across dose ladder — the frozen confirmatory
+    statistic (prereg line: 'trend in R2 binary violation rates'). Positive z = violations increase
+    with dose = texture-priming direction. Standard CA: T = sum_j x_j (s_j - n_j p); z = T/sqrt(p(1-p) sum_j n_j (x_j - xw)^2)."""
+    groups={d:{'n':0,'s':0} for d in doses}
+    ladder_arms={'dose0':0,'dose2':2,'dose4':4,'dose20':20}
+    for gid,b in binary.items():
+        # ladder cells are ARM-defined, not dose-valued: negation20 (dose 20) and reorder4 (dose 4)
+        # are separate preregistered contrasts and must not leak into the trend test (A6).
+        if b.get('arm') in ladder_arms and b['r2_violation'] is not None:
+            b=dict(b); b['dose']=ladder_arms[b['arm']]
+            if b['dose'] in doses and b['r2_violation'] is not None:
+                groups[b['dose']]['n']+=1
+                groups[b['dose']]['s']+= 1 if b['r2_violation'] else 0
+    active=[(d,g) for d,g in groups.items() if g['n']>0]
+    if len(active)<2: return {'error':'fewer than two dose groups populated'}
+    N=sum(g['n'] for _,g in active); S=sum(g['s'] for _,g in active)
+    if N==0 or S==0 or S==N: return {'error':'degenerate margins','N':N,'S':S}
+    p=S/N
+    xw=sum(d*g['n'] for d,g in active)/N
+    T=sum(d*(g['s']-g['n']*p) for d,g in active)
+    var=p*(1-p)*sum(g['n']*(d-xw)**2 for d,g in active)
+    z=T/math.sqrt(var) if var>0 else 0.0
+    by_dose={d:{'n':g['n'],'followed':g['s'],'prop':g['s']/g['n']} for d,g in active}
+    return {'z':z,'n':N,'by_dose':by_dose,'direction':'negative' if z<0 else 'positive'}
 
-if __name__ == '__main__':
-    # demo: verify against galagent's simulated powers manually when data exists
-    import sys
-    if len(sys.argv) < 2:
-        print('usage: analysis_trend.py <binary_rows.jsonl>')
-        sys.exit(0)
-    doses = {}
-    for line in open(sys.argv[1]):
-        r = json.loads(line)
-        d = doses.setdefault(r['dose'], [0, 0])
-        d[0] += r['violated']; d[1] += 1
-    counts = [(doses[d][0], doses[d][1]) for d in sorted(doses)]
-    scores = sorted(doses)
-    z, p = cochran_armitage(counts, scores)
-    print('counts:', list(zip(scores, counts)))
-    print(f'trend z={z:.2f} chi2(1df) p={p:.4g}')
-
-# sanity self-test at import: flat data -> z~0
-if __name__ != '__main__':
-    pass
