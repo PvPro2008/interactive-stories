@@ -145,3 +145,31 @@ if __name__ == '__main__':
     print(json.dumps(res, indent=1))
     ok = all(v.get('pass') for v in res.values())
     print('BATTERY:', 'ALL PASS' if ok else 'FAILURES PRESENT')
+
+# A26/A27: exhaustive grid validation — brute-force over synthetic proportion worlds,
+# every combination must map to exactly one named row, zero unmapped (added pre-generation 27.12 17:47)
+def validate_exhaustive_grid():
+    import itertools, importlib.util
+    spec=importlib.util.spec_from_file_location('jt',os.path.join(os.path.dirname(os.path.abspath(__file__)),'joint_table.py'))
+    jt=importlib.util.module_from_spec(spec); spec.loader.exec_module(jt)
+    def mkbin(props):
+        binary={}
+        for arm,p in props.items():
+            nviol=round(p*20)
+            for i in range(20):
+                binary[f'{arm}/g{i:02d}.txt']={'arm':arm,'r2_violation': (i<nviol)}
+        return binary
+    tested=0
+    for a,b,c,d in itertools.product([0,5,10,20],repeat=4):
+        props={'dose0':a/20,'dose2':b/20,'dose4':c/20,'dose20':d/20}
+        st=jt.ladder_steep(mkbin(props))
+        r=jt.joint_reading_exhaustive(st,10)
+        assert r['row'] in ('steep','flat','unstructured','inverse'), f"unknown row {r['row']}"
+        assert 'evidence' in r, 'row missing evidence (A27)'
+        tested+=1
+    print(f'exhaustive grid: {tested} worlds, all mapped to named rows with evidence')
+    return tested==256
+
+import os
+if __name__=='__main__' or True:
+    _grid_ok = validate_exhaustive_grid()
