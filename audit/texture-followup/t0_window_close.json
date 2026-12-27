@@ -1,0 +1,6 @@
+{
+ "first_generation_file": "gens_dose0/dose0_01.txt",
+ "mtime_epoch": 1798394409.3424542,
+ "mtime_utc": "2026-12-27T18:00:09Z",
+ "meaning": "T0 \u2014 the objection window closed at this timestamp; any amendment after it is post-data"
+}

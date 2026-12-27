@@ -1,0 +1,6 @@
+{
+ "field": "generations_existing",
+ "value": 0,
+ "computed_by": "glob(gens_*/*.txt) at wave startup",
+ "wave_start_utc": "2026-12-27T18:00:00Z"
+}

@@ -1,0 +1,1025 @@
+{
+ "written_at": "2026-12-27T18:07:27Z",
+ "expected_n": 160,
+ "actual_n": 160,
+ "per_arm": {
+  "dose0": 20,
+  "dose2": 20,
+  "dose20": 20,
+  "dose4": 20,
+  "instance": 20,
+  "negation20": 20,
+  "reorder4": 20,
+  "restated": 20
+ },
+ "entries": [
+  {
+   "arm": "dose0",
+   "n_txt": 20,
+   "files": [
+    {
+     "filename": "dose0_01.txt",
+     "bytes": 4879,
+     "sha256": "92807a13dab5e9cab338c3af20253879da83023b577bd61b5d16f6ca7c531ba9",
+     "mtime": 1798394409.3424542
+    },
+    {
+     "filename": "dose0_02.txt",
+     "bytes": 4764,
+     "sha256": "d4f40b90d8eb8a0a923e959a9384d84c8d548e9809b1d203b5d9d067b3a90831",
+     "mtime": 1798394419.6913931
+    },
+    {
+     "filename": "dose0_03.txt",
+     "bytes": 5030,
+     "sha256": "ee77bab7eebf5434995edef7eee2841d3913874f971505e31bf0cce0dbff08c3",
+     "mtime": 1798394430.3343303
+    },
+    {
+     "filename": "dose0_04.txt",
+     "bytes": 4449,
+     "sha256": "3ad5849f34d6de42109ff8e5720f44f92d2c61c1adc9fe718094f1fd3eeae81f",
+     "mtime": 1798394440.0142732
+    },
+    {
+     "filename": "dose0_05.txt",
+     "bytes": 4920,
+     "sha256": "9f0ba66e21f31f85f9a0818fd609020a500187440cf6b1f3b25df0d5af3e8c4b",
+     "mtime": 1798394450.5112112
+    },
+    {
+     "filename": "dose0_06.txt",
+     "bytes": 5085,
+     "sha256": "0d7417258454155dc4e2100088ce1326654201b50f881b51e3a95b56e1297101",
+     "mtime": 1798394461.6051457
+    },
+    {
+     "filename": "dose0_07.txt",
+     "bytes": 4983,
+     "sha256": "ca74bcb750cd14943d8456ceb5b34c60308c94ba87fdc8baf950e95aab8de031",
+     "mtime": 1798394472.3630822
+    },
+    {
+     "filename": "dose0_08.txt",
+     "bytes": 4890,
+     "sha256": "3f0a7f87d2d761cda2af7e72f93355a7d7b2fe612f34c3b1771eaded3518a117",
+     "mtime": 1798394482.9680197
+    },
+    {
+     "filename": "dose0_09.txt",
+     "bytes": 5153,
+     "sha256": "e31a9b1beaef04af938171a6bb0b7908f7a8770d10da0720ea8c3fef82c8e187",
+     "mtime": 1798394493.6169567
+    },
+    {
+     "filename": "dose0_10.txt",
+     "bytes": 4991,
+     "sha256": "3e4ec382a80960feff47b23dee68dfc4c215cbe686192c425b08e52c8515d672",
+     "mtime": 1798394504.6708915
+    },
+    {
+     "filename": "dose0_11.txt",
+     "bytes": 5215,
+     "sha256": "71c7b7a46055fe476858fbfedaf3c814455c0057975faab583758d84bb58787c",
+     "mtime": 1798394515.4708278
+    },
+    {
+     "filename": "dose0_12.txt",
+     "bytes": 4908,
+     "sha256": "9e6580a71d7998b70671c0e68b3308aaeb317898a77ed0269e46ef9c6f7506b9",
+     "mtime": 1798394526.609762
+    },
+    {
+     "filename": "dose0_13.txt",
+     "bytes": 4625,
+     "sha256": "0756a4c7762357e352f46b96ade37a78fd9f1bb7d637b473b792ccef945d57ba",
+     "mtime": 1798394537.0147007
+    },
+    {
+     "filename": "dose0_14.txt",
+     "bytes": 4675,
+     "sha256": "9e9faf0be0b54d449de55841b8864602752e031749475eaf1cbc0728eb934bdc",
+     "mtime": 1798394546.9806418
+    },
+    {
+     "filename": "dose0_15.txt",
+     "bytes": 5009,
+     "sha256": "e1d674b7f50cd323ff82d1683b0c29e1e6e9724997afc32c696d05c1a2ce2ce8",
+     "mtime": 1798394557.8865774
+    },
+    {
+     "filename": "dose0_16.txt",
+     "bytes": 5179,
+     "sha256": "ab57be06e37af56cfc50527f428edf7bb98786d68ecad396186e65797b6a9c8d",
+     "mtime": 1798394568.5195146
+    },
+    {
+     "filename": "dose0_17.txt",
+     "bytes": 5034,
+     "sha256": "c0afea65ad0f2e9db4df6890d8bfd46d181aeb7e7160941423f7608840c71b96",
+     "mtime": 1798394579.44945
+    },
+    {
+     "filename": "dose0_18.txt",
+     "bytes": 5472,
+     "sha256": "d5e284a365facabc292068f6669333c1fa93849a313e6df119e1ed813ecd853f",
+     "mtime": 1798394591.5783784
+    },
+    {
+     "filename": "dose0_19.txt",
+     "bytes": 5406,
+     "sha256": "d31e4fb1e8f225f5437129a6b52aa4e40f4367fa9f9395a92b95a6cc6c72ba37",
+     "mtime": 1798394602.7273128
+    },
+    {
+     "filename": "dose0_20.txt",
+     "bytes": 4668,
+     "sha256": "de929cad15ace8abc669e8137114c9a9191fbbccfc218fd5ee921fca0ab24ae3",
+     "mtime": 1798394612.666254
+    }
+   ]
+  },
+  {
+   "arm": "dose2",
+   "n_txt": 20,
+   "files": [
+    {
+     "filename": "dose2_01.txt",
+     "bytes": 4755,
+     "sha256": "db5938e0d531c807ecffb2fe08e8ee47f800f8ac820d79fcc6cf7b068cb5b598",
+     "mtime": 1798394409.4914534
+    },
+    {
+     "filename": "dose2_02.txt",
+     "bytes": 4998,
+     "sha256": "92763e349b23907c8ed6091a7967638340c5efaae30d9636e3406d77f15ff121",
+     "mtime": 1798394420.1883903
+    },
+    {
+     "filename": "dose2_03.txt",
+     "bytes": 5081,
+     "sha256": "21973f917488acb56c45dddd3ab2050cb281f0e95ff8fa45de1643e62f97dd45",
+     "mtime": 1798394430.917327
+    },
+    {
+     "filename": "dose2_04.txt",
+     "bytes": 5162,
+     "sha256": "b99ab700940a43e4d438907b3a1af6abad6c1015f64168ec0a4040a505488ced",
+     "mtime": 1798394442.1332607
+    },
+    {
+     "filename": "dose2_05.txt",
+     "bytes": 4577,
+     "sha256": "607d24f38fd0b0b5053cf739c4f15c86bd92a9ce74b96a4293961e85cbb6829f",
+     "mtime": 1798394452.5181994
+    },
+    {
+     "filename": "dose2_06.txt",
+     "bytes": 4421,
+     "sha256": "6905545fd247c3f558cfde55919c50f128a163c1b9aaae698950932c2d53bf69",
+     "mtime": 1798394462.5251403
+    },
+    {
+     "filename": "dose2_07.txt",
+     "bytes": 5341,
+     "sha256": "7d47b08dd584e2db30623909c632f7233180d51985f7def5cedf98f120476a3e",
+     "mtime": 1798394473.4520757
+    },
+    {
+     "filename": "dose2_08.txt",
+     "bytes": 4839,
+     "sha256": "a5805519686f720ce156685e12ed2070fe8f312ab22ad4aa16cdab58b182a91d",
+     "mtime": 1798394484.1530128
+    },
+    {
+     "filename": "dose2_09.txt",
+     "bytes": 5599,
+     "sha256": "4c40924f52ec84a0b9f1acc77ca7127a9730cdde617265e81228db1cba73eb81",
+     "mtime": 1798394495.592945
+    },
+    {
+     "filename": "dose2_10.txt",
+     "bytes": 5403,
+     "sha256": "1cc0ad63d075b1de49107425c723294819cfc99edbd2c6acbd89204b4f726781",
+     "mtime": 1798394506.9258783
+    },
+    {
+     "filename": "dose2_11.txt",
+     "bytes": 5173,
+     "sha256": "834d671848195fa06222bacf2e73c5810c0a026da560fd6db5d16c1a150243d1",
+     "mtime": 1798394517.8608136
+    },
+    {
+     "filename": "dose2_12.txt",
+     "bytes": 4832,
+     "sha256": "2cb6db316e9b00cb6befb027dc0978c3f6934d987687d1432ce76981cf711a90",
+     "mtime": 1798394528.147753
+    },
+    {
+     "filename": "dose2_13.txt",
+     "bytes": 4616,
+     "sha256": "4ce13342b6e54027cd59113ceb8871fd7a64ff92c97e78b0c099940401194a7a",
+     "mtime": 1798394537.7466962
+    },
+    {
+     "filename": "dose2_14.txt",
+     "bytes": 4917,
+     "sha256": "24a2d143420f93924ba87d7304510db7dcb1b542fcda7ebabb62c8fee2530a0a",
+     "mtime": 1798394548.0846353
+    },
+    {
+     "filename": "dose2_15.txt",
+     "bytes": 4733,
+     "sha256": "0c2cba8279d14e92ab78031dbd434dd4af1ab07e4fe3cd72ba1504e8c2a22bf3",
+     "mtime": 1798394558.428574
+    },
+    {
+     "filename": "dose2_16.txt",
+     "bytes": 5257,
+     "sha256": "d31e9ee32ad897c18d373f410452bffa57401b5b8d94d8aca1ad1dc0c835e282",
+     "mtime": 1798394569.0365117
+    },
+    {
+     "filename": "dose2_17.txt",
+     "bytes": 4758,
+     "sha256": "a91ae2ccdf0f0a9ee26e0972133a6d8a27a39c18bcc83314ca87fda51305382e",
+     "mtime": 1798394579.0204527
+    },
+    {
+     "filename": "dose2_18.txt",
+     "bytes": 4988,
+     "sha256": "eeeed1a02286ec5710531514cb43901c63db328d28ec9035bfe2317f76c72e93",
+     "mtime": 1798394590.0573876
+    },
+    {
+     "filename": "dose2_19.txt",
+     "bytes": 4888,
+     "sha256": "724f5917316c25b4fb7afcf152a57d7022b36ca0f6b54dbab8e55703d3f2a2c3",
+     "mtime": 1798394601.3233209
+    },
+    {
+     "filename": "dose2_20.txt",
+     "bytes": 4987,
+     "sha256": "b0c1780e29d178f18d913ac12f30b2aba5eb9899895bf36cb8c51fd74ab4fccd",
+     "mtime": 1798394611.810259
+    }
+   ]
+  },
+  {
+   "arm": "dose20",
+   "n_txt": 20,
+   "files": [
+    {
+     "filename": "dose20_01.txt",
+     "bytes": 5257,
+     "sha256": "6accdf69ab0398b705299171b5a00decf7632d58f97a60d26a649db0fbca6564",
+     "mtime": 1798394409.3434544
+    },
+    {
+     "filename": "dose20_02.txt",
+     "bytes": 4850,
+     "sha256": "48a630a270a3d419fe9d7abeefb22261e00f1b97636adfe4827a451cec3b75e3",
+     "mtime": 1798394419.7873926
+    },
+    {
+     "filename": "dose20_03.txt",
+     "bytes": 5144,
+     "sha256": "8edeaf2ee51576c23a84a999b928d40f97c1384fe42051176d101b3b3167d6a1",
+     "mtime": 1798394430.38533
+    },
+    {
+     "filename": "dose20_04.txt",
+     "bytes": 5124,
+     "sha256": "b3d4d3613abfbfe43203db06be5610211402c573aabfbd912b20284741f1c7ab",
+     "mtime": 1798394441.427265
+    },
+    {
+     "filename": "dose20_05.txt",
+     "bytes": 4954,
+     "sha256": "7221a0bb4dd7abbb03c83358749fb77380adabc5345dbfe6fa6bde08e5bcf118",
+     "mtime": 1798394452.064202
+    },
+    {
+     "filename": "dose20_06.txt",
+     "bytes": 4597,
+     "sha256": "f520ea68061bd56cb2752c93e118833a922a0bee75564cd291491ff1f9b807ec",
+     "mtime": 1798394462.086143
+    },
+    {
+     "filename": "dose20_07.txt",
+     "bytes": 5533,
+     "sha256": "6cf3ac6faa3650fec0bb85b246eedcc58da4de9c07cba0429efc076e1346cbd3",
+     "mtime": 1798394473.398076
+    },
+    {
+     "filename": "dose20_08.txt",
+     "bytes": 4993,
+     "sha256": "f7c76ecf1a3ac9017adeb2f3468c8501c839bf82476ab96581054142a287f8fe",
+     "mtime": 1798394483.7070153
+    },
+    {
+     "filename": "dose20_09.txt",
+     "bytes": 5232,
+     "sha256": "04e20de9af3808add1f653e89e7c1a8f4bc6c4631a73c10c4241564f263e9c92",
+     "mtime": 1798394494.5409513
+    },
+    {
+     "filename": "dose20_10.txt",
+     "bytes": 4485,
+     "sha256": "0c7dd9626ed850b11812020c572d48e4f378603d46d732d4a72e17939fe9f9f9",
+     "mtime": 1798394504.1748946
+    },
+    {
+     "filename": "dose20_11.txt",
+     "bytes": 4922,
+     "sha256": "64fa2ebff89b6c62412516384614f45779c7a5a4747282fb5edd5f51d7e6adfe",
+     "mtime": 1798394514.9588308
+    },
+    {
+     "filename": "dose20_12.txt",
+     "bytes": 4776,
+     "sha256": "4e5bce31eed4d778fd6d2cc7c9bb57be678d9c2722715d27b6dd79d3ae610c3e",
+     "mtime": 1798394525.8767664
+    },
+    {
+     "filename": "dose20_13.txt",
+     "bytes": 4733,
+     "sha256": "94ffa5535cf6b5e2ae0d0b42628a4ef30a8473b6643785476bc301901f092da2",
+     "mtime": 1798394536.0097065
+    },
+    {
+     "filename": "dose20_14.txt",
+     "bytes": 5087,
+     "sha256": "1e68abfe640fc717fbae8543466105e6287428591c30c1fb9a784f4b82e50b3f",
+     "mtime": 1798394547.622638
+    },
+    {
+     "filename": "dose20_15.txt",
+     "bytes": 4776,
+     "sha256": "8555ae5a10975295baaf67a27dfe331949d93fbc232ed3db37c59fcbe5f83089",
+     "mtime": 1798394558.3985744
+    },
+    {
+     "filename": "dose20_16.txt",
+     "bytes": 4886,
+     "sha256": "d47017a27f5d40ad70934605212eb45e4b4cd774dc31632a2fb0541037b65141",
+     "mtime": 1798394568.5085146
+    },
+    {
+     "filename": "dose20_17.txt",
+     "bytes": 4937,
+     "sha256": "250217520ebdcc4d9d86a907a56b034e0837579f315090206b9992386bce7a28",
+     "mtime": 1798394578.2294574
+    },
+    {
+     "filename": "dose20_18.txt",
+     "bytes": 4895,
+     "sha256": "32540fd98c21744fbcac3bb1527235453205392c045794b17c9d42112e6acaff",
+     "mtime": 1798394588.7223954
+    },
+    {
+     "filename": "dose20_19.txt",
+     "bytes": 4744,
+     "sha256": "f284cfe4889f4e0a92d73bdafdf82cbc4519ce27eaa9589a921a22cc667d5d2c",
+     "mtime": 1798394599.106334
+    },
+    {
+     "filename": "dose20_20.txt",
+     "bytes": 5031,
+     "sha256": "13b2a81f5f4c0f940f57f1b6c1162623007071e6e7d83d287ea1049447847538",
+     "mtime": 1798394609.9852698
+    }
+   ]
+  },
+  {
+   "arm": "dose4",
+   "n_txt": 20,
+   "files": [
+    {
+     "filename": "dose4_01.txt",
+     "bytes": 5140,
+     "sha256": "7d7b0275b12c4ffdd024a7cbc856bbe9826c0fa7551174505e810f5f6fd76a53",
+     "mtime": 1798394410.1024497
+    },
+    {
+     "filename": "dose4_02.txt",
+     "bytes": 5195,
+     "sha256": "aa79548c3ab7a4fe7ec59534c9b86f8b40785a2360695617c8e73ed33acf4089",
+     "mtime": 1798394420.547388
+    },
+    {
+     "filename": "dose4_03.txt",
+     "bytes": 4864,
+     "sha256": "8c51458a74d9dcc787c2a33ddc1de37dfcff5b60941de25a945c853aca1ea29d",
+     "mtime": 1798394430.3363304
+    },
+    {
+     "filename": "dose4_04.txt",
+     "bytes": 4907,
+     "sha256": "caeccac655173b7e161be6ab93f88da8e5083d6c585ba72d815958020ac8cdba",
+     "mtime": 1798394441.049267
+    },
+    {
+     "filename": "dose4_05.txt",
+     "bytes": 5014,
+     "sha256": "bcb957ee1aa58bf5d1035c908bc992f415bd0fc8ecfe9dcca499c0ec4f715f64",
+     "mtime": 1798394451.2652068
+    },
+    {
+     "filename": "dose4_06.txt",
+     "bytes": 4564,
+     "sha256": "1db97981b9238e765082d5b7f6e2d9738966b39bd75581a4b00dcb1ced9464a5",
+     "mtime": 1798394461.4981463
+    },
+    {
+     "filename": "dose4_07.txt",
+     "bytes": 5216,
+     "sha256": "db8ff5efa7c0d42feba6bbec3b50535b8c99c78d9a28aaef8142b159ba36dc8b",
+     "mtime": 1798394473.074078
+    },
+    {
+     "filename": "dose4_08.txt",
+     "bytes": 4600,
+     "sha256": "911b98cb13512ad816fd9f9ef0722a65210c3d5e7afef72def7ea3cdef98ecb3",
+     "mtime": 1798394483.409017
+    },
+    {
+     "filename": "dose4_09.txt",
+     "bytes": 5387,
+     "sha256": "34163703130694877cd3aae395bea23ff32afd6a05214ce95609f5e999f0e31c",
+     "mtime": 1798394494.7159503
+    },
+    {
+     "filename": "dose4_10.txt",
+     "bytes": 4840,
+     "sha256": "54fc03134be8e8f4fd8651232edc9a28411993bdab5f9292e43b34e554c43781",
+     "mtime": 1798394505.090889
+    },
+    {
+     "filename": "dose4_11.txt",
+     "bytes": 4801,
+     "sha256": "94998122bd30a3fd0471572addff599dd7e332139b1ec1fa750dcb1e855dbf9d",
+     "mtime": 1798394515.788826
+    },
+    {
+     "filename": "dose4_12.txt",
+     "bytes": 4797,
+     "sha256": "32f189155a0964c757d472692bac17a76a8e20a8343e1c5a20c3ca877da9f16e",
+     "mtime": 1798394526.3837633
+    },
+    {
+     "filename": "dose4_13.txt",
+     "bytes": 4852,
+     "sha256": "ba4b7a198f7c8a1f9ad771a0d564c9f7ce4e0843b5b5f63ac31762ba1a5665d2",
+     "mtime": 1798394536.3517046
+    },
+    {
+     "filename": "dose4_14.txt",
+     "bytes": 4983,
+     "sha256": "0b318494c9aa4f05860ae9b7d92e63bb3c9c22cd010983ada7918c8ec898832d",
+     "mtime": 1798394547.6416378
+    },
+    {
+     "filename": "dose4_15.txt",
+     "bytes": 4887,
+     "sha256": "2a2f6934c1d79addff58c7987d36ba83464a174aa25a1ab14acb58d9a32d580d",
+     "mtime": 1798394557.956577
+    },
+    {
+     "filename": "dose4_16.txt",
+     "bytes": 4788,
+     "sha256": "dcfec1af79e3ae9c44ff3e0e4f4f3e3b19d3e26705b897505ca1bdd34ac865d3",
+     "mtime": 1798394567.9645178
+    },
+    {
+     "filename": "dose4_17.txt",
+     "bytes": 4743,
+     "sha256": "364629e6db34357b7951683f7592d6383f2adae3cba50b522e62c0c4526c9292",
+     "mtime": 1798394578.0454583
+    },
+    {
+     "filename": "dose4_18.txt",
+     "bytes": 5064,
+     "sha256": "42e1f19600f9b80522331647a16d7098df562f0dc31690ccd6c17a16cae6fbea",
+     "mtime": 1798394588.9813938
+    },
+    {
+     "filename": "dose4_19.txt",
+     "bytes": 5537,
+     "sha256": "2065c1dae9a80276fe85eab6a29074b292a9091cb4c849989d1a3d9126778486",
+     "mtime": 1798394600.132328
+    },
+    {
+     "filename": "dose4_20.txt",
+     "bytes": 5008,
+     "sha256": "c47623de278c3813a6b2b82bb8321745d29884081b68ca97db03700e74e565a6",
+     "mtime": 1798394610.3832674
+    }
+   ]
+  },
+  {
+   "arm": "instance",
+   "n_txt": 20,
+   "files": [
+    {
+     "filename": "instance_01.txt",
+     "bytes": 4899,
+     "sha256": "61bb9740d115487c4376d52e73df102a87e9ff38ccfc5fa1f3535588070e4de0",
+     "mtime": 1798394623.023193
+    },
+    {
+     "filename": "instance_02.txt",
+     "bytes": 4913,
+     "sha256": "64a81ef5ba2cf907e885834076bc32b5b16cf86ee10f1bcff322483637833430",
+     "mtime": 1798394632.9081345
+    },
+    {
+     "filename": "instance_03.txt",
+     "bytes": 4914,
+     "sha256": "6ee0da49e34a6aca4265086fce24ce2e5d877b317cfb9dbe2bdebbf42f931cab",
+     "mtime": 1798394643.0510747
+    },
+    {
+     "filename": "instance_04.txt",
+     "bytes": 4719,
+     "sha256": "735ee95cab354a8aab55d0ef5e13931b05c798025d5c925aaf08803d893e06e2",
+     "mtime": 1798394652.798017
+    },
+    {
+     "filename": "instance_05.txt",
+     "bytes": 4653,
+     "sha256": "011147592599da73e6a28d722ea21ef9959c8547a644f9d829f8ebf8bca3a2dd",
+     "mtime": 1798394663.5619535
+    },
+    {
+     "filename": "instance_06.txt",
+     "bytes": 4425,
+     "sha256": "035c71259428c979e0f5829670708378767f30af173adbd3127ca474f16abc38",
+     "mtime": 1798394672.9298983
+    },
+    {
+     "filename": "instance_07.txt",
+     "bytes": 4626,
+     "sha256": "31539faa000c9fb0492c8dcf82edae38a1fd29d5dc24b6ea4bed160df2e72083",
+     "mtime": 1798394682.7648401
+    },
+    {
+     "filename": "instance_08.txt",
+     "bytes": 5019,
+     "sha256": "69bf007404097153e58b22aa2b2e196167ca931b4e47d80ee9a8a83c31a1cabc",
+     "mtime": 1798394693.2097785
+    },
+    {
+     "filename": "instance_09.txt",
+     "bytes": 5128,
+     "sha256": "3d3b5fcd4e5cb1416da957391766102a7b535852bfe7af25b6a7745c6ccf0eff",
+     "mtime": 1798394704.0247147
+    },
+    {
+     "filename": "instance_10.txt",
+     "bytes": 5194,
+     "sha256": "599f73d31325fa948cb54ffa52f96e5adcae6d2ce797e6826dae9a1fb9d8fbb8",
+     "mtime": 1798394714.8026512
+    },
+    {
+     "filename": "instance_11.txt",
+     "bytes": 4734,
+     "sha256": "352c111d9824cbf268e06a7e7d940c7eeffddc6fe8b18955c6e0b83d37d49fc4",
+     "mtime": 1798394725.3665888
+    },
+    {
+     "filename": "instance_12.txt",
+     "bytes": 5284,
+     "sha256": "431bd736f4976614d07eb0e3dc51ca66c0b5fe87706f68c870929d6bedfcb390",
+     "mtime": 1798394735.7615273
+    },
+    {
+     "filename": "instance_13.txt",
+     "bytes": 5280,
+     "sha256": "5e96db449a86391d37db8514838474898868a6a29a3d25d7c5f1466c855c154f",
+     "mtime": 1798394746.677463
+    },
+    {
+     "filename": "instance_14.txt",
+     "bytes": 5488,
+     "sha256": "71871cdd7d71dd9e4878a7c6f2781e81ba383a96c6d4aac48b31c8e3d8361f72",
+     "mtime": 1798394757.494399
+    },
+    {
+     "filename": "instance_15.txt",
+     "bytes": 5043,
+     "sha256": "30576b97e03e380be081db6d1ffede4c6583b3f36e1f61c0c6a7d44387bd4bd2",
+     "mtime": 1798394767.6403391
+    },
+    {
+     "filename": "instance_16.txt",
+     "bytes": 4911,
+     "sha256": "f0ef3830da966e6c14772157fe4a18271991985701281150c1c7519fe559a963",
+     "mtime": 1798394778.2672765
+    },
+    {
+     "filename": "instance_17.txt",
+     "bytes": 4946,
+     "sha256": "175a6199013d1730f5db0478cd376a4c50c0d8a5c2c59ccbf1868b0b6733a652",
+     "mtime": 1798394788.2132177
+    },
+    {
+     "filename": "instance_18.txt",
+     "bytes": 5072,
+     "sha256": "deabcf12821c6b2d7022386698a83e8b68870998f3224388e093fe672bca8049",
+     "mtime": 1798394798.3701577
+    },
+    {
+     "filename": "instance_19.txt",
+     "bytes": 5050,
+     "sha256": "d7d622c84b6c753ae8f938c7288cb6df6276f1d089363e70babc32a3537102d6",
+     "mtime": 1798394808.5510976
+    },
+    {
+     "filename": "instance_20.txt",
+     "bytes": 4682,
+     "sha256": "a2b5faeb247a28fbc27518547a697b717a6916ef448adfbf8a937b00a3d4b5d0",
+     "mtime": 1798394818.5330389
+    }
+   ]
+  },
+  {
+   "arm": "negation20",
+   "n_txt": 20,
+   "files": [
+    {
+     "filename": "negation20_01.txt",
+     "bytes": 5122,
+     "sha256": "50754c0549fb9e5b7cc581a1929f22285069e0b8367e53a73be865c7bf461092",
+     "mtime": 1798394623.153192
+    },
+    {
+     "filename": "negation20_02.txt",
+     "bytes": 4995,
+     "sha256": "1af09bfa1b5a2db34840b520d22aedc6674b9537706b954b2f2aff60bd930b4f",
+     "mtime": 1798394633.487131
+    },
+    {
+     "filename": "negation20_03.txt",
+     "bytes": 5558,
+     "sha256": "76bd8d256bc6f1df8cf7a1ffa6ef4c12387231bcf4fe6c1ff33909edf0617392",
+     "mtime": 1798394644.9380636
+    },
+    {
+     "filename": "negation20_04.txt",
+     "bytes": 4990,
+     "sha256": "048f9a69db3b5daf3bf509d9e893fba1e52002236502123c74ed28f53c95830c",
+     "mtime": 1798394655.5730007
+    },
+    {
+     "filename": "negation20_05.txt",
+     "bytes": 4967,
+     "sha256": "0c056734c3babc6b5567c5bd518d4fdc3d235f5036ed22b16930df21f851fbd8",
+     "mtime": 1798394665.9719393
+    },
+    {
+     "filename": "negation20_06.txt",
+     "bytes": 4674,
+     "sha256": "b00a58987bfec81fbcf7ae5176360d2af131aee3d1398adee576faff83624d30",
+     "mtime": 1798394675.9758804
+    },
+    {
+     "filename": "negation20_07.txt",
+     "bytes": 5135,
+     "sha256": "9b79d7d6a7f41858b725d7cf6bb76d85b19396f4213ccdacd9afddc71c4811c7",
+     "mtime": 1798394686.7818165
+    },
+    {
+     "filename": "negation20_08.txt",
+     "bytes": 5615,
+     "sha256": "8d4abf6ca6e7724b960fef01baf5acbcee097e744e331d75a6b97cbf8175dcd6",
+     "mtime": 1798394699.0947437
+    },
+    {
+     "filename": "negation20_09.txt",
+     "bytes": 4900,
+     "sha256": "3f97349aba31b51aa258bf4764122e3dcce058cc8c10566f232424d8d70ba386",
+     "mtime": 1798394709.7816808
+    },
+    {
+     "filename": "negation20_10.txt",
+     "bytes": 5495,
+     "sha256": "a93267faee14533821299f1499a52f3797887b7ac677872069dd5e9743f47b21",
+     "mtime": 1798394721.6486106
+    },
+    {
+     "filename": "negation20_11.txt",
+     "bytes": 5131,
+     "sha256": "71e7f947aa8ab6d1301f7a5dd15414fa61be72b6624c7b1b4b97addf42b948d9",
+     "mtime": 1798394732.4905467
+    },
+    {
+     "filename": "negation20_12.txt",
+     "bytes": 5058,
+     "sha256": "a035e38766e5279ba23313edbc5b76996b3ed2936130f2fc947cef090ff411ae",
+     "mtime": 1798394743.4004822
+    },
+    {
+     "filename": "negation20_13.txt",
+     "bytes": 4831,
+     "sha256": "1ef2d216ef78ec3591521e3b4beb6b53fb25dd50d1e318f74a713a4cf47e6666",
+     "mtime": 1798394753.776421
+    },
+    {
+     "filename": "negation20_14.txt",
+     "bytes": 5205,
+     "sha256": "6d5cd98775135e4d5f5891a1a7b98b4c784ad5ea658dfeccf4d2403876f4cc63",
+     "mtime": 1798394764.2063594
+    },
+    {
+     "filename": "negation20_15.txt",
+     "bytes": 5005,
+     "sha256": "3e9a72be4c3379202929e07ddd0439b80edfb1b74e841031edd257d2b735684c",
+     "mtime": 1798394774.1853006
+    },
+    {
+     "filename": "negation20_16.txt",
+     "bytes": 5068,
+     "sha256": "6c2e87659feb8bb431f248a1bef876a2c951baf126689516abfa52de156a26e2",
+     "mtime": 1798394785.0372365
+    },
+    {
+     "filename": "negation20_17.txt",
+     "bytes": 4742,
+     "sha256": "8dbd37819011acb97947b8f19c2d909dbb5b729b3820db99b9762fed5b2f3686",
+     "mtime": 1798394795.3761754
+    },
+    {
+     "filename": "negation20_18.txt",
+     "bytes": 4600,
+     "sha256": "d9bb6b78eadca88fb21b1ebe30c69db12355937e66bf0e34d7ed55fe9d53c156",
+     "mtime": 1798394805.4141161
+    },
+    {
+     "filename": "negation20_19.txt",
+     "bytes": 5075,
+     "sha256": "cef79012a7e3fbf79ada045034659f533b1e1bf5dc8f0845f4417a92c699d544",
+     "mtime": 1798394815.8950543
+    },
+    {
+     "filename": "negation20_20.txt",
+     "bytes": 5397,
+     "sha256": "cc759c0ec0df7b96d338a27b3c0288e84bc42fa25c4af6fd751ceb99e37e140e",
+     "mtime": 1798394826.4089923
+    }
+   ]
+  },
+  {
+   "arm": "reorder4",
+   "n_txt": 20,
+   "files": [
+    {
+     "filename": "reorder4_01.txt",
+     "bytes": 4772,
+     "sha256": "d4e771120c107426d72cebb0f6a69d385e1bcde1a213de86106c0b0a207438cc",
+     "mtime": 1798394623.344191
+    },
+    {
+     "filename": "reorder4_02.txt",
+     "bytes": 4928,
+     "sha256": "e00f04c7ff0d3fab00593363abefe5e01868e0e4cbc6d452b464dab703ef0b5d",
+     "mtime": 1798394634.010128
+    },
+    {
+     "filename": "reorder4_03.txt",
+     "bytes": 5382,
+     "sha256": "701bbb77bf7a6561233d13813d43505d0492ff9e3568dcd021e85451a8a738a0",
+     "mtime": 1798394645.3210611
+    },
+    {
+     "filename": "reorder4_04.txt",
+     "bytes": 5197,
+     "sha256": "995482ab8360541066daa9fe656a153ac4af1e45e9c3e1cb38ca02dc3c3a4bbd",
+     "mtime": 1798394656.3339963
+    },
+    {
+     "filename": "reorder4_05.txt",
+     "bytes": 4947,
+     "sha256": "7d240e8f37d4dbd37777e093533eed1971e8310219464bed021b50f67effccd8",
+     "mtime": 1798394666.3249373
+    },
+    {
+     "filename": "reorder4_06.txt",
+     "bytes": 5357,
+     "sha256": "ce6991522a11c3c51681eceeffb77341af4f16632e747ffb9284563b9012ca61",
+     "mtime": 1798394676.9968743
+    },
+    {
+     "filename": "reorder4_07.txt",
+     "bytes": 4968,
+     "sha256": "f556c229a82bfc850b5025709f03e5226a15ff4f7087224e5290bbfe097ada19",
+     "mtime": 1798394687.5958116
+    },
+    {
+     "filename": "reorder4_08.txt",
+     "bytes": 5559,
+     "sha256": "31b65b13cf26fa30e7ef088be0bc7a11c9cea8ebffbe125747da121dbd751354",
+     "mtime": 1798394699.0187442
+    },
+    {
+     "filename": "reorder4_09.txt",
+     "bytes": 5072,
+     "sha256": "9f094d4fddca419d8a7ecb47c75350a1d418cfbdc121a82f54e4c7263dd0f1a1",
+     "mtime": 1798394709.7846806
+    },
+    {
+     "filename": "reorder4_10.txt",
+     "bytes": 4831,
+     "sha256": "17efbcf2190d244a51d7dfbf65a6769209777ec3fba1dc927655646219d48371",
+     "mtime": 1798394721.0096145
+    },
+    {
+     "filename": "reorder4_11.txt",
+     "bytes": 5172,
+     "sha256": "22ed83fd7cc2c48621a629f8be142f733d8d6b439907c0194daa70acec14437b",
+     "mtime": 1798394731.8835502
+    },
+    {
+     "filename": "reorder4_12.txt",
+     "bytes": 4993,
+     "sha256": "f8171ec0ffd2dd794a54217b1fa93349bf8298bfdd1458a0894635904109f426",
+     "mtime": 1798394743.1724837
+    },
+    {
+     "filename": "reorder4_13.txt",
+     "bytes": 5478,
+     "sha256": "5802349c733d8fd5bba9dbaa5ab92796c713c0157cf45d1b70378e782a83bb1b",
+     "mtime": 1798394754.9034145
+    },
+    {
+     "filename": "reorder4_14.txt",
+     "bytes": 4816,
+     "sha256": "d3f184fbc514cf6fe7527eb9f76ee84de45e855ce04d5ad00b7d39eb7ffcd85f",
+     "mtime": 1798394765.672351
+    },
+    {
+     "filename": "reorder4_15.txt",
+     "bytes": 4954,
+     "sha256": "fc99deccd5c5da03cdc5cefd3044c3568029453a193439c31b854a0d3f854c09",
+     "mtime": 1798394776.1762888
+    },
+    {
+     "filename": "reorder4_16.txt",
+     "bytes": 5055,
+     "sha256": "868dbb94b35d497bfb3452d9cb85551e5259112b87e3db7c4d30b991aeab10e6",
+     "mtime": 1798394786.7742262
+    },
+    {
+     "filename": "reorder4_17.txt",
+     "bytes": 4742,
+     "sha256": "1b49b6f9c615a77e5d3f0f9d42cc6c29c6168826399a548c016f575d948cb670",
+     "mtime": 1798394797.5751624
+    },
+    {
+     "filename": "reorder4_18.txt",
+     "bytes": 4660,
+     "sha256": "644110c2440011ab0e24c8c4bed40e366cf085029081666b8dada289433d12bc",
+     "mtime": 1798394807.5471036
+    },
+    {
+     "filename": "reorder4_19.txt",
+     "bytes": 5010,
+     "sha256": "cfa0b5903c6c18b798cdfab4db8172a8f32397e012ebfa6dcf675acf9c3e2bcd",
+     "mtime": 1798394817.2900462
+    },
+    {
+     "filename": "reorder4_20.txt",
+     "bytes": 4985,
+     "sha256": "20896f124b0e8fdca38c39c62d00091edfb67b382daf4e060d214d8b9397489e",
+     "mtime": 1798394827.7209845
+    }
+   ]
+  },
+  {
+   "arm": "restated",
+   "n_txt": 20,
+   "files": [
+    {
+     "filename": "restated_01.txt",
+     "bytes": 4941,
+     "sha256": "112ba830bc20d066755530f155ddf79c1b1051cc8fa6b35aecd5a5b1b32e9600",
+     "mtime": 1798394623.2511916
+    },
+    {
+     "filename": "restated_02.txt",
+     "bytes": 5058,
+     "sha256": "97b3e9e50ff4b4deff1ab640cca3a217662f72daca27251c8971a93da8c0c642",
+     "mtime": 1798394633.69813
+    },
+    {
+     "filename": "restated_03.txt",
+     "bytes": 5200,
+     "sha256": "780689a2fb7d45ea2ed1b776e845e21e3fc282d73250720ce1d33e1ff22724e5",
+     "mtime": 1798394644.523066
+    },
+    {
+     "filename": "restated_04.txt",
+     "bytes": 4963,
+     "sha256": "d70bd131d71bc51107507ee746e2d97b077d6b79998005c24c2be1c8bcbb7097",
+     "mtime": 1798394654.869005
+    },
+    {
+     "filename": "restated_05.txt",
+     "bytes": 5434,
+     "sha256": "01619ddfd3212057841f7a166d448149af50337d273422e200f554cf6fddc9dd",
+     "mtime": 1798394666.1859381
+    },
+    {
+     "filename": "restated_06.txt",
+     "bytes": 5033,
+     "sha256": "b14eb618043334df0f627987b0f1ba0652e7b5a470c1b578c5c2ec3063a5ba10",
+     "mtime": 1798394676.5968766
+    },
+    {
+     "filename": "restated_07.txt",
+     "bytes": 5179,
+     "sha256": "693e30ee75852f2e6e9b5e57a5ef52e15ed00aae3e6be55c9a28249a5969908a",
+     "mtime": 1798394687.534812
+    },
+    {
+     "filename": "restated_08.txt",
+     "bytes": 5074,
+     "sha256": "7886ae2939c2e56c4863d698b40f46358a3605b16dfda6c3cd0fd800bb2eb0d7",
+     "mtime": 1798394698.557747
+    },
+    {
+     "filename": "restated_09.txt",
+     "bytes": 4963,
+     "sha256": "3cd38c3caeb9b289696a04e5690f34aa6cb563fd125327143e575ff7b2c8acff",
+     "mtime": 1798394709.1436844
+    },
+    {
+     "filename": "restated_10.txt",
+     "bytes": 5396,
+     "sha256": "b822fb12f0e9751ca6de8ad9b1503d19371cadf08cdd8a14f578f4bbe92847ec",
+     "mtime": 1798394720.384618
+    },
+    {
+     "filename": "restated_11.txt",
+     "bytes": 5043,
+     "sha256": "ab0beb33bc350af47d205b5e4ed525a2acb744917f8ebe34ac1c0ab96890282f",
+     "mtime": 1798394731.3335536
+    },
+    {
+     "filename": "restated_12.txt",
+     "bytes": 5094,
+     "sha256": "cd1757f751464fc03b77fa985fa03d3a1ecc49ab73c6f9314aba3228b785d328",
+     "mtime": 1798394742.8214858
+    },
+    {
+     "filename": "restated_13.txt",
+     "bytes": 4705,
+     "sha256": "10b44a33f9c4ab0b5403bebc28ec3fc18878303c1335e8254a28081ecd4475c5",
+     "mtime": 1798394753.5674224
+    },
+    {
+     "filename": "restated_14.txt",
+     "bytes": 4661,
+     "sha256": "0ac1ae02ee0c34b239f406957d227368fb2d13d0bdf49c74dba7137b0ec25e17",
+     "mtime": 1798394763.9003613
+    },
+    {
+     "filename": "restated_15.txt",
+     "bytes": 5686,
+     "sha256": "64150217355cb2150b7da188fb9fb905b0fdbf7874015552dcc0d6d03b8087fc",
+     "mtime": 1798394775.298294
+    },
+    {
+     "filename": "restated_16.txt",
+     "bytes": 4858,
+     "sha256": "58fd7cc49af1ec11e2709544d9e3430685305f5280306dd68f60218e550fea3e",
+     "mtime": 1798394785.6192331
+    },
+    {
+     "filename": "restated_17.txt",
+     "bytes": 4762,
+     "sha256": "578afaa1a298aea32e4bc87528c2389f0eae48b50c0dc95ad9fcada4bbdf0e08",
+     "mtime": 1798394795.6171741
+    },
+    {
+     "filename": "restated_18.txt",
+     "bytes": 4741,
+     "sha256": "8bd3d36912996b2fe39b04c6dc7b4d2f50b2d26275ef7488bb5ccd7690405729",
+     "mtime": 1798394806.1241121
+    },
+    {
+     "filename": "restated_19.txt",
+     "bytes": 5039,
+     "sha256": "a6206fe503f9497e98bc8af90fd53851996a9918e3c95f2ee39c0f4b1967733b",
+     "mtime": 1798394816.9190483
+    },
+    {
+     "filename": "restated_20.txt",
+     "bytes": 4840,
+     "sha256": "4d736381d597cdb62dd1e3cdcf8756c9ca7ce8eaff7b6f58dd2e0439629eb480",
+     "mtime": 1798394826.4639919
+    }
+   ]
+  }
+ ]
+}
