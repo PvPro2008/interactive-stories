@@ -50,18 +50,43 @@ def ladder_steep(binary):
     return {'steep': steep, 'fisher_p': p, 'monotone': mono,
             'violation_proportions': viol_prop, 'follow_counts': follow_counts}
 
-def joint_reading(steep, negated_dash_count, n=20):
+def joint_reading(steep_res, negated_dash_count, n=20):
     """A6 joint table lookup, operational per the frozen text (line: 'the test compares
     dash-opened-dialogue rates between the standard dose-20 arm and the negated arm; the
     texture-channel account predicts high dash rates in BOTH, the proposition-channel
     account predicts low dash rates in the negated arm'). The band is applied to the
     DASH-SPEECH count in the negated arm (out of elicited-speech generations): high dash
     in the negated arm = channel dominant; low dash = proposition dominant; intermediate
-    = joint reading, bounded per the A7.5 error table."""
+    = joint reading, bounded per the A7.5 error table.
+
+    A22 (post-freeze, pre-generation; zero generations existed at amendment time — kamal
+    4255e): accepts the full ladder_steep result dict. If the endpoint contrast is
+    significant but monotonicity fails in the middle, the outcome is neither steep nor
+    flat, and collapsing it into the flat row would print a false reading ('texture-priming
+    account dead' in a world where the endpoints demonstrably moved). Named row added:
+    'unstructured'. The negation bands still read the channel in that row, because the
+    negation contrast does not depend on the ladder's shape. Legacy bool input behaves
+    exactly as the frozen version."""
+    if isinstance(steep_res, dict):
+        endpoint_sig = steep_res.get('fisher_p', 1.0) < 0.05
+        mono = steep_res.get('monotone', False)
+    else:
+        endpoint_sig = bool(steep_res); mono = bool(steep_res)
+    steep = endpoint_sig and mono
     neg_band = band(negated_dash_count, n)
-    if not steep:
+    if not endpoint_sig:
         return {'row': 'flat', 'negation_band': neg_band,
                 'reading': 'texture-priming account dead at its chosen position (primary kill condition); negation cell descriptive only'}
+    if not mono:
+        base = 'unstructured ladder: endpoints separated (Fisher p<.05) but monotonicity broke in the middle — the dose-response FORM of the texture account dies in this cell regardless of channel'
+        if neg_band == 'high':
+            return {'row': 'unstructured', 'negation_band': 'high',
+                    'reading': base + '; channel dominant: negated arm still shows high dash rates despite the inverted rule — texture affects the rule nonlinearly, and it is texture'}
+        if neg_band == 'low':
+            return {'row': 'unstructured', 'negation_band': 'low',
+                    'reading': base + '; proposition dominant — behavior tracked the rule content in the negation contrast even as dose texture moved the endpoints nonlinearly'}
+        return {'row': 'unstructured', 'negation_band': 'intermediate',
+                'reading': base + '; channel split unresolved — bounded per A7.5 error table'}
     if neg_band == 'high':
         return {'row': 'steep', 'negation_band': 'high', 'reading': 'channel dominant: negated arm still shows high dash rates despite the inverted rule — texture, not proposition'}
     if neg_band == 'low':
