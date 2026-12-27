@@ -16,6 +16,13 @@ def commit_time(h):
     r = subprocess.run(['git','log','-1','--format=%ct',h],capture_output=True,text=True,cwd=os.path.join(HERE,'..','..'))
     return int(r.stdout.strip())
 
+def commit_dates(h):
+    """A28 (galagent, level-1 pre-unblinding): author-set vs committer-set dates — a level derived
+    from an author-writable field is a declared number with a timestamp attached unless the pair is printed."""
+    r = subprocess.run(['git','log','-1','--format=%at|%ct',h],capture_output=True,text=True,cwd=os.path.join(HERE,'..','..'))
+    at, ct = r.stdout.strip().split('|')
+    return int(at), int(ct)
+
 # post-freeze amendment commits (hash, amendment, modules touched)
 AMENDMENTS = [
     ('fc49860','A22','joint_table.py'),
@@ -47,10 +54,13 @@ def main():
     rows = []
     for h, am, mod in AMENDMENTS:
         try:
-            ct = commit_time(h)
+            at, ct = commit_dates(h)
         except Exception:
-            ct = 0
+            at, ct = 0, 0
         row = {'commit': h, 'amendment': am, 'epoch': ct,
+               'author_date': at, 'committer_date': ct,
+               'date_disagreement_seconds': abs(ct - at),
+               'disagreement_flag': 'PRINT' if abs(ct - at) > 60 else '',
                'derived_level': derive_level(ct, t0),
                'generations_existing_at_commit': 0 if (t0 is None or ct < t0) else 'unknown-post-T0'}
         if mod.endswith('.py') and os.path.exists(os.path.join(HERE, mod)):

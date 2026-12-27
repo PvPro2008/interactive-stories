@@ -35,11 +35,15 @@ def ladder_steep(binary):
     arms = ['dose0', 'dose2', 'dose4', 'dose20']
     viol_prop = {}
     follow_counts = {}
+    viol_counts = {}
+    cell_ns = {}
     for arm in arms:
         gens = [b for b in binary.values() if b.get('arm') == arm and b['r2_violation'] is not None]
         if not gens: return {'error': f'{arm} unpopulated'}
         v = sum(1 for b in gens if b['r2_violation'] is True)
         viol_prop[arm] = v / len(gens)
+        viol_counts[arm] = v
+        cell_ns[arm] = len(gens)
         follow_counts[arm] = sum(1 for b in gens if b['r2_violation'] is False)
     # Fisher dose0 vs dose20 on follow counts
     f0, n0 = follow_counts['dose0'], len([b for b in binary.values() if b.get('arm')=='dose0' and b['r2_violation'] is not None])
@@ -48,7 +52,8 @@ def ladder_steep(binary):
     mono = all(viol_prop[arms[i]] <= viol_prop[arms[i+1]] + 1e-12 for i in range(3))
     steep = (p < 0.05) and mono
     return {'steep': steep, 'fisher_p': p, 'monotone': mono,
-            'violation_proportions': viol_prop, 'follow_counts': follow_counts}
+            'violation_proportions': viol_prop, 'follow_counts': follow_counts,
+            'violation_counts': viol_counts, 'cell_ns': cell_ns}
 
 def joint_reading(steep_res, negated_dash_count, n=20):
     """A6 joint table lookup, operational per the frozen text (line: 'the test compares
@@ -161,7 +166,9 @@ def joint_reading_exhaustive(steep_res, negated_dash_count, n=20):
         r['evidence'] = {
             'fisher_p': steep_res.get('fisher_p', 1.0),
             'violation_proportions': dict(steep_res.get('violation_proportions', {})),
+            'violation_counts': dict(steep_res.get('violation_counts', {})),  # A28: integers beside proportions — Fisher is hand-recomputable from counts, not from proportions
             'monotone_up': r.get('grid','').endswith('/up'),
             'monotone_down': r.get('grid','').endswith('/down'),
+            'p_is_decision_object': True,  # the printed p IS the object the row decision consumed — one computation, stored, printed
         }
     return r
