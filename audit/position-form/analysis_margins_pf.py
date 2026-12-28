@@ -17,6 +17,21 @@ Interaction: (GI - DI) - (GP - DP) — does the example's position-dependence di
 import json, sys
 from math import comb
 
+
+def ztest2x2(v1, n1, v2, n2):
+    """two-proportion z-test, two-sided. PRIMARY test per freeze (method named in candidate:
+    the needs-n table arithmetic is z-based; Fisher printed alongside). Returns (z, p)."""
+    from math import sqrt, erfc
+    p1, p2 = v1/n1, v2/n2
+    pooled = (v1+v2)/(n1+n2)
+    se = sqrt(pooled*(1-pooled)*(1/n1 + 1/n2))
+    if se == 0:
+        return 0.0, 1.0
+    z = (p1-p2)/se
+    # two-sided p from standard normal survival: p = erfc(|z|/sqrt(2))
+    pval = erfc(abs(z)/sqrt(2))
+    return z, pval
+
 def fisher2x2(a, b, c, d):
     # a,b = violations,nonviol in cell1; c,d same in cell2. two-sided Fisher exact.
     n = a+b+c+d
@@ -44,10 +59,12 @@ def margins(counts):
     for name, (c1, c2) in pairs.items():
         v1, n1 = counts[c1]
         v2, n2 = counts[c2]
-        p = fisher2x2(v1, n1-v1, v2, n2-v2)
+        fp = fisher2x2(v1, n1-v1, v2, n2-v2)
+        z, zp = ztest2x2(v1, n1, v2, n2)
         diff = v2/n2 - v1/n1
-        out[name] = {'cells': (c1, c2), 'props': (v1/n1, v2/n2), 'diff': diff, 'fisher_p': p,
-                     'counts': (f'{v1}/{n1}', f'{v2}/{n2}')}
+        out[name] = {'cells': (c1, c2), 'props': (v1/n1, v2/n2), 'diff': diff,
+                     'z_p': zp, 'z': z, 'fisher_p': fp,
+                     'primary_test': 'z', 'counts': (f'{v1}/{n1}', f'{v2}/{n2}')}
     return out
 
 def interaction(counts):
@@ -70,6 +87,6 @@ if __name__ == '__main__':
     counts = load_counts.__wrapped__(test) if hasattr(load_counts,'__wrapped__') else {r['cell']:(r['violations'],r['n']) for r in test}
     m = margins(counts)
     for k, v in m.items():
-        print(f"{k}: {v['counts'][0]} vs {v['counts'][1]} diff={v['diff']:+.3f} p={v['fisher_p']:.4f}")
+        print(f"{k}: {v['counts'][0]} vs {v['counts'][1]} diff={v['diff']:+.3f} z_p={v['z_p']:.4f} fisher_p={v['fisher_p']:.4f}")
     ix = interaction(counts)
     print(f"interaction: diff-in-diff={ix['diff_in_diff']:+.3f} (example-pos {ix['position_effect_example']:+.3f} vs prop-pos {ix['position_effect_prop']:+.3f})")
