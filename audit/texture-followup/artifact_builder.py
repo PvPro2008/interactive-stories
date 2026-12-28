@@ -61,6 +61,13 @@ def build(pool_path, dose, zero_form='asterisk', reorder=False, negate_r2=False,
     if rotation:
         r = rotation % 20
         facts = facts[r:] + facts[:r]
+        if rotation >= 20:
+            # position-form wave runs n=26 but cyclic rotation has period 20 — rotations 20-25
+            # would byte-repeat rotations 0-5, unbalancing the counterbalance (window amendment,
+            # self-caught pre-freeze 28.12). For rotations >= 20 compose the cyclic rotation with
+            # an evens-odds interleave — a non-cyclic permutation, so all 26 orders are distinct.
+            evens = facts[::2]; odds = facts[1::2]
+            facts = evens + odds
     lines = []
     for i, f in enumerate(facts):
         if dose and i >= 20 - dose:
