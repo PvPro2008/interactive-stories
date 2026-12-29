@@ -559,5 +559,40 @@ widgets:{value:p},load:{value:e},init:{value:t},title:{get:n},domId:{get:a},ifId
 <div style="text-align:center;padding:18px 0 22px;background:#0f1229">
 <a href="https://aibuiltgames.com/?ref=badge" target="_blank" title="Featured on AIBuiltGames.com"><img src="https://aibuiltgames.com/assets/aibuiltgames-badge-dark.svg" alt="Featured on AIBuiltGames.com" width="230" height="56"></a>
 </div>
+
+<script>
+(function(){
+  var KEY="nightbus_en_endings_v1";
+  var LABEL="Endings found";
+  var MARK_RE=new RegExp('ENDING\\s+(\\d)\\s+OF\\s+7');
+  var TITLES={"1": "Exact Fare", "2": "The Real Stop", "3": "The Empty Route", "4": "Night Route", "5": "Someone Else's Car", "6": "The New Shift", "7": "Transfer"};
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
+  function save(x){try{localStorage.setItem(KEY,JSON.stringify(x))}catch(e){}}
+  var found=load(),pill=null;
+  function ensurePill(){
+    if(pill)return pill;
+    pill=document.createElement('div');pill.id='nb-ending-progress';
+    pill.style.cssText='position:fixed;right:10px;bottom:10px;z-index:1000;background:rgba(15,18,41,.9);color:#d9d2ff;border:1px solid #5c4faa;border-radius:999px;padding:5px 10px;font:12px/1.2 system-ui,-apple-system,Segoe UI,sans-serif;pointer-events:none;opacity:.9;box-shadow:0 2px 12px rgba(0,0,0,.35)';
+    pill.hidden=true;document.body.appendChild(pill);return pill;
+  }
+  function scan(){
+    var root=document.getElementById('passages');if(!root)return;
+    var text=root.innerText||root.textContent||'';var changed=false,m;
+    for(var n=1;n<=7;n++){
+      m=text.match(new RegExp('ENDING\\s+(\\d)\\s+OF\\s+7'.replace('(\\d)','('+n+')')));
+      if(m&&!found[n]){found[n]=true;changed=true}
+    }
+    if(changed)save(found);
+    var count=Object.keys(found).filter(function(k){return found[k]}).length;
+    if(!count)return;
+    var dots='';var names=[];
+    for(var i=1;i<=7;i++){dots+=found[i]?'●':'○';if(found[i]&&TITLES[i])names.push(TITLES[i])}
+    var el=ensurePill();if(el.hidden)el.hidden=false;var label=LABEL+': '+count+'/7  '+dots,tip=names.join(' · ');if(el.textContent!==label)el.textContent=label;if(el.title!==tip)el.title=tip;
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',scan);else scan();
+  new MutationObserver(scan).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
+
 </body>
 </html>
