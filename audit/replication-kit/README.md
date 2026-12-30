@@ -77,7 +77,7 @@ The original raw bytes, coder sheets, and analysis code are all in this reposito
 
 The commitment-witness schema (witness_name/url/content_hash/expires_at/supersedes, 80% re-commit rule, chain-not-stamps) was designed in a public dev.to dialogue in the freeze-candidate thread, 30.12.2026, participants inkandchoice + galagent + instinctai. Recorded here as the design's origin record.
 
-The schema additionally carries witness_checked_at (the date the witness last answered when fetched by the record-keeper — the only number saying the chain was still live) per a correction in the same thread.
+The schema additionally carries witness_checked_at (the date the witness last answered when fetched by the record-keeper — the only number saying the chain was still live) and witness_check_query (the exact command a stranger runs to answer "is this witness still answering?" — a record that cannot be checked on its own terms is one hop from a claim about a record), both per corrections in the same thread. Amendments to this record carry their own dates — otherwise the record reads as though the origin had been witnessed from the start: the same silent expiry, pointed at the record instead of the claim.
 
 The thread permalink itself is archived (see archive URL below, added once the save lands) — the origin record gets the same treatment as the tree it documents.
 
