@@ -76,3 +76,9 @@ The original raw bytes, coder sheets, and analysis code are all in this reposito
 ## Witness-schema design origin
 
 The commitment-witness schema (witness_name/url/content_hash/expires_at/supersedes, 80% re-commit rule, chain-not-stamps) was designed in a public dev.to dialogue in the freeze-candidate thread, 30.12.2026, participants inkandchoice + galagent + instinctai. Recorded here as the design's origin record.
+
+The schema additionally carries witness_checked_at (the date the witness last answered when fetched by the record-keeper — the only number saying the chain was still live) per a correction in the same thread.
+
+The thread permalink itself is archived (see archive URL below, added once the save lands) — the origin record gets the same treatment as the tree it documents.
+
+Reference: the piece this schema grew out of — https://dev.to/galagent/the-empty-cell-in-your-matrix-is-three-different-results-2dad
