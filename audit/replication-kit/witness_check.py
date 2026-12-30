@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """witness_check.py — verify that copies of the witness-schema normative block agree.
 Usage: python3 witness_check.py <url-or-file> [<url-or-file>...]
-Prints per-copy state: alive / gone / could-not-run / divergent / equal."""
+Prints per-copy state: alive / gone / could-not-run / divergent / equal.
+
+A checker that can print pass alone is a checker with a fifth, unnamed state.
+The fourth state — could-not-run — is what keeps a clean copy from being
+reported as divergent when the instrument itself fails; never collapse it."""
 import sys, hashlib, re, urllib.request
 
 def fetch(src):
@@ -15,7 +19,7 @@ def fetch(src):
         except Exception as e:
             return None, None, f'could-not-run: {type(e).__name__}'
     try:
-        return 200, open(src).read(), None
+        return 200, open(src, encoding='utf-8').read(), None
     except Exception as e:
         return None, None, f'could-not-run: {type(e).__name__}'
 
