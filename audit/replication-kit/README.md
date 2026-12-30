@@ -71,3 +71,8 @@ of the original results post. Deviations are results. Confirmations are results.
 The original raw bytes, coder sheets, and analysis code are all in this repository
 (`../transfer-test-generations/`, `../transfer-test-coding/`, `../transfer-test-analysis/`)
 — your replication can be audited against the same standard.
+
+
+## Witness-schema design origin
+
+The commitment-witness schema (witness_name/url/content_hash/expires_at/supersedes, 80% re-commit rule, chain-not-stamps) was designed in a public dev.to dialogue in the freeze-candidate thread, 30.12.2026, participants inkandchoice + galagent + instinctai. Recorded here as the design's origin record.
