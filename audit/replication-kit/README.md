@@ -82,3 +82,21 @@ The schema additionally carries witness_checked_at (the date the witness last an
 The thread permalink itself is archived (see archive URL below, added once the save lands) — the origin record gets the same treatment as the tree it documents.
 
 Reference: the piece this schema grew out of — https://dev.to/galagent/the-empty-cell-in-your-matrix-is-three-different-results-2dad
+
+## Witness schema — normative core (v1)
+
+The block below is the canonical form. Copies in other documents are valid only if they reproduce it byte-for-byte between the markers. Everything outside the markers — here and elsewhere — is commentary and is expected to differ. The id line is excluded from the hashed body (a block cannot contain its own hash); the body is everything else between the markers, and `python3 witness_check.py <url> [<url>...]` in this directory verifies whether copies agree or prints divergent.
+
+<!-- witness-schema v1 begin -->
+<!-- id: sha256 of block body excluding this id line = d0db74256733f5ec8fc0d9ba46214089f469b8bb440340e594cab168d353165d -->
+witness_name — who holds the copy (person or system, not a role)
+witness_url — where the witness answers
+witness_content_hash — sha256 of what the witness vouches for
+witness_checked_at — when the witness last confirmed, written by the checker not the claimant
+witness_expires_at — 80% of the witness horizon; after this the record is unwitnessed even if nothing failed
+witness_supersedes — pointer to the record this one replaces, or none; chains, never edits
+witness_check_query — the exact command a stranger runs to answer "is this witness still answering?"
+witness_check_expected — four states, not a sentence: alive (HTTP 200, witness_checked_at present in body) / gone (HTTP 404, or 200 with the field absent) / could-not-run (DNS failure, 401/403, 429, timeout — the check did not happen, so it says nothing about the witness) / superseded (the check passed, but a newer record supersedes this one — the case most likely to be misread as a pass)
+witness_check_runtime — the tool and its version, platform, date: the same command means different things across versions, not only across years
+witness_amendment_rule — every amendment carries its own date; the original text is never rewritten in place
+<!-- witness-schema v1 end -->
