@@ -59,27 +59,52 @@ def main(srcs, registry=None):
             regtext = t
         else:
             print(f'registry: could-not-run ({err or st}) — copy lines only')
+    no_registry = registry is None
+    if no_registry:
+        print('note: no --registry input given — registry lines not computed (absence stated, never interpolated)')
+    total = 0
+    ran = 0
+    could_not_run = 0
+    no_block = 0
+    def regline(s):
+        if no_registry:
+            return '  registry: not computed — no registry input given'
+        if regtext is not None:
+            return f'  registry: {registry_status(regtext, s)}'
+        return None
     hashes = {}
     for s in srcs:
+        total += 1
         st, text, err = fetch(s)
         if st == 404:
             print(f'{s}: gone (404)')
-            if regtext is not None: print(f'  registry: {registry_status(regtext, s)}')
+            rl = regline(s)
+            if rl: print(rl)
+            ran += 1
             continue
         if st in (401, 403, 429) or st is None:
             print(f'{s}: could-not-run ({err})')
-            if regtext is not None: print(f'  registry: {registry_status(regtext, s)}')
+            rl = regline(s)
+            if rl: print(rl)
+            could_not_run += 1
             continue
         if st != 200:
-            print(f'{s}: could-not-run (http {st})'); continue
+            print(f'{s}: could-not-run (http {st})')
+            could_not_run += 1
+            continue
         h = extract(text)
         if h is None:
             print(f'{s}: alive but no schema block found')
-            if regtext is not None: print(f'  registry: {registry_status(regtext, s)}')
+            rl = regline(s)
+            if rl: print(rl)
+            no_block += 1
             continue
         hashes.setdefault(h, []).append(s)
         print(f'{s}: alive, schema sha256 {h[:16]}')
-        if regtext is not None: print(f'  registry: {registry_status(regtext, s)}')
+        rl = regline(s)
+        if rl: print(rl)
+        ran += 1
+    print(f'checked {total} of {total} rows ({could_not_run} could-not-run, {no_block} no-block)')
     if len(hashes) > 1:
         print('DIVERGENT: copies disagree')
         for h, ss in hashes.items():
