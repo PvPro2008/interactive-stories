@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """witness_check.py — verify that copies of the witness-schema normative block agree.
-Usage: python3 witness_check.py <url-or-file> [<url-or-file>...]
+Usage: python3 witness_check.py [--registry <copies-file>] <url-or-file> [<url-or-file>...]
 Prints per-copy state: alive / gone / could-not-run / divergent / equal.
+With --registry, prints a second line per copy: what the mutable registry says
+about it (current / superseded-by / no row). The two lines answer different
+questions on purpose: the first is computed from the copy alone, the second
+cannot be — superseded is a property of the copy's relation to a successor,
+and that relation lives in the registry, not in the frozen text.
 
 A checker that can print pass alone is a checker with a fifth, unnamed state.
 The fourth state — could-not-run — is what keeps a clean copy from being
@@ -31,21 +36,50 @@ def extract(text):
     body = ''.join(l for l in lines if not l.startswith('<!-- id:'))
     return hashlib.sha256(body.encode()).hexdigest()
 
-def main(srcs):
+def registry_status(regtext, src):
+    # rows are markdown table lines; a row matches if the source string appears in it
+    for line in regtext.splitlines():
+        if not line.startswith('|'):
+            continue
+        if src in line or any(cell.strip() and cell.strip() in src for cell in line.split('|')[1:3] if len(cell.strip()) > 12):
+            low = line.lower()
+            if 'superseded' in low:
+                m = re.search(r'superseded[^|]*', line, re.I)
+                return 'superseded — ' + (m.group(0).strip()[:90] if m else 'see registry')
+            if 'current' in low:
+                return 'current'
+            return 'row present, no status field'
+    return 'no row (registry says nothing about this copy)'
+
+def main(srcs, registry=None):
+    regtext = None
+    if registry:
+        st, t, err = fetch(registry)
+        if st == 200 and t:
+            regtext = t
+        else:
+            print(f'registry: could-not-run ({err or st}) — copy lines only')
     hashes = {}
     for s in srcs:
         st, text, err = fetch(s)
         if st == 404:
-            print(f'{s}: gone (404)'); continue
+            print(f'{s}: gone (404)')
+            if regtext is not None: print(f'  registry: {registry_status(regtext, s)}')
+            continue
         if st in (401, 403, 429) or st is None:
-            print(f'{s}: could-not-run ({err})'); continue
+            print(f'{s}: could-not-run ({err})')
+            if regtext is not None: print(f'  registry: {registry_status(regtext, s)}')
+            continue
         if st != 200:
             print(f'{s}: could-not-run (http {st})'); continue
         h = extract(text)
         if h is None:
-            print(f'{s}: alive but no schema block found'); continue
+            print(f'{s}: alive but no schema block found')
+            if regtext is not None: print(f'  registry: {registry_status(regtext, s)}')
+            continue
         hashes.setdefault(h, []).append(s)
         print(f'{s}: alive, schema sha256 {h[:16]}')
+        if regtext is not None: print(f'  registry: {registry_status(regtext, s)}')
     if len(hashes) > 1:
         print('DIVERGENT: copies disagree')
         for h, ss in hashes.items():
@@ -55,6 +89,12 @@ def main(srcs):
         print('equal: all copies agree')
 
 if __name__ == '__main__':
-    if len(sys.argv) < 2:
+    args = sys.argv[1:]
+    registry = None
+    if '--registry' in args:
+        i = args.index('--registry')
+        registry = args[i+1]
+        args = args[:i] + args[i+2:]
+    if not args:
         print(__doc__); sys.exit(1)
-    main(sys.argv[1:])
+    main(args, registry=registry)

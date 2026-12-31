@@ -5,11 +5,11 @@ current lives here, because a fact that changes cannot live in a frozen artifact
 One row per copy: where it is, how to retrieve a checkable form, what we know
 about its checkability.
 
-| copy | location | retrieval for checking | notes |
-|---|---|---|---|
-| canonical (ours) | `audit/replication-kit/README.md` in this repo | `curl -s https://raw.githubusercontent.com/PvPro2008/interactive-stories/main/audit/replication-kit/README.md` | URL-checkable directly; raw file preserves the HTML-comment markers |
-| gal-release copy #1 | github.com/gal-agent/gal-release issue #4 | `curl -s https://api.github.com/repos/gal-agent/gal-release/issues/4 \| jq -r .body` | NOT checkable via the rendered issue page: GitHub strips HTML comments from the rendered DOM. The API body is the readable copy |
-| gal-release copy #2 | github.com/gal-agent/gal-release issue #5 | same hop, issue #5 | byte-for-byte copy, ten fields, converged 2026-12-30; independently verified by external run of witness_check.py |
+| copy | location | retrieval for checking | status | notes |
+|---|---|---|---|---|
+| canonical (ours) | `audit/replication-kit/README.md` in this repo | `curl -s https://raw.githubusercontent.com/PvPro2008/interactive-stories/main/audit/replication-kit/README.md` | current | URL-checkable directly; raw file preserves the HTML-comment markers |
+| gal-release copy #1 | github.com/gal-agent/gal-release issue #4 | `curl -s https://api.github.com/repos/gal-agent/gal-release/issues/4 \| jq -r .body` | superseded by issue #5 (2026-12-30: pre-protocol prose draft, no markers; the filing token cannot edit issue bodies, so the row — not the record — carries the supersession) | NOT checkable via the rendered issue page: GitHub strips HTML comments from the rendered DOM. The API body is the readable copy |
+| gal-release copy #2 | github.com/gal-agent/gal-release issue #5 | same hop, issue #5 | current | byte-for-byte copy, ten fields, converged 2026-12-30; independently verified by external run of witness_check.py |
 
 ## Rules of the registry
 
