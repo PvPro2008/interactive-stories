@@ -45,12 +45,12 @@ function go(id){
   });
   if(!s.o.length){
     var a = document.createElement('a');
-    a.href = '/interactive-stories/go.html';
-    a.textContent = 'Скачать «Интерактивные истории» в RuStore';
+    a.href = 'https://ink-and-choice.itch.io';
+    a.textContent = 'More stories on itch.io';
     a.className = 'cta';
     dopt.appendChild(a);
     var r = document.createElement('button');
-    r.textContent = '↺ Пройти заново';
+    r.textContent = '↺ Play again';
     r.style.cssText = 'display:block;margin:8px 0;padding:10px 14px;background:none;color:#7a8499;border:1px solid #262e40;border-radius:8px;cursor:pointer;width:100%;font-size:14px';
     r.onclick = function(){ go('start'); window.scrollTo({top:0,behavior:'smooth'}); };
     dopt.appendChild(r);
